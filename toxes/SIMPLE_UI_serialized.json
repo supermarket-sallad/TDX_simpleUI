@@ -1,0 +1,3791 @@
+{
+	"STYLE": {
+		"Label": {
+			"name": "Label",
+			"tupletName": "Label",
+			"label": "Header Label",
+			"page": "STYLE",
+			"sequence": null,
+			"style": "Str",
+			"size": 1,
+			"defaultMode": [
+				"CONSTANT"
+			],
+			"default": [
+				"simpleUI"
+			],
+			"defaultExpr": [
+				""
+			],
+			"defaultBindExpr": [
+				""
+			],
+			"enable": true,
+			"startSection": false,
+			"readOnly": false,
+			"enableExpr": null,
+			"help": "",
+			"bindExpr": [
+				null
+			],
+			"bindRange": false,
+			"clampMax": [
+				false
+			],
+			"clampMin": [
+				false
+			],
+			"collapsable": false,
+			"collapser": false,
+			"exportOP": [
+				null
+			],
+			"exportSource": [
+				null
+			],
+			"expr": [
+				null
+			],
+			"hidden": false,
+			"index": 161,
+			"isCustom": true,
+			"isDefault": true,
+			"isFloat": false,
+			"isInt": false,
+			"isMenu": false,
+			"isMomentary": false,
+			"isNumber": false,
+			"isOP": false,
+			"isPulse": false,
+			"isPython": false,
+			"isSequence": false,
+			"isString": true,
+			"isToggle": false,
+			"max": [
+				1.0
+			],
+			"menuIndex": null,
+			"menuLabels": null,
+			"menuNames": null,
+			"menuSource": "",
+			"min": [
+				0.0
+			],
+			"mode": [
+				"CONSTANT"
+			],
+			"normMax": [
+				1.0
+			],
+			"normMin": [
+				0.0
+			],
+			"order": 0.0,
+			"owner": "/project1/SIMPLE_UI1",
+			"parGroup": [
+				"ParGroup",
+				"/project1/SIMPLE_UI1",
+				"Label"
+			],
+			"password": false,
+			"prevMode": [
+				"CONSTANT"
+			],
+			"sequenceBlock": null,
+			"styleCloneImmune": false,
+			"subLabel": "Label",
+			"tuplet": [
+				"Label"
+			],
+			"val": [
+				"simpleUI"
+			],
+			"valid": true,
+			"vecIndex": 0
+		},
+		"Fontfile": {
+			"name": "Fontfile",
+			"tupletName": "Fontfile",
+			"label": "Font File",
+			"page": "STYLE",
+			"sequence": null,
+			"style": "File",
+			"size": 1,
+			"defaultMode": [
+				"EXPRESSION"
+			],
+			"default": [
+				""
+			],
+			"defaultExpr": [
+				"f\"vfs:{me}:ShareTechMono-Regular.ttf\""
+			],
+			"defaultBindExpr": [
+				""
+			],
+			"enable": true,
+			"startSection": true,
+			"readOnly": true,
+			"enableExpr": null,
+			"help": "",
+			"bindExpr": [
+				null
+			],
+			"bindRange": false,
+			"clampMax": [
+				false
+			],
+			"clampMin": [
+				false
+			],
+			"collapsable": false,
+			"collapser": false,
+			"exportOP": [
+				null
+			],
+			"exportSource": [
+				null
+			],
+			"expr": [
+				"f\"vfs:{me}:ShareTechMono-Regular.ttf\""
+			],
+			"hidden": false,
+			"index": 127,
+			"isCustom": true,
+			"isDefault": true,
+			"isFloat": false,
+			"isInt": false,
+			"isMenu": false,
+			"isMomentary": false,
+			"isNumber": false,
+			"isOP": false,
+			"isPulse": false,
+			"isPython": false,
+			"isSequence": false,
+			"isString": true,
+			"isToggle": false,
+			"max": [
+				1.0
+			],
+			"menuIndex": null,
+			"menuLabels": null,
+			"menuNames": null,
+			"menuSource": "",
+			"min": [
+				0.0
+			],
+			"mode": [
+				"EXPRESSION"
+			],
+			"normMax": [
+				1.0
+			],
+			"normMin": [
+				0.0
+			],
+			"order": 1.0,
+			"owner": "/project1/SIMPLE_UI1",
+			"parGroup": [
+				"ParGroup",
+				"/project1/SIMPLE_UI1",
+				"Fontfile"
+			],
+			"password": false,
+			"prevMode": [
+				"CONSTANT"
+			],
+			"sequenceBlock": null,
+			"styleCloneImmune": false,
+			"subLabel": "Fontfile",
+			"tuplet": [
+				"Fontfile"
+			],
+			"val": [
+				""
+			],
+			"valid": true,
+			"vecIndex": 0
+		},
+		"Fontsize": {
+			"name": "Fontsize",
+			"tupletName": "Fontsize",
+			"label": "font size",
+			"page": "STYLE",
+			"sequence": null,
+			"style": "Float",
+			"size": 1,
+			"defaultMode": [
+				"CONSTANT"
+			],
+			"default": [
+				12.0
+			],
+			"defaultExpr": [
+				"qw"
+			],
+			"defaultBindExpr": [
+				""
+			],
+			"enable": true,
+			"startSection": false,
+			"readOnly": false,
+			"enableExpr": null,
+			"help": "",
+			"min": [
+				0.0
+			],
+			"max": [
+				1.0
+			],
+			"normMin": [
+				8.0
+			],
+			"normMax": [
+				24.0
+			],
+			"clampMin": [
+				false
+			],
+			"clampMax": [
+				false
+			],
+			"bindExpr": [
+				null
+			],
+			"bindRange": false,
+			"collapsable": false,
+			"collapser": false,
+			"exportOP": [
+				null
+			],
+			"exportSource": [
+				null
+			],
+			"expr": [
+				"qw"
+			],
+			"hidden": false,
+			"index": 134,
+			"isCustom": true,
+			"isDefault": true,
+			"isFloat": true,
+			"isInt": false,
+			"isMenu": false,
+			"isMomentary": false,
+			"isNumber": true,
+			"isOP": false,
+			"isPulse": false,
+			"isPython": false,
+			"isSequence": false,
+			"isString": false,
+			"isToggle": false,
+			"menuIndex": null,
+			"menuLabels": null,
+			"menuNames": null,
+			"menuSource": "",
+			"mode": [
+				"CONSTANT"
+			],
+			"normVal": 0.25,
+			"order": 2.0,
+			"owner": "/project1/SIMPLE_UI1",
+			"parGroup": [
+				"ParGroup",
+				"/project1/SIMPLE_UI1",
+				"Fontsize"
+			],
+			"password": false,
+			"prevMode": [
+				"EXPRESSION"
+			],
+			"sequenceBlock": null,
+			"styleCloneImmune": false,
+			"subLabel": "Fontsize",
+			"tuplet": [
+				"Fontsize"
+			],
+			"val": [
+				12.0
+			],
+			"valid": true,
+			"vecIndex": 0
+		},
+		"Size": {
+			"name": "Size",
+			"tupletName": "Size",
+			"label": "SIZE",
+			"page": "STYLE",
+			"sequence": null,
+			"style": "Header",
+			"size": 1,
+			"defaultMode": [
+				"CONSTANT"
+			],
+			"default": [
+				""
+			],
+			"defaultExpr": [
+				""
+			],
+			"defaultBindExpr": [
+				""
+			],
+			"enable": true,
+			"startSection": true,
+			"readOnly": false,
+			"enableExpr": null,
+			"help": "",
+			"bindExpr": [
+				null
+			],
+			"bindRange": false,
+			"clampMax": [
+				false
+			],
+			"clampMin": [
+				false
+			],
+			"collapsable": false,
+			"collapser": false,
+			"exportOP": [
+				null
+			],
+			"exportSource": [
+				null
+			],
+			"expr": [
+				null
+			],
+			"hidden": false,
+			"index": 153,
+			"isCustom": true,
+			"isDefault": true,
+			"isFloat": false,
+			"isInt": false,
+			"isMenu": false,
+			"isMomentary": false,
+			"isNumber": false,
+			"isOP": false,
+			"isPulse": false,
+			"isPython": false,
+			"isSequence": false,
+			"isString": true,
+			"isToggle": false,
+			"max": [
+				1.0
+			],
+			"menuIndex": null,
+			"menuLabels": null,
+			"menuNames": null,
+			"menuSource": "",
+			"min": [
+				0.0
+			],
+			"mode": [
+				"CONSTANT"
+			],
+			"normMax": [
+				1.0
+			],
+			"normMin": [
+				0.0
+			],
+			"order": 3.0,
+			"owner": "/project1/SIMPLE_UI1",
+			"parGroup": [
+				"ParGroup",
+				"/project1/SIMPLE_UI1",
+				"Size"
+			],
+			"password": false,
+			"prevMode": [
+				"CONSTANT"
+			],
+			"sequenceBlock": null,
+			"styleCloneImmune": false,
+			"subLabel": "Size",
+			"tuplet": [
+				"Size"
+			],
+			"val": [
+				""
+			],
+			"valid": true,
+			"vecIndex": 0
+		},
+		"Width": {
+			"name": "Width",
+			"tupletName": "Width",
+			"label": "Width",
+			"page": "STYLE",
+			"sequence": null,
+			"style": "Int",
+			"size": 1,
+			"defaultMode": [
+				"CONSTANT"
+			],
+			"default": [
+				400
+			],
+			"defaultExpr": [
+				""
+			],
+			"defaultBindExpr": [
+				""
+			],
+			"enable": true,
+			"startSection": true,
+			"readOnly": false,
+			"enableExpr": null,
+			"help": "",
+			"min": [
+				0.0
+			],
+			"max": [
+				1.0
+			],
+			"normMin": [
+				150.0
+			],
+			"normMax": [
+				1080.0
+			],
+			"clampMin": [
+				false
+			],
+			"clampMax": [
+				false
+			],
+			"bindExpr": [
+				null
+			],
+			"bindRange": false,
+			"collapsable": false,
+			"collapser": false,
+			"exportOP": [
+				null
+			],
+			"exportSource": [
+				null
+			],
+			"expr": [
+				null
+			],
+			"hidden": false,
+			"index": 139,
+			"isCustom": true,
+			"isDefault": true,
+			"isFloat": false,
+			"isInt": true,
+			"isMenu": false,
+			"isMomentary": false,
+			"isNumber": true,
+			"isOP": false,
+			"isPulse": false,
+			"isPython": false,
+			"isSequence": false,
+			"isString": false,
+			"isToggle": false,
+			"menuIndex": null,
+			"menuLabels": null,
+			"menuNames": null,
+			"menuSource": "",
+			"mode": [
+				"CONSTANT"
+			],
+			"normVal": 0.26881720430107525,
+			"order": 4.0,
+			"owner": "/project1/SIMPLE_UI1",
+			"parGroup": [
+				"ParGroup",
+				"/project1/SIMPLE_UI1",
+				"Width"
+			],
+			"password": false,
+			"prevMode": [
+				"CONSTANT"
+			],
+			"sequenceBlock": null,
+			"styleCloneImmune": false,
+			"subLabel": "Width",
+			"tuplet": [
+				"Width"
+			],
+			"val": [
+				400
+			],
+			"valid": true,
+			"vecIndex": 0
+		},
+		"Stdwidth": {
+			"name": "Stdwidth",
+			"tupletName": "Stdwidth",
+			"label": "Standard Element Width",
+			"page": "STYLE",
+			"sequence": null,
+			"style": "Int",
+			"size": 1,
+			"defaultMode": [
+				"EXPRESSION"
+			],
+			"default": [
+				0
+			],
+			"defaultExpr": [
+				"me.par.Width.eval() - me.par.Horizontalspacing.eval() * 2"
+			],
+			"defaultBindExpr": [
+				""
+			],
+			"enable": true,
+			"startSection": false,
+			"readOnly": true,
+			"enableExpr": null,
+			"help": "",
+			"min": [
+				0.0
+			],
+			"max": [
+				1.0
+			],
+			"normMin": [
+				0.0
+			],
+			"normMax": [
+				1.0
+			],
+			"clampMin": [
+				false
+			],
+			"clampMax": [
+				false
+			],
+			"bindExpr": [
+				null
+			],
+			"bindRange": false,
+			"collapsable": false,
+			"collapser": false,
+			"exportOP": [
+				null
+			],
+			"exportSource": [
+				null
+			],
+			"expr": [
+				"me.par.Width.eval() - me.par.Horizontalspacing.eval() * 2"
+			],
+			"hidden": false,
+			"index": 156,
+			"isCustom": true,
+			"isDefault": true,
+			"isFloat": false,
+			"isInt": true,
+			"isMenu": false,
+			"isMomentary": false,
+			"isNumber": true,
+			"isOP": false,
+			"isPulse": false,
+			"isPython": false,
+			"isSequence": false,
+			"isString": false,
+			"isToggle": false,
+			"menuIndex": null,
+			"menuLabels": null,
+			"menuNames": null,
+			"menuSource": "",
+			"mode": [
+				"EXPRESSION"
+			],
+			"normVal": 0.0,
+			"order": 5.0,
+			"owner": "/project1/SIMPLE_UI1",
+			"parGroup": [
+				"ParGroup",
+				"/project1/SIMPLE_UI1",
+				"Stdwidth"
+			],
+			"password": false,
+			"prevMode": [
+				"CONSTANT"
+			],
+			"sequenceBlock": null,
+			"styleCloneImmune": false,
+			"subLabel": "Stdwidth",
+			"tuplet": [
+				"Stdwidth"
+			],
+			"val": [
+				0
+			],
+			"valid": true,
+			"vecIndex": 0
+		},
+		"Rowheight": {
+			"name": "Rowheight",
+			"tupletName": "Rowheight",
+			"label": "Row Height",
+			"page": "STYLE",
+			"sequence": null,
+			"style": "Int",
+			"size": 1,
+			"defaultMode": [
+				"CONSTANT"
+			],
+			"default": [
+				24
+			],
+			"defaultExpr": [
+				""
+			],
+			"defaultBindExpr": [
+				""
+			],
+			"enable": true,
+			"startSection": true,
+			"readOnly": false,
+			"enableExpr": null,
+			"help": "",
+			"min": [
+				0.0
+			],
+			"max": [
+				1.0
+			],
+			"normMin": [
+				0.0
+			],
+			"normMax": [
+				64.0
+			],
+			"clampMin": [
+				false
+			],
+			"clampMax": [
+				false
+			],
+			"bindExpr": [
+				null
+			],
+			"bindRange": false,
+			"collapsable": false,
+			"collapser": false,
+			"exportOP": [
+				null
+			],
+			"exportSource": [
+				null
+			],
+			"expr": [
+				null
+			],
+			"hidden": false,
+			"index": 128,
+			"isCustom": true,
+			"isDefault": true,
+			"isFloat": false,
+			"isInt": true,
+			"isMenu": false,
+			"isMomentary": false,
+			"isNumber": true,
+			"isOP": false,
+			"isPulse": false,
+			"isPython": false,
+			"isSequence": false,
+			"isString": false,
+			"isToggle": false,
+			"menuIndex": null,
+			"menuLabels": null,
+			"menuNames": null,
+			"menuSource": "",
+			"mode": [
+				"CONSTANT"
+			],
+			"normVal": 0.375,
+			"order": 6.0,
+			"owner": "/project1/SIMPLE_UI1",
+			"parGroup": [
+				"ParGroup",
+				"/project1/SIMPLE_UI1",
+				"Rowheight"
+			],
+			"password": false,
+			"prevMode": [
+				"CONSTANT"
+			],
+			"sequenceBlock": null,
+			"styleCloneImmune": false,
+			"subLabel": "Rowheight",
+			"tuplet": [
+				"Rowheight"
+			],
+			"val": [
+				24
+			],
+			"valid": true,
+			"vecIndex": 0
+		},
+		"Verticalspacing": {
+			"name": "Verticalspacing",
+			"tupletName": "Verticalspacing",
+			"label": "Vertical Spacing",
+			"page": "STYLE",
+			"sequence": null,
+			"style": "Int",
+			"size": 1,
+			"defaultMode": [
+				"CONSTANT"
+			],
+			"default": [
+				12
+			],
+			"defaultExpr": [
+				""
+			],
+			"defaultBindExpr": [
+				""
+			],
+			"enable": true,
+			"startSection": true,
+			"readOnly": false,
+			"enableExpr": null,
+			"help": "",
+			"min": [
+				0.0
+			],
+			"max": [
+				1.0
+			],
+			"normMin": [
+				8.0
+			],
+			"normMax": [
+				16.0
+			],
+			"clampMin": [
+				false
+			],
+			"clampMax": [
+				false
+			],
+			"bindExpr": [
+				null
+			],
+			"bindRange": false,
+			"collapsable": false,
+			"collapser": false,
+			"exportOP": [
+				null
+			],
+			"exportSource": [
+				null
+			],
+			"expr": [
+				null
+			],
+			"hidden": false,
+			"index": 130,
+			"isCustom": true,
+			"isDefault": true,
+			"isFloat": false,
+			"isInt": true,
+			"isMenu": false,
+			"isMomentary": false,
+			"isNumber": true,
+			"isOP": false,
+			"isPulse": false,
+			"isPython": false,
+			"isSequence": false,
+			"isString": false,
+			"isToggle": false,
+			"menuIndex": null,
+			"menuLabels": null,
+			"menuNames": null,
+			"menuSource": "",
+			"mode": [
+				"CONSTANT"
+			],
+			"normVal": 0.5,
+			"order": 7.0,
+			"owner": "/project1/SIMPLE_UI1",
+			"parGroup": [
+				"ParGroup",
+				"/project1/SIMPLE_UI1",
+				"Verticalspacing"
+			],
+			"password": false,
+			"prevMode": [
+				"CONSTANT"
+			],
+			"sequenceBlock": null,
+			"styleCloneImmune": false,
+			"subLabel": "Verticalspacing",
+			"tuplet": [
+				"Verticalspacing"
+			],
+			"val": [
+				12
+			],
+			"valid": true,
+			"vecIndex": 0
+		},
+		"Horizontalspacing": {
+			"name": "Horizontalspacing",
+			"tupletName": "Horizontalspacing",
+			"label": "Horizontal Spacing",
+			"page": "STYLE",
+			"sequence": null,
+			"style": "Int",
+			"size": 1,
+			"defaultMode": [
+				"CONSTANT"
+			],
+			"default": [
+				16
+			],
+			"defaultExpr": [
+				""
+			],
+			"defaultBindExpr": [
+				""
+			],
+			"enable": true,
+			"startSection": false,
+			"readOnly": false,
+			"enableExpr": null,
+			"help": "",
+			"min": [
+				0.0
+			],
+			"max": [
+				1.0
+			],
+			"normMin": [
+				0.0
+			],
+			"normMax": [
+				24.0
+			],
+			"clampMin": [
+				false
+			],
+			"clampMax": [
+				false
+			],
+			"bindExpr": [
+				null
+			],
+			"bindRange": false,
+			"collapsable": false,
+			"collapser": false,
+			"exportOP": [
+				null
+			],
+			"exportSource": [
+				null
+			],
+			"expr": [
+				null
+			],
+			"hidden": false,
+			"index": 155,
+			"isCustom": true,
+			"isDefault": true,
+			"isFloat": false,
+			"isInt": true,
+			"isMenu": false,
+			"isMomentary": false,
+			"isNumber": true,
+			"isOP": false,
+			"isPulse": false,
+			"isPython": false,
+			"isSequence": false,
+			"isString": false,
+			"isToggle": false,
+			"menuIndex": null,
+			"menuLabels": null,
+			"menuNames": null,
+			"menuSource": "",
+			"mode": [
+				"CONSTANT"
+			],
+			"normVal": 0.6666666666666666,
+			"order": 8.0,
+			"owner": "/project1/SIMPLE_UI1",
+			"parGroup": [
+				"ParGroup",
+				"/project1/SIMPLE_UI1",
+				"Horizontalspacing"
+			],
+			"password": false,
+			"prevMode": [
+				"CONSTANT"
+			],
+			"sequenceBlock": null,
+			"styleCloneImmune": false,
+			"subLabel": "Horizontalspacing",
+			"tuplet": [
+				"Horizontalspacing"
+			],
+			"val": [
+				16
+			],
+			"valid": true,
+			"vecIndex": 0
+		},
+		"Background": {
+			"name": "Background",
+			"tupletName": "Background",
+			"label": "BACKGROUND / COLOR",
+			"page": "STYLE",
+			"sequence": null,
+			"style": "Header",
+			"size": 1,
+			"defaultMode": [
+				"CONSTANT"
+			],
+			"default": [
+				""
+			],
+			"defaultExpr": [
+				""
+			],
+			"defaultBindExpr": [
+				""
+			],
+			"enable": true,
+			"startSection": true,
+			"readOnly": false,
+			"enableExpr": null,
+			"help": "",
+			"bindExpr": [
+				null
+			],
+			"bindRange": false,
+			"clampMax": [
+				false
+			],
+			"clampMin": [
+				false
+			],
+			"collapsable": false,
+			"collapser": false,
+			"exportOP": [
+				null
+			],
+			"exportSource": [
+				null
+			],
+			"expr": [
+				null
+			],
+			"hidden": false,
+			"index": 152,
+			"isCustom": true,
+			"isDefault": true,
+			"isFloat": false,
+			"isInt": false,
+			"isMenu": false,
+			"isMomentary": false,
+			"isNumber": false,
+			"isOP": false,
+			"isPulse": false,
+			"isPython": false,
+			"isSequence": false,
+			"isString": true,
+			"isToggle": false,
+			"max": [
+				1.0
+			],
+			"menuIndex": null,
+			"menuLabels": null,
+			"menuNames": null,
+			"menuSource": "",
+			"min": [
+				0.0
+			],
+			"mode": [
+				"CONSTANT"
+			],
+			"normMax": [
+				1.0
+			],
+			"normMin": [
+				0.0
+			],
+			"order": 9.0,
+			"owner": "/project1/SIMPLE_UI1",
+			"parGroup": [
+				"ParGroup",
+				"/project1/SIMPLE_UI1",
+				"Background"
+			],
+			"password": false,
+			"prevMode": [
+				"CONSTANT"
+			],
+			"sequenceBlock": null,
+			"styleCloneImmune": false,
+			"subLabel": "Background",
+			"tuplet": [
+				"Background"
+			],
+			"val": [
+				""
+			],
+			"valid": true,
+			"vecIndex": 0
+		},
+		"Opencoloreditor": {
+			"name": "Opencoloreditor",
+			"tupletName": "Opencoloreditor",
+			"label": "Open Color Editor",
+			"page": "STYLE",
+			"sequence": null,
+			"style": "Pulse",
+			"size": 1,
+			"defaultMode": [
+				"CONSTANT"
+			],
+			"default": [
+				false
+			],
+			"defaultExpr": [
+				""
+			],
+			"defaultBindExpr": [
+				""
+			],
+			"enable": true,
+			"startSection": true,
+			"readOnly": false,
+			"enableExpr": null,
+			"help": "",
+			"bindExpr": [
+				null
+			],
+			"bindRange": false,
+			"clampMax": [
+				false
+			],
+			"clampMin": [
+				false
+			],
+			"collapsable": false,
+			"collapser": false,
+			"exportOP": [
+				null
+			],
+			"exportSource": [
+				null
+			],
+			"expr": [
+				null
+			],
+			"hidden": false,
+			"index": 154,
+			"isCustom": true,
+			"isDefault": true,
+			"isFloat": false,
+			"isInt": false,
+			"isMenu": false,
+			"isMomentary": false,
+			"isNumber": false,
+			"isOP": false,
+			"isPulse": true,
+			"isPython": false,
+			"isSequence": false,
+			"isString": false,
+			"isToggle": false,
+			"max": [
+				1.0
+			],
+			"menuIndex": null,
+			"menuLabels": null,
+			"menuNames": null,
+			"menuSource": "",
+			"min": [
+				0.0
+			],
+			"mode": [
+				"CONSTANT"
+			],
+			"normMax": [
+				1.0
+			],
+			"normMin": [
+				0.0
+			],
+			"normVal": 0.0,
+			"order": 10.0,
+			"owner": "/project1/SIMPLE_UI1",
+			"parGroup": [
+				"ParGroup",
+				"/project1/SIMPLE_UI1",
+				"Opencoloreditor"
+			],
+			"password": false,
+			"prevMode": [
+				"CONSTANT"
+			],
+			"sequenceBlock": null,
+			"styleCloneImmune": false,
+			"subLabel": "Opencoloreditor",
+			"tuplet": [
+				"Opencoloreditor"
+			],
+			"val": [
+				0
+			],
+			"valid": true,
+			"vecIndex": 0
+		},
+		"Smallstuff": {
+			"name": "Smallstuff",
+			"tupletName": "Smallstuff",
+			"label": "(nitty gritts)",
+			"page": "STYLE",
+			"sequence": null,
+			"style": "Header",
+			"size": 1,
+			"defaultMode": [
+				"CONSTANT"
+			],
+			"default": [
+				""
+			],
+			"defaultExpr": [
+				""
+			],
+			"defaultBindExpr": [
+				""
+			],
+			"enable": true,
+			"startSection": true,
+			"readOnly": false,
+			"enableExpr": null,
+			"help": "",
+			"bindExpr": [
+				null
+			],
+			"bindRange": false,
+			"clampMax": [
+				false
+			],
+			"clampMin": [
+				false
+			],
+			"collapsable": false,
+			"collapser": false,
+			"exportOP": [
+				null
+			],
+			"exportSource": [
+				null
+			],
+			"expr": [
+				null
+			],
+			"hidden": false,
+			"index": 159,
+			"isCustom": true,
+			"isDefault": true,
+			"isFloat": false,
+			"isInt": false,
+			"isMenu": false,
+			"isMomentary": false,
+			"isNumber": false,
+			"isOP": false,
+			"isPulse": false,
+			"isPython": false,
+			"isSequence": false,
+			"isString": true,
+			"isToggle": false,
+			"max": [
+				1.0
+			],
+			"menuIndex": null,
+			"menuLabels": null,
+			"menuNames": null,
+			"menuSource": "",
+			"min": [
+				0.0
+			],
+			"mode": [
+				"CONSTANT"
+			],
+			"normMax": [
+				1.0
+			],
+			"normMin": [
+				0.0
+			],
+			"order": 11.0,
+			"owner": "/project1/SIMPLE_UI1",
+			"parGroup": [
+				"ParGroup",
+				"/project1/SIMPLE_UI1",
+				"Smallstuff"
+			],
+			"password": false,
+			"prevMode": [
+				"CONSTANT"
+			],
+			"sequenceBlock": null,
+			"styleCloneImmune": false,
+			"subLabel": "Smallstuff",
+			"tuplet": [
+				"Smallstuff"
+			],
+			"val": [
+				""
+			],
+			"valid": true,
+			"vecIndex": 0
+		},
+		"Colmode": {
+			"name": "Colmode",
+			"tupletName": "Colmode",
+			"label": "Color Picker Input Mode",
+			"page": "STYLE",
+			"sequence": null,
+			"style": "Menu",
+			"size": 1,
+			"defaultMode": [
+				"CONSTANT"
+			],
+			"default": [
+				"rgb"
+			],
+			"defaultExpr": [
+				""
+			],
+			"defaultBindExpr": [
+				""
+			],
+			"enable": true,
+			"startSection": true,
+			"readOnly": false,
+			"enableExpr": null,
+			"help": "",
+			"menuNames": [
+				"rgb",
+				"rgb255",
+				"hsv",
+				"hex"
+			],
+			"menuLabels": [
+				"rgb",
+				"rgb255",
+				"hsv",
+				"hex"
+			],
+			"bindExpr": [
+				null
+			],
+			"bindRange": false,
+			"clampMax": [
+				false
+			],
+			"clampMin": [
+				false
+			],
+			"collapsable": false,
+			"collapser": false,
+			"exportOP": [
+				null
+			],
+			"exportSource": [
+				null
+			],
+			"expr": [
+				null
+			],
+			"hidden": false,
+			"index": 158,
+			"isCustom": true,
+			"isDefault": true,
+			"isFloat": false,
+			"isInt": false,
+			"isMenu": true,
+			"isMomentary": false,
+			"isNumber": false,
+			"isOP": false,
+			"isPulse": false,
+			"isPython": false,
+			"isSequence": false,
+			"isString": false,
+			"isToggle": false,
+			"max": [
+				1.0
+			],
+			"menuIndex": 0,
+			"menuSource": "",
+			"min": [
+				0.0
+			],
+			"mode": [
+				"CONSTANT"
+			],
+			"normMax": [
+				1.0
+			],
+			"normMin": [
+				0.0
+			],
+			"order": 12.0,
+			"owner": "/project1/SIMPLE_UI1",
+			"parGroup": [
+				"ParGroup",
+				"/project1/SIMPLE_UI1",
+				"Colmode"
+			],
+			"password": false,
+			"prevMode": [
+				"CONSTANT"
+			],
+			"sequenceBlock": null,
+			"styleCloneImmune": false,
+			"subLabel": "Colmode",
+			"tuplet": [
+				"Colmode"
+			],
+			"val": [
+				"rgb"
+			],
+			"valid": true,
+			"vecIndex": 0
+		},
+		"Maxmenuoptions": {
+			"name": "Maxmenuoptions",
+			"tupletName": "Maxmenuoptions",
+			"label": "Max Menu Options (before scroll)",
+			"page": "STYLE",
+			"sequence": null,
+			"style": "Int",
+			"size": 1,
+			"defaultMode": [
+				"CONSTANT"
+			],
+			"default": [
+				6
+			],
+			"defaultExpr": [
+				""
+			],
+			"defaultBindExpr": [
+				""
+			],
+			"enable": true,
+			"startSection": false,
+			"readOnly": false,
+			"enableExpr": null,
+			"help": "",
+			"min": [
+				3.0
+			],
+			"max": [
+				1.0
+			],
+			"normMin": [
+				3.0
+			],
+			"normMax": [
+				16.0
+			],
+			"clampMin": [
+				true
+			],
+			"clampMax": [
+				false
+			],
+			"bindExpr": [
+				null
+			],
+			"bindRange": false,
+			"collapsable": false,
+			"collapser": false,
+			"exportOP": [
+				null
+			],
+			"exportSource": [
+				null
+			],
+			"expr": [
+				null
+			],
+			"hidden": false,
+			"index": 157,
+			"isCustom": true,
+			"isDefault": true,
+			"isFloat": false,
+			"isInt": true,
+			"isMenu": false,
+			"isMomentary": false,
+			"isNumber": true,
+			"isOP": false,
+			"isPulse": false,
+			"isPython": false,
+			"isSequence": false,
+			"isString": false,
+			"isToggle": false,
+			"menuIndex": null,
+			"menuLabels": null,
+			"menuNames": null,
+			"menuSource": "",
+			"mode": [
+				"CONSTANT"
+			],
+			"normVal": 0.23076923076923078,
+			"order": 13.0,
+			"owner": "/project1/SIMPLE_UI1",
+			"parGroup": [
+				"ParGroup",
+				"/project1/SIMPLE_UI1",
+				"Maxmenuoptions"
+			],
+			"password": false,
+			"prevMode": [
+				"CONSTANT"
+			],
+			"sequenceBlock": null,
+			"styleCloneImmune": false,
+			"subLabel": "Maxmenuoptions",
+			"tuplet": [
+				"Maxmenuoptions"
+			],
+			"val": [
+				6
+			],
+			"valid": true,
+			"vecIndex": 0
+		},
+		"Knobsensitivity": {
+			"name": "Knobsensitivity",
+			"tupletName": "Knobsensitivity",
+			"label": "Knob Sensitivity",
+			"page": "STYLE",
+			"sequence": null,
+			"style": "Float",
+			"size": 1,
+			"defaultMode": [
+				"CONSTANT"
+			],
+			"default": [
+				0.4
+			],
+			"defaultExpr": [
+				""
+			],
+			"defaultBindExpr": [
+				""
+			],
+			"enable": true,
+			"startSection": false,
+			"readOnly": false,
+			"enableExpr": null,
+			"help": "",
+			"min": [
+				0.0
+			],
+			"max": [
+				1.0
+			],
+			"normMin": [
+				0.1
+			],
+			"normMax": [
+				1.0
+			],
+			"clampMin": [
+				false
+			],
+			"clampMax": [
+				false
+			],
+			"bindExpr": [
+				null
+			],
+			"bindRange": false,
+			"collapsable": false,
+			"collapser": false,
+			"exportOP": [
+				null
+			],
+			"exportSource": [
+				null
+			],
+			"expr": [
+				null
+			],
+			"hidden": false,
+			"index": 160,
+			"isCustom": true,
+			"isDefault": true,
+			"isFloat": true,
+			"isInt": false,
+			"isMenu": false,
+			"isMomentary": false,
+			"isNumber": true,
+			"isOP": false,
+			"isPulse": false,
+			"isPython": false,
+			"isSequence": false,
+			"isString": false,
+			"isToggle": false,
+			"menuIndex": null,
+			"menuLabels": null,
+			"menuNames": null,
+			"menuSource": "",
+			"mode": [
+				"CONSTANT"
+			],
+			"normVal": 0.33333333333333337,
+			"order": 14.0,
+			"owner": "/project1/SIMPLE_UI1",
+			"parGroup": [
+				"ParGroup",
+				"/project1/SIMPLE_UI1",
+				"Knobsensitivity"
+			],
+			"password": false,
+			"prevMode": [
+				"CONSTANT"
+			],
+			"sequenceBlock": null,
+			"styleCloneImmune": false,
+			"subLabel": "Knobsensitivity",
+			"tuplet": [
+				"Knobsensitivity"
+			],
+			"val": [
+				0.4
+			],
+			"valid": true,
+			"vecIndex": 0
+		},
+		"Stackelements": {
+			"name": "Stackelements",
+			"tupletName": "Stackelements",
+			"label": "Stack Elements",
+			"page": "STYLE",
+			"sequence": null,
+			"style": "Toggle",
+			"size": 1,
+			"defaultMode": [
+				"CONSTANT"
+			],
+			"default": [
+				true
+			],
+			"defaultExpr": [
+				""
+			],
+			"defaultBindExpr": [
+				""
+			],
+			"enable": true,
+			"startSection": false,
+			"readOnly": false,
+			"enableExpr": null,
+			"help": "",
+			"bindExpr": [
+				null
+			],
+			"bindRange": false,
+			"clampMax": [
+				false
+			],
+			"clampMin": [
+				false
+			],
+			"collapsable": false,
+			"collapser": false,
+			"exportOP": [
+				null
+			],
+			"exportSource": [
+				null
+			],
+			"expr": [
+				null
+			],
+			"hidden": false,
+			"index": 162,
+			"isCustom": true,
+			"isDefault": true,
+			"isFloat": false,
+			"isInt": false,
+			"isMenu": false,
+			"isMomentary": false,
+			"isNumber": false,
+			"isOP": false,
+			"isPulse": false,
+			"isPython": false,
+			"isSequence": false,
+			"isString": false,
+			"isToggle": true,
+			"max": [
+				1.0
+			],
+			"menuIndex": null,
+			"menuLabels": [
+				"Off",
+				"On"
+			],
+			"menuNames": [
+				"off",
+				"on"
+			],
+			"menuSource": "",
+			"min": [
+				0.0
+			],
+			"mode": [
+				"CONSTANT"
+			],
+			"normMax": [
+				1.0
+			],
+			"normMin": [
+				0.0
+			],
+			"normVal": 1.0,
+			"order": 15.0,
+			"owner": "/project1/SIMPLE_UI1",
+			"parGroup": [
+				"ParGroup",
+				"/project1/SIMPLE_UI1",
+				"Stackelements"
+			],
+			"password": false,
+			"prevMode": [
+				"CONSTANT"
+			],
+			"sequenceBlock": null,
+			"styleCloneImmune": false,
+			"subLabel": "Stackelements",
+			"tuplet": [
+				"Stackelements"
+			],
+			"val": [
+				true
+			],
+			"valid": true,
+			"vecIndex": 0
+		}
+	},
+	"COMMON": {
+		"Layoutconfig": {
+			"name": "Layoutconfig",
+			"tupletName": "Layoutconfig",
+			"label": "LAYOUT / CONFIG",
+			"page": "COMMON",
+			"sequence": null,
+			"style": "Header",
+			"size": 1,
+			"defaultMode": [
+				"CONSTANT"
+			],
+			"default": [
+				""
+			],
+			"defaultExpr": [
+				""
+			],
+			"defaultBindExpr": [
+				""
+			],
+			"enable": true,
+			"startSection": false,
+			"readOnly": false,
+			"enableExpr": null,
+			"help": "",
+			"bindExpr": [
+				null
+			],
+			"bindRange": false,
+			"clampMax": [
+				false
+			],
+			"clampMin": [
+				false
+			],
+			"collapsable": false,
+			"collapser": false,
+			"exportOP": [
+				null
+			],
+			"exportSource": [
+				null
+			],
+			"expr": [
+				null
+			],
+			"hidden": false,
+			"index": 147,
+			"isCustom": true,
+			"isDefault": true,
+			"isFloat": false,
+			"isInt": false,
+			"isMenu": false,
+			"isMomentary": false,
+			"isNumber": false,
+			"isOP": false,
+			"isPulse": false,
+			"isPython": false,
+			"isSequence": false,
+			"isString": true,
+			"isToggle": false,
+			"max": [
+				1.0
+			],
+			"menuIndex": null,
+			"menuLabels": null,
+			"menuNames": null,
+			"menuSource": "",
+			"min": [
+				0.0
+			],
+			"mode": [
+				"CONSTANT"
+			],
+			"normMax": [
+				1.0
+			],
+			"normMin": [
+				0.0
+			],
+			"order": 0.0,
+			"owner": "/project1/SIMPLE_UI1",
+			"parGroup": [
+				"ParGroup",
+				"/project1/SIMPLE_UI1",
+				"Layoutconfig"
+			],
+			"password": false,
+			"prevMode": [
+				"CONSTANT"
+			],
+			"sequenceBlock": null,
+			"styleCloneImmune": false,
+			"subLabel": "Layoutconfig",
+			"tuplet": [
+				"Layoutconfig"
+			],
+			"val": [
+				""
+			],
+			"valid": true,
+			"vecIndex": 0
+		},
+		"Configdat": {
+			"name": "Configdat",
+			"tupletName": "Configdat",
+			"label": "Config DAT",
+			"page": "COMMON",
+			"sequence": null,
+			"style": "DAT",
+			"size": 1,
+			"defaultMode": [
+				"CONSTANT"
+			],
+			"default": [
+				""
+			],
+			"defaultExpr": [
+				""
+			],
+			"defaultBindExpr": [
+				""
+			],
+			"enable": true,
+			"startSection": true,
+			"readOnly": false,
+			"enableExpr": null,
+			"help": "",
+			"bindExpr": [
+				null
+			],
+			"bindRange": false,
+			"clampMax": [
+				false
+			],
+			"clampMin": [
+				false
+			],
+			"collapsable": false,
+			"collapser": false,
+			"exportOP": [
+				null
+			],
+			"exportSource": [
+				null
+			],
+			"expr": [
+				null
+			],
+			"hidden": false,
+			"index": 138,
+			"isCustom": true,
+			"isDefault": true,
+			"isFloat": false,
+			"isInt": false,
+			"isMenu": false,
+			"isMomentary": false,
+			"isNumber": false,
+			"isOP": true,
+			"isPulse": false,
+			"isPython": false,
+			"isSequence": false,
+			"isString": false,
+			"isToggle": false,
+			"max": [
+				1.0
+			],
+			"menuIndex": null,
+			"menuLabels": null,
+			"menuNames": null,
+			"menuSource": "",
+			"min": [
+				0.0
+			],
+			"mode": [
+				"CONSTANT"
+			],
+			"normMax": [
+				1.0
+			],
+			"normMin": [
+				0.0
+			],
+			"order": 1.0,
+			"owner": "/project1/SIMPLE_UI1",
+			"parGroup": [
+				"ParGroup",
+				"/project1/SIMPLE_UI1",
+				"Configdat"
+			],
+			"password": false,
+			"prevMode": [
+				"CONSTANT"
+			],
+			"sequenceBlock": null,
+			"styleCloneImmune": false,
+			"subLabel": "Configdat",
+			"tuplet": [
+				"Configdat"
+			],
+			"val": [
+				""
+			],
+			"valid": true,
+			"vecIndex": 0
+		},
+		"Loadfromconfig": {
+			"name": "Loadfromconfig",
+			"tupletName": "Loadfromconfig",
+			"label": "Load From Config DAT",
+			"page": "COMMON",
+			"sequence": null,
+			"style": "Pulse",
+			"size": 1,
+			"defaultMode": [
+				"CONSTANT"
+			],
+			"default": [
+				false
+			],
+			"defaultExpr": [
+				""
+			],
+			"defaultBindExpr": [
+				""
+			],
+			"enable": true,
+			"startSection": false,
+			"readOnly": false,
+			"enableExpr": null,
+			"help": "",
+			"bindExpr": [
+				null
+			],
+			"bindRange": false,
+			"clampMax": [
+				false
+			],
+			"clampMin": [
+				false
+			],
+			"collapsable": false,
+			"collapser": false,
+			"exportOP": [
+				null
+			],
+			"exportSource": [
+				null
+			],
+			"expr": [
+				null
+			],
+			"hidden": false,
+			"index": 142,
+			"isCustom": true,
+			"isDefault": true,
+			"isFloat": false,
+			"isInt": false,
+			"isMenu": false,
+			"isMomentary": false,
+			"isNumber": false,
+			"isOP": false,
+			"isPulse": true,
+			"isPython": false,
+			"isSequence": false,
+			"isString": false,
+			"isToggle": false,
+			"max": [
+				1.0
+			],
+			"menuIndex": null,
+			"menuLabels": null,
+			"menuNames": null,
+			"menuSource": "",
+			"min": [
+				0.0
+			],
+			"mode": [
+				"CONSTANT"
+			],
+			"normMax": [
+				1.0
+			],
+			"normMin": [
+				0.0
+			],
+			"normVal": 0.0,
+			"order": 2.0,
+			"owner": "/project1/SIMPLE_UI1",
+			"parGroup": [
+				"ParGroup",
+				"/project1/SIMPLE_UI1",
+				"Loadfromconfig"
+			],
+			"password": false,
+			"prevMode": [
+				"CONSTANT"
+			],
+			"sequenceBlock": null,
+			"styleCloneImmune": false,
+			"subLabel": "Loadfromconfig",
+			"tuplet": [
+				"Loadfromconfig"
+			],
+			"val": [
+				0
+			],
+			"valid": true,
+			"vecIndex": 0
+		},
+		"Savecurrentconfig": {
+			"name": "Savecurrentconfig",
+			"tupletName": "Savecurrentconfig",
+			"label": "Save Current Layout",
+			"page": "COMMON",
+			"sequence": null,
+			"style": "Pulse",
+			"size": 1,
+			"defaultMode": [
+				"CONSTANT"
+			],
+			"default": [
+				false
+			],
+			"defaultExpr": [
+				""
+			],
+			"defaultBindExpr": [
+				""
+			],
+			"enable": true,
+			"startSection": true,
+			"readOnly": false,
+			"enableExpr": null,
+			"help": "",
+			"bindExpr": [
+				null
+			],
+			"bindRange": false,
+			"clampMax": [
+				false
+			],
+			"clampMin": [
+				false
+			],
+			"collapsable": false,
+			"collapser": false,
+			"exportOP": [
+				null
+			],
+			"exportSource": [
+				null
+			],
+			"expr": [
+				null
+			],
+			"hidden": false,
+			"index": 143,
+			"isCustom": true,
+			"isDefault": true,
+			"isFloat": false,
+			"isInt": false,
+			"isMenu": false,
+			"isMomentary": false,
+			"isNumber": false,
+			"isOP": false,
+			"isPulse": true,
+			"isPython": false,
+			"isSequence": false,
+			"isString": false,
+			"isToggle": false,
+			"max": [
+				1.0
+			],
+			"menuIndex": null,
+			"menuLabels": null,
+			"menuNames": null,
+			"menuSource": "",
+			"min": [
+				0.0
+			],
+			"mode": [
+				"CONSTANT"
+			],
+			"normMax": [
+				1.0
+			],
+			"normMin": [
+				0.0
+			],
+			"normVal": 0.0,
+			"order": 3.0,
+			"owner": "/project1/SIMPLE_UI1",
+			"parGroup": [
+				"ParGroup",
+				"/project1/SIMPLE_UI1",
+				"Savecurrentconfig"
+			],
+			"password": false,
+			"prevMode": [
+				"CONSTANT"
+			],
+			"sequenceBlock": null,
+			"styleCloneImmune": false,
+			"subLabel": "Savecurrentconfig",
+			"tuplet": [
+				"Savecurrentconfig"
+			],
+			"val": [
+				0
+			],
+			"valid": true,
+			"vecIndex": 0
+		},
+		"Clearcurrentlayout": {
+			"name": "Clearcurrentlayout",
+			"tupletName": "Clearcurrentlayout",
+			"label": "Clear Current Layout",
+			"page": "COMMON",
+			"sequence": null,
+			"style": "Pulse",
+			"size": 1,
+			"defaultMode": [
+				"CONSTANT"
+			],
+			"default": [
+				false
+			],
+			"defaultExpr": [
+				""
+			],
+			"defaultBindExpr": [
+				""
+			],
+			"enable": true,
+			"startSection": false,
+			"readOnly": false,
+			"enableExpr": null,
+			"help": "",
+			"bindExpr": [
+				null
+			],
+			"bindRange": false,
+			"clampMax": [
+				false
+			],
+			"clampMin": [
+				false
+			],
+			"collapsable": false,
+			"collapser": false,
+			"exportOP": [
+				null
+			],
+			"exportSource": [
+				null
+			],
+			"expr": [
+				null
+			],
+			"hidden": false,
+			"index": 146,
+			"isCustom": true,
+			"isDefault": true,
+			"isFloat": false,
+			"isInt": false,
+			"isMenu": false,
+			"isMomentary": false,
+			"isNumber": false,
+			"isOP": false,
+			"isPulse": true,
+			"isPython": false,
+			"isSequence": false,
+			"isString": false,
+			"isToggle": false,
+			"max": [
+				1.0
+			],
+			"menuIndex": null,
+			"menuLabels": null,
+			"menuNames": null,
+			"menuSource": "",
+			"min": [
+				0.0
+			],
+			"mode": [
+				"CONSTANT"
+			],
+			"normMax": [
+				1.0
+			],
+			"normMin": [
+				0.0
+			],
+			"normVal": 0.0,
+			"order": 4.0,
+			"owner": "/project1/SIMPLE_UI1",
+			"parGroup": [
+				"ParGroup",
+				"/project1/SIMPLE_UI1",
+				"Clearcurrentlayout"
+			],
+			"password": false,
+			"prevMode": [
+				"CONSTANT"
+			],
+			"sequenceBlock": null,
+			"styleCloneImmune": false,
+			"subLabel": "Clearcurrentlayout",
+			"tuplet": [
+				"Clearcurrentlayout"
+			],
+			"val": [
+				0
+			],
+			"valid": true,
+			"vecIndex": 0
+		},
+		"Modes": {
+			"name": "Modes",
+			"tupletName": "Modes",
+			"label": "MODES / PAGES",
+			"page": "COMMON",
+			"sequence": null,
+			"style": "Header",
+			"size": 1,
+			"defaultMode": [
+				"CONSTANT"
+			],
+			"default": [
+				""
+			],
+			"defaultExpr": [
+				""
+			],
+			"defaultBindExpr": [
+				""
+			],
+			"enable": true,
+			"startSection": true,
+			"readOnly": false,
+			"enableExpr": null,
+			"help": "",
+			"bindExpr": [
+				null
+			],
+			"bindRange": false,
+			"clampMax": [
+				false
+			],
+			"clampMin": [
+				false
+			],
+			"collapsable": false,
+			"collapser": false,
+			"exportOP": [
+				null
+			],
+			"exportSource": [
+				null
+			],
+			"expr": [
+				null
+			],
+			"hidden": false,
+			"index": 148,
+			"isCustom": true,
+			"isDefault": true,
+			"isFloat": false,
+			"isInt": false,
+			"isMenu": false,
+			"isMomentary": false,
+			"isNumber": false,
+			"isOP": false,
+			"isPulse": false,
+			"isPython": false,
+			"isSequence": false,
+			"isString": true,
+			"isToggle": false,
+			"max": [
+				1.0
+			],
+			"menuIndex": null,
+			"menuLabels": null,
+			"menuNames": null,
+			"menuSource": "",
+			"min": [
+				0.0
+			],
+			"mode": [
+				"CONSTANT"
+			],
+			"normMax": [
+				1.0
+			],
+			"normMin": [
+				0.0
+			],
+			"order": 5.0,
+			"owner": "/project1/SIMPLE_UI1",
+			"parGroup": [
+				"ParGroup",
+				"/project1/SIMPLE_UI1",
+				"Modes"
+			],
+			"password": false,
+			"prevMode": [
+				"CONSTANT"
+			],
+			"sequenceBlock": null,
+			"styleCloneImmune": false,
+			"subLabel": "Modes",
+			"tuplet": [
+				"Modes"
+			],
+			"val": [
+				""
+			],
+			"valid": true,
+			"vecIndex": 0
+		},
+		"Editmode": {
+			"name": "Editmode",
+			"tupletName": "Editmode",
+			"label": "Edit Mode",
+			"page": "COMMON",
+			"sequence": null,
+			"style": "Toggle",
+			"size": 1,
+			"defaultMode": [
+				"CONSTANT"
+			],
+			"default": [
+				false
+			],
+			"defaultExpr": [
+				""
+			],
+			"defaultBindExpr": [
+				""
+			],
+			"enable": true,
+			"startSection": true,
+			"readOnly": false,
+			"enableExpr": null,
+			"help": "",
+			"bindExpr": [
+				null
+			],
+			"bindRange": false,
+			"clampMax": [
+				false
+			],
+			"clampMin": [
+				false
+			],
+			"collapsable": false,
+			"collapser": false,
+			"exportOP": [
+				null
+			],
+			"exportSource": [
+				null
+			],
+			"expr": [
+				null
+			],
+			"hidden": false,
+			"index": 129,
+			"isCustom": true,
+			"isDefault": true,
+			"isFloat": false,
+			"isInt": false,
+			"isMenu": false,
+			"isMomentary": false,
+			"isNumber": false,
+			"isOP": false,
+			"isPulse": false,
+			"isPython": false,
+			"isSequence": false,
+			"isString": false,
+			"isToggle": true,
+			"max": [
+				1.0
+			],
+			"menuIndex": null,
+			"menuLabels": [
+				"Off",
+				"On"
+			],
+			"menuNames": [
+				"off",
+				"on"
+			],
+			"menuSource": "",
+			"min": [
+				0.0
+			],
+			"mode": [
+				"CONSTANT"
+			],
+			"normMax": [
+				1.0
+			],
+			"normMin": [
+				0.0
+			],
+			"normVal": 0.0,
+			"order": 6.0,
+			"owner": "/project1/SIMPLE_UI1",
+			"parGroup": [
+				"ParGroup",
+				"/project1/SIMPLE_UI1",
+				"Editmode"
+			],
+			"password": false,
+			"prevMode": [
+				"CONSTANT"
+			],
+			"sequenceBlock": null,
+			"styleCloneImmune": false,
+			"subLabel": "Editmode",
+			"tuplet": [
+				"Editmode"
+			],
+			"val": [
+				false
+			],
+			"valid": true,
+			"vecIndex": 0
+		},
+		"Showeditmodeonui": {
+			"name": "Showeditmodeonui",
+			"tupletName": "Showeditmodeonui",
+			"label": "Show Edit Mode On UI",
+			"page": "COMMON",
+			"sequence": null,
+			"style": "Toggle",
+			"size": 1,
+			"defaultMode": [
+				"CONSTANT"
+			],
+			"default": [
+				true
+			],
+			"defaultExpr": [
+				""
+			],
+			"defaultBindExpr": [
+				""
+			],
+			"enable": true,
+			"startSection": false,
+			"readOnly": false,
+			"enableExpr": null,
+			"help": "",
+			"bindExpr": [
+				null
+			],
+			"bindRange": false,
+			"clampMax": [
+				false
+			],
+			"clampMin": [
+				false
+			],
+			"collapsable": false,
+			"collapser": false,
+			"exportOP": [
+				null
+			],
+			"exportSource": [
+				null
+			],
+			"expr": [
+				null
+			],
+			"hidden": false,
+			"index": 141,
+			"isCustom": true,
+			"isDefault": true,
+			"isFloat": false,
+			"isInt": false,
+			"isMenu": false,
+			"isMomentary": false,
+			"isNumber": false,
+			"isOP": false,
+			"isPulse": false,
+			"isPython": false,
+			"isSequence": false,
+			"isString": false,
+			"isToggle": true,
+			"max": [
+				1.0
+			],
+			"menuIndex": null,
+			"menuLabels": [
+				"Off",
+				"On"
+			],
+			"menuNames": [
+				"off",
+				"on"
+			],
+			"menuSource": "",
+			"min": [
+				0.0
+			],
+			"mode": [
+				"CONSTANT"
+			],
+			"normMax": [
+				1.0
+			],
+			"normMin": [
+				0.0
+			],
+			"normVal": 1.0,
+			"order": 7.0,
+			"owner": "/project1/SIMPLE_UI1",
+			"parGroup": [
+				"ParGroup",
+				"/project1/SIMPLE_UI1",
+				"Showeditmodeonui"
+			],
+			"password": false,
+			"prevMode": [
+				"CONSTANT"
+			],
+			"sequenceBlock": null,
+			"styleCloneImmune": false,
+			"subLabel": "Showeditmodeonui",
+			"tuplet": [
+				"Showeditmodeonui"
+			],
+			"val": [
+				true
+			],
+			"valid": true,
+			"vecIndex": 0
+		},
+		"Expanded": {
+			"name": "Expanded",
+			"tupletName": "Expanded",
+			"label": "Expanded",
+			"page": "COMMON",
+			"sequence": null,
+			"style": "Toggle",
+			"size": 1,
+			"defaultMode": [
+				"CONSTANT"
+			],
+			"default": [
+				true
+			],
+			"defaultExpr": [
+				""
+			],
+			"defaultBindExpr": [
+				""
+			],
+			"enable": true,
+			"startSection": true,
+			"readOnly": false,
+			"enableExpr": null,
+			"help": "",
+			"bindExpr": [
+				null
+			],
+			"bindRange": false,
+			"clampMax": [
+				false
+			],
+			"clampMin": [
+				false
+			],
+			"collapsable": false,
+			"collapser": false,
+			"exportOP": [
+				null
+			],
+			"exportSource": [
+				null
+			],
+			"expr": [
+				null
+			],
+			"hidden": false,
+			"index": 132,
+			"isCustom": true,
+			"isDefault": true,
+			"isFloat": false,
+			"isInt": false,
+			"isMenu": false,
+			"isMomentary": false,
+			"isNumber": false,
+			"isOP": false,
+			"isPulse": false,
+			"isPython": false,
+			"isSequence": false,
+			"isString": false,
+			"isToggle": true,
+			"max": [
+				1.0
+			],
+			"menuIndex": null,
+			"menuLabels": [
+				"Off",
+				"On"
+			],
+			"menuNames": [
+				"off",
+				"on"
+			],
+			"menuSource": "",
+			"min": [
+				0.0
+			],
+			"mode": [
+				"CONSTANT"
+			],
+			"normMax": [
+				1.0
+			],
+			"normMin": [
+				0.0
+			],
+			"normVal": 1.0,
+			"order": 8.0,
+			"owner": "/project1/SIMPLE_UI1",
+			"parGroup": [
+				"ParGroup",
+				"/project1/SIMPLE_UI1",
+				"Expanded"
+			],
+			"password": false,
+			"prevMode": [
+				"CONSTANT"
+			],
+			"sequenceBlock": null,
+			"styleCloneImmune": false,
+			"subLabel": "Expanded",
+			"tuplet": [
+				"Expanded"
+			],
+			"val": [
+				true
+			],
+			"valid": true,
+			"vecIndex": 0
+		},
+		"Currentpage": {
+			"name": "Currentpage",
+			"tupletName": "Currentpage",
+			"label": "Current Page",
+			"page": "COMMON",
+			"sequence": null,
+			"style": "Int",
+			"size": 1,
+			"defaultMode": [
+				"CONSTANT"
+			],
+			"default": [
+				0
+			],
+			"defaultExpr": [
+				""
+			],
+			"defaultBindExpr": [
+				""
+			],
+			"enable": true,
+			"startSection": true,
+			"readOnly": false,
+			"enableExpr": null,
+			"help": "",
+			"min": [
+				0.0
+			],
+			"max": [
+				1.0
+			],
+			"normMin": [
+				0.0
+			],
+			"normMax": [
+				4.0
+			],
+			"clampMin": [
+				false
+			],
+			"clampMax": [
+				false
+			],
+			"bindExpr": [
+				null
+			],
+			"bindRange": false,
+			"collapsable": false,
+			"collapser": false,
+			"exportOP": [
+				null
+			],
+			"exportSource": [
+				null
+			],
+			"expr": [
+				null
+			],
+			"hidden": false,
+			"index": 133,
+			"isCustom": true,
+			"isDefault": true,
+			"isFloat": false,
+			"isInt": true,
+			"isMenu": false,
+			"isMomentary": false,
+			"isNumber": true,
+			"isOP": false,
+			"isPulse": false,
+			"isPython": false,
+			"isSequence": false,
+			"isString": false,
+			"isToggle": false,
+			"menuIndex": null,
+			"menuLabels": null,
+			"menuNames": null,
+			"menuSource": "",
+			"mode": [
+				"CONSTANT"
+			],
+			"normVal": 0.0,
+			"order": 9.0,
+			"owner": "/project1/SIMPLE_UI1",
+			"parGroup": [
+				"ParGroup",
+				"/project1/SIMPLE_UI1",
+				"Currentpage"
+			],
+			"password": false,
+			"prevMode": [
+				"CONSTANT"
+			],
+			"sequenceBlock": null,
+			"styleCloneImmune": false,
+			"subLabel": "Currentpage",
+			"tuplet": [
+				"Currentpage"
+			],
+			"val": [
+				0
+			],
+			"valid": true,
+			"vecIndex": 0
+		},
+		"Numpages": {
+			"name": "Numpages",
+			"tupletName": "Numpages",
+			"label": "Num Pages",
+			"page": "COMMON",
+			"sequence": null,
+			"style": "Int",
+			"size": 1,
+			"defaultMode": [
+				"CONSTANT"
+			],
+			"default": [
+				1
+			],
+			"defaultExpr": [
+				""
+			],
+			"defaultBindExpr": [
+				""
+			],
+			"enable": true,
+			"startSection": false,
+			"readOnly": false,
+			"enableExpr": null,
+			"help": "",
+			"min": [
+				1.0
+			],
+			"max": [
+				1.0
+			],
+			"normMin": [
+				1.0
+			],
+			"normMax": [
+				5.0
+			],
+			"clampMin": [
+				true
+			],
+			"clampMax": [
+				false
+			],
+			"bindExpr": [
+				null
+			],
+			"bindRange": false,
+			"collapsable": false,
+			"collapser": false,
+			"exportOP": [
+				null
+			],
+			"exportSource": [
+				null
+			],
+			"expr": [
+				null
+			],
+			"hidden": false,
+			"index": 140,
+			"isCustom": true,
+			"isDefault": true,
+			"isFloat": false,
+			"isInt": true,
+			"isMenu": false,
+			"isMomentary": false,
+			"isNumber": true,
+			"isOP": false,
+			"isPulse": false,
+			"isPython": false,
+			"isSequence": false,
+			"isString": false,
+			"isToggle": false,
+			"menuIndex": null,
+			"menuLabels": null,
+			"menuNames": null,
+			"menuSource": "",
+			"mode": [
+				"CONSTANT"
+			],
+			"normVal": 0.0,
+			"order": 10.0,
+			"owner": "/project1/SIMPLE_UI1",
+			"parGroup": [
+				"ParGroup",
+				"/project1/SIMPLE_UI1",
+				"Numpages"
+			],
+			"password": false,
+			"prevMode": [
+				"CONSTANT"
+			],
+			"sequenceBlock": null,
+			"styleCloneImmune": false,
+			"subLabel": "Numpages",
+			"tuplet": [
+				"Numpages"
+			],
+			"val": [
+				1
+			],
+			"valid": true,
+			"vecIndex": 0
+		},
+		"Midimapping": {
+			"name": "Midimapping",
+			"tupletName": "Midimapping",
+			"label": "MIDI MAPPING",
+			"page": "COMMON",
+			"sequence": null,
+			"style": "Header",
+			"size": 1,
+			"defaultMode": [
+				"CONSTANT"
+			],
+			"default": [
+				""
+			],
+			"defaultExpr": [
+				""
+			],
+			"defaultBindExpr": [
+				""
+			],
+			"enable": true,
+			"startSection": true,
+			"readOnly": false,
+			"enableExpr": null,
+			"help": "",
+			"bindExpr": [
+				null
+			],
+			"bindRange": false,
+			"clampMax": [
+				false
+			],
+			"clampMin": [
+				false
+			],
+			"collapsable": false,
+			"collapser": false,
+			"exportOP": [
+				null
+			],
+			"exportSource": [
+				null
+			],
+			"expr": [
+				null
+			],
+			"hidden": false,
+			"index": 149,
+			"isCustom": true,
+			"isDefault": true,
+			"isFloat": false,
+			"isInt": false,
+			"isMenu": false,
+			"isMomentary": false,
+			"isNumber": false,
+			"isOP": false,
+			"isPulse": false,
+			"isPython": false,
+			"isSequence": false,
+			"isString": true,
+			"isToggle": false,
+			"max": [
+				1.0
+			],
+			"menuIndex": null,
+			"menuLabels": null,
+			"menuNames": null,
+			"menuSource": "",
+			"min": [
+				0.0
+			],
+			"mode": [
+				"CONSTANT"
+			],
+			"normMax": [
+				1.0
+			],
+			"normMin": [
+				0.0
+			],
+			"order": 11.0,
+			"owner": "/project1/SIMPLE_UI1",
+			"parGroup": [
+				"ParGroup",
+				"/project1/SIMPLE_UI1",
+				"Midimapping"
+			],
+			"password": false,
+			"prevMode": [
+				"CONSTANT"
+			],
+			"sequenceBlock": null,
+			"styleCloneImmune": false,
+			"subLabel": "Midimapping",
+			"tuplet": [
+				"Midimapping"
+			],
+			"val": [
+				""
+			],
+			"valid": true,
+			"vecIndex": 0
+		},
+		"Midimap": {
+			"name": "Midimap",
+			"tupletName": "Midimap",
+			"label": "Midi Map",
+			"page": "COMMON",
+			"sequence": null,
+			"style": "Toggle",
+			"size": 1,
+			"defaultMode": [
+				"CONSTANT"
+			],
+			"default": [
+				false
+			],
+			"defaultExpr": [
+				""
+			],
+			"defaultBindExpr": [
+				""
+			],
+			"enable": true,
+			"startSection": true,
+			"readOnly": false,
+			"enableExpr": null,
+			"help": "",
+			"bindExpr": [
+				null
+			],
+			"bindRange": false,
+			"clampMax": [
+				false
+			],
+			"clampMin": [
+				false
+			],
+			"collapsable": false,
+			"collapser": false,
+			"exportOP": [
+				null
+			],
+			"exportSource": [
+				null
+			],
+			"expr": [
+				null
+			],
+			"hidden": false,
+			"index": 135,
+			"isCustom": true,
+			"isDefault": true,
+			"isFloat": false,
+			"isInt": false,
+			"isMenu": false,
+			"isMomentary": false,
+			"isNumber": false,
+			"isOP": false,
+			"isPulse": false,
+			"isPython": false,
+			"isSequence": false,
+			"isString": false,
+			"isToggle": true,
+			"max": [
+				1.0
+			],
+			"menuIndex": null,
+			"menuLabels": [
+				"Off",
+				"On"
+			],
+			"menuNames": [
+				"off",
+				"on"
+			],
+			"menuSource": "",
+			"min": [
+				0.0
+			],
+			"mode": [
+				"CONSTANT"
+			],
+			"normMax": [
+				1.0
+			],
+			"normMin": [
+				0.0
+			],
+			"normVal": 0.0,
+			"order": 12.0,
+			"owner": "/project1/SIMPLE_UI1",
+			"parGroup": [
+				"ParGroup",
+				"/project1/SIMPLE_UI1",
+				"Midimap"
+			],
+			"password": false,
+			"prevMode": [
+				"CONSTANT"
+			],
+			"sequenceBlock": null,
+			"styleCloneImmune": false,
+			"subLabel": "Midimap",
+			"tuplet": [
+				"Midimap"
+			],
+			"val": [
+				false
+			],
+			"valid": true,
+			"vecIndex": 0
+		},
+		"Midichop": {
+			"name": "Midichop",
+			"tupletName": "Midichop",
+			"label": "MIDI CHOP",
+			"page": "COMMON",
+			"sequence": null,
+			"style": "CHOP",
+			"size": 1,
+			"defaultMode": [
+				"CONSTANT"
+			],
+			"default": [
+				""
+			],
+			"defaultExpr": [
+				""
+			],
+			"defaultBindExpr": [
+				""
+			],
+			"enable": true,
+			"startSection": false,
+			"readOnly": false,
+			"enableExpr": null,
+			"help": "",
+			"bindExpr": [
+				null
+			],
+			"bindRange": false,
+			"clampMax": [
+				false
+			],
+			"clampMin": [
+				false
+			],
+			"collapsable": false,
+			"collapser": false,
+			"exportOP": [
+				null
+			],
+			"exportSource": [
+				null
+			],
+			"expr": [
+				null
+			],
+			"hidden": false,
+			"index": 136,
+			"isCustom": true,
+			"isDefault": true,
+			"isFloat": false,
+			"isInt": false,
+			"isMenu": false,
+			"isMomentary": false,
+			"isNumber": false,
+			"isOP": true,
+			"isPulse": false,
+			"isPython": false,
+			"isSequence": false,
+			"isString": false,
+			"isToggle": false,
+			"max": [
+				1.0
+			],
+			"menuIndex": null,
+			"menuLabels": null,
+			"menuNames": null,
+			"menuSource": "",
+			"min": [
+				0.0
+			],
+			"mode": [
+				"CONSTANT"
+			],
+			"normMax": [
+				1.0
+			],
+			"normMin": [
+				0.0
+			],
+			"order": 13.0,
+			"owner": "/project1/SIMPLE_UI1",
+			"parGroup": [
+				"ParGroup",
+				"/project1/SIMPLE_UI1",
+				"Midichop"
+			],
+			"password": false,
+			"prevMode": [
+				"CONSTANT"
+			],
+			"sequenceBlock": null,
+			"styleCloneImmune": false,
+			"subLabel": "Midichop",
+			"tuplet": [
+				"Midichop"
+			],
+			"val": [
+				""
+			],
+			"valid": true,
+			"vecIndex": 0
+		},
+		"Togglewithmidi": {
+			"name": "Togglewithmidi",
+			"tupletName": "Togglewithmidi",
+			"label": "Toggle With Midi",
+			"page": "COMMON",
+			"sequence": null,
+			"style": "Toggle",
+			"size": 1,
+			"defaultMode": [
+				"CONSTANT"
+			],
+			"default": [
+				true
+			],
+			"defaultExpr": [
+				""
+			],
+			"defaultBindExpr": [
+				""
+			],
+			"enable": true,
+			"startSection": false,
+			"readOnly": false,
+			"enableExpr": null,
+			"help": "",
+			"bindExpr": [
+				null
+			],
+			"bindRange": false,
+			"clampMax": [
+				false
+			],
+			"clampMin": [
+				false
+			],
+			"collapsable": false,
+			"collapser": false,
+			"exportOP": [
+				null
+			],
+			"exportSource": [
+				null
+			],
+			"expr": [
+				null
+			],
+			"hidden": false,
+			"index": 137,
+			"isCustom": true,
+			"isDefault": true,
+			"isFloat": false,
+			"isInt": false,
+			"isMenu": false,
+			"isMomentary": false,
+			"isNumber": false,
+			"isOP": false,
+			"isPulse": false,
+			"isPython": false,
+			"isSequence": false,
+			"isString": false,
+			"isToggle": true,
+			"max": [
+				1.0
+			],
+			"menuIndex": null,
+			"menuLabels": [
+				"Off",
+				"On"
+			],
+			"menuNames": [
+				"off",
+				"on"
+			],
+			"menuSource": "",
+			"min": [
+				0.0
+			],
+			"mode": [
+				"CONSTANT"
+			],
+			"normMax": [
+				1.0
+			],
+			"normMin": [
+				0.0
+			],
+			"normVal": 1.0,
+			"order": 14.0,
+			"owner": "/project1/SIMPLE_UI1",
+			"parGroup": [
+				"ParGroup",
+				"/project1/SIMPLE_UI1",
+				"Togglewithmidi"
+			],
+			"password": false,
+			"prevMode": [
+				"CONSTANT"
+			],
+			"sequenceBlock": null,
+			"styleCloneImmune": false,
+			"subLabel": "Togglewithmidi",
+			"tuplet": [
+				"Togglewithmidi"
+			],
+			"val": [
+				true
+			],
+			"valid": true,
+			"vecIndex": 0
+		},
+		"Midiinputrange": {
+			"name": "Midiinputrange",
+			"tupletName": "Midiinputrange",
+			"label": "Midi Input Range",
+			"page": "COMMON",
+			"sequence": null,
+			"style": "Menu",
+			"size": 1,
+			"defaultMode": [
+				"CONSTANT"
+			],
+			"default": [
+				"'zero to 127'"
+			],
+			"defaultExpr": [
+				""
+			],
+			"defaultBindExpr": [
+				""
+			],
+			"enable": true,
+			"startSection": false,
+			"readOnly": false,
+			"enableExpr": null,
+			"help": "",
+			"menuNames": [
+				"zero to one",
+				"zero to 127"
+			],
+			"menuLabels": [
+				"zero to one",
+				"zero to 127"
+			],
+			"bindExpr": [
+				null
+			],
+			"bindRange": false,
+			"clampMax": [
+				false
+			],
+			"clampMin": [
+				false
+			],
+			"collapsable": false,
+			"collapser": false,
+			"exportOP": [
+				null
+			],
+			"exportSource": [
+				null
+			],
+			"expr": [
+				null
+			],
+			"hidden": false,
+			"index": 144,
+			"isCustom": true,
+			"isDefault": true,
+			"isFloat": false,
+			"isInt": false,
+			"isMenu": true,
+			"isMomentary": false,
+			"isNumber": false,
+			"isOP": false,
+			"isPulse": false,
+			"isPython": false,
+			"isSequence": false,
+			"isString": false,
+			"isToggle": false,
+			"max": [
+				1.0
+			],
+			"menuIndex": 1,
+			"menuSource": "",
+			"min": [
+				0.0
+			],
+			"mode": [
+				"CONSTANT"
+			],
+			"normMax": [
+				1.0
+			],
+			"normMin": [
+				0.0
+			],
+			"order": 15.0,
+			"owner": "/project1/SIMPLE_UI1",
+			"parGroup": [
+				"ParGroup",
+				"/project1/SIMPLE_UI1",
+				"Midiinputrange"
+			],
+			"password": false,
+			"prevMode": [
+				"CONSTANT"
+			],
+			"sequenceBlock": null,
+			"styleCloneImmune": false,
+			"subLabel": "Midiinputrange",
+			"tuplet": [
+				"Midiinputrange"
+			],
+			"val": [
+				"zero to 127"
+			],
+			"valid": true,
+			"vecIndex": 0
+		},
+		"Removeallmidimappings": {
+			"name": "Removeallmidimappings",
+			"tupletName": "Removeallmidimappings",
+			"label": "Remove All Midi Mappings",
+			"page": "COMMON",
+			"sequence": null,
+			"style": "Pulse",
+			"size": 1,
+			"defaultMode": [
+				"CONSTANT"
+			],
+			"default": [
+				false
+			],
+			"defaultExpr": [
+				""
+			],
+			"defaultBindExpr": [
+				""
+			],
+			"enable": true,
+			"startSection": false,
+			"readOnly": false,
+			"enableExpr": null,
+			"help": "",
+			"bindExpr": [
+				null
+			],
+			"bindRange": false,
+			"clampMax": [
+				false
+			],
+			"clampMin": [
+				false
+			],
+			"collapsable": false,
+			"collapser": false,
+			"exportOP": [
+				null
+			],
+			"exportSource": [
+				null
+			],
+			"expr": [
+				null
+			],
+			"hidden": false,
+			"index": 145,
+			"isCustom": true,
+			"isDefault": true,
+			"isFloat": false,
+			"isInt": false,
+			"isMenu": false,
+			"isMomentary": false,
+			"isNumber": false,
+			"isOP": false,
+			"isPulse": true,
+			"isPython": false,
+			"isSequence": false,
+			"isString": false,
+			"isToggle": false,
+			"max": [
+				1.0
+			],
+			"menuIndex": null,
+			"menuLabels": null,
+			"menuNames": null,
+			"menuSource": "",
+			"min": [
+				0.0
+			],
+			"mode": [
+				"CONSTANT"
+			],
+			"normMax": [
+				1.0
+			],
+			"normMin": [
+				0.0
+			],
+			"normVal": 0.0,
+			"order": 16.0,
+			"owner": "/project1/SIMPLE_UI1",
+			"parGroup": [
+				"ParGroup",
+				"/project1/SIMPLE_UI1",
+				"Removeallmidimappings"
+			],
+			"password": false,
+			"prevMode": [
+				"CONSTANT"
+			],
+			"sequenceBlock": null,
+			"styleCloneImmune": false,
+			"subLabel": "Removeallmidimappings",
+			"tuplet": [
+				"Removeallmidimappings"
+			],
+			"val": [
+				0
+			],
+			"valid": true,
+			"vecIndex": 0
+		}
+	},
+	"(dev)": {
+		"Devfolder": {
+			"name": "Devfolder",
+			"tupletName": "Devfolder",
+			"label": "Dev Folder",
+			"page": "(dev)",
+			"sequence": null,
+			"style": "Folder",
+			"size": 1,
+			"defaultMode": [
+				"CONSTANT"
+			],
+			"default": [
+				""
+			],
+			"defaultExpr": [
+				""
+			],
+			"defaultBindExpr": [
+				""
+			],
+			"enable": true,
+			"startSection": false,
+			"readOnly": false,
+			"enableExpr": null,
+			"help": "",
+			"bindExpr": [
+				null
+			],
+			"bindRange": false,
+			"clampMax": [
+				false
+			],
+			"clampMin": [
+				false
+			],
+			"collapsable": false,
+			"collapser": false,
+			"exportOP": [
+				null
+			],
+			"exportSource": [
+				null
+			],
+			"expr": [
+				null
+			],
+			"hidden": false,
+			"index": 131,
+			"isCustom": true,
+			"isDefault": true,
+			"isFloat": false,
+			"isInt": false,
+			"isMenu": false,
+			"isMomentary": false,
+			"isNumber": false,
+			"isOP": false,
+			"isPulse": false,
+			"isPython": false,
+			"isSequence": false,
+			"isString": true,
+			"isToggle": false,
+			"max": [
+				1.0
+			],
+			"menuIndex": null,
+			"menuLabels": null,
+			"menuNames": null,
+			"menuSource": "",
+			"min": [
+				0.0
+			],
+			"mode": [
+				"CONSTANT"
+			],
+			"normMax": [
+				1.0
+			],
+			"normMin": [
+				0.0
+			],
+			"order": 0.0,
+			"owner": "/project1/SIMPLE_UI1",
+			"parGroup": [
+				"ParGroup",
+				"/project1/SIMPLE_UI1",
+				"Devfolder"
+			],
+			"password": false,
+			"prevMode": [
+				"CONSTANT"
+			],
+			"sequenceBlock": null,
+			"styleCloneImmune": false,
+			"subLabel": "Devfolder",
+			"tuplet": [
+				"Devfolder"
+			],
+			"val": [
+				""
+			],
+			"valid": true,
+			"vecIndex": 0
+		},
+		"Majorversion": {
+			"name": "Majorversion",
+			"tupletName": "Majorversion",
+			"label": "Major Version",
+			"page": "(dev)",
+			"sequence": null,
+			"style": "Str",
+			"size": 1,
+			"defaultMode": [
+				"CONSTANT"
+			],
+			"default": [
+				"0"
+			],
+			"defaultExpr": [
+				""
+			],
+			"defaultBindExpr": [
+				""
+			],
+			"enable": true,
+			"startSection": true,
+			"readOnly": true,
+			"enableExpr": null,
+			"help": "",
+			"bindExpr": [
+				null
+			],
+			"bindRange": false,
+			"clampMax": [
+				false
+			],
+			"clampMin": [
+				false
+			],
+			"collapsable": false,
+			"collapser": false,
+			"exportOP": [
+				null
+			],
+			"exportSource": [
+				null
+			],
+			"expr": [
+				null
+			],
+			"hidden": false,
+			"index": 151,
+			"isCustom": true,
+			"isDefault": true,
+			"isFloat": false,
+			"isInt": false,
+			"isMenu": false,
+			"isMomentary": false,
+			"isNumber": false,
+			"isOP": false,
+			"isPulse": false,
+			"isPython": false,
+			"isSequence": false,
+			"isString": true,
+			"isToggle": false,
+			"max": [
+				1.0
+			],
+			"menuIndex": null,
+			"menuLabels": null,
+			"menuNames": null,
+			"menuSource": "",
+			"min": [
+				0.0
+			],
+			"mode": [
+				"CONSTANT"
+			],
+			"normMax": [
+				1.0
+			],
+			"normMin": [
+				0.0
+			],
+			"normVal": 0.0,
+			"order": 1.0,
+			"owner": "/project1/SIMPLE_UI1",
+			"parGroup": [
+				"ParGroup",
+				"/project1/SIMPLE_UI1",
+				"Majorversion"
+			],
+			"password": false,
+			"prevMode": [
+				"CONSTANT"
+			],
+			"sequenceBlock": null,
+			"styleCloneImmune": false,
+			"subLabel": "Majorversion",
+			"tuplet": [
+				"Majorversion"
+			],
+			"val": [
+				"0"
+			],
+			"valid": true,
+			"vecIndex": 0
+		},
+		"Minorversion": {
+			"name": "Minorversion",
+			"tupletName": "Minorversion",
+			"label": "Minor Version",
+			"page": "(dev)",
+			"sequence": null,
+			"style": "Str",
+			"size": 1,
+			"defaultMode": [
+				"CONSTANT"
+			],
+			"default": [
+				"0.06"
+			],
+			"defaultExpr": [
+				""
+			],
+			"defaultBindExpr": [
+				""
+			],
+			"enable": true,
+			"startSection": false,
+			"readOnly": true,
+			"enableExpr": null,
+			"help": "",
+			"bindExpr": [
+				null
+			],
+			"bindRange": false,
+			"clampMax": [
+				false
+			],
+			"clampMin": [
+				false
+			],
+			"collapsable": false,
+			"collapser": false,
+			"exportOP": [
+				null
+			],
+			"exportSource": [
+				null
+			],
+			"expr": [
+				null
+			],
+			"hidden": false,
+			"index": 150,
+			"isCustom": true,
+			"isDefault": true,
+			"isFloat": false,
+			"isInt": false,
+			"isMenu": false,
+			"isMomentary": false,
+			"isNumber": false,
+			"isOP": false,
+			"isPulse": false,
+			"isPython": false,
+			"isSequence": false,
+			"isString": true,
+			"isToggle": false,
+			"max": [
+				1.0
+			],
+			"menuIndex": null,
+			"menuLabels": null,
+			"menuNames": null,
+			"menuSource": "",
+			"min": [
+				0.0
+			],
+			"mode": [
+				"CONSTANT"
+			],
+			"normMax": [
+				1.0
+			],
+			"normMin": [
+				0.0
+			],
+			"normVal": 0.06,
+			"order": 2.0,
+			"owner": "/project1/SIMPLE_UI1",
+			"parGroup": [
+				"ParGroup",
+				"/project1/SIMPLE_UI1",
+				"Minorversion"
+			],
+			"password": false,
+			"prevMode": [
+				"CONSTANT"
+			],
+			"sequenceBlock": null,
+			"styleCloneImmune": false,
+			"subLabel": "Minorversion",
+			"tuplet": [
+				"Minorversion"
+			],
+			"val": [
+				"0.06"
+			],
+			"valid": true,
+			"vecIndex": 0
+		}
+	}
+}

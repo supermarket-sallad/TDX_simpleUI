@@ -1,0 +1,6 @@
+# TouchDesigner backups
+Backup/
+
+# TouchDesigner crash files
+CrashAutoSave.*
+TouchDesignerCrash.*

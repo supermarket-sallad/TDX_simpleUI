@@ -1,0 +1,10 @@
+name	r	g	b	a
+font_label	0.9	0.3	0.3	1.0
+highlight	0.8	0.2	0.2	1.0
+font	0.1	0.7	0.7	1.0
+font_faded	0.3	0.3	0.3	1.0
+bg0	0.2	0.2	0.2	0.8
+bg1	0.0	0.0	0.0	0.3
+linework	1.0	1.0	1.0	0.4
+slider_track	0.9	0.9	0.9	1.0
+accent	1.0	1.0	1.0	1.0
