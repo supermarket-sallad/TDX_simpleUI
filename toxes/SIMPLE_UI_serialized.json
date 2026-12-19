@@ -183,7 +183,7 @@
 			"normMin": [
 				0.0
 			],
-			"order": 1.0,
+			"order": 2.0,
 			"owner": "/project1/SIMPLE_UI1",
 			"parGroup": [
 				"ParGroup",
@@ -287,7 +287,7 @@
 				"CONSTANT"
 			],
 			"normVal": 0.25,
-			"order": 2.0,
+			"order": 3.0,
 			"owner": "/project1/SIMPLE_UI1",
 			"parGroup": [
 				"ParGroup",
@@ -390,7 +390,7 @@
 			"normMin": [
 				0.0
 			],
-			"order": 3.0,
+			"order": 4.0,
 			"owner": "/project1/SIMPLE_UI1",
 			"parGroup": [
 				"ParGroup",
@@ -494,7 +494,7 @@
 				"CONSTANT"
 			],
 			"normVal": 0.26881720430107525,
-			"order": 4.0,
+			"order": 5.0,
 			"owner": "/project1/SIMPLE_UI1",
 			"parGroup": [
 				"ParGroup",
@@ -598,7 +598,7 @@
 				"EXPRESSION"
 			],
 			"normVal": 0.0,
-			"order": 5.0,
+			"order": 6.0,
 			"owner": "/project1/SIMPLE_UI1",
 			"parGroup": [
 				"ParGroup",
@@ -702,7 +702,7 @@
 				"CONSTANT"
 			],
 			"normVal": 0.375,
-			"order": 6.0,
+			"order": 7.0,
 			"owner": "/project1/SIMPLE_UI1",
 			"parGroup": [
 				"ParGroup",
@@ -806,7 +806,7 @@
 				"CONSTANT"
 			],
 			"normVal": 0.5,
-			"order": 7.0,
+			"order": 8.0,
 			"owner": "/project1/SIMPLE_UI1",
 			"parGroup": [
 				"ParGroup",
@@ -910,7 +910,7 @@
 				"CONSTANT"
 			],
 			"normVal": 0.6666666666666666,
-			"order": 8.0,
+			"order": 9.0,
 			"owner": "/project1/SIMPLE_UI1",
 			"parGroup": [
 				"ParGroup",
@@ -1013,7 +1013,7 @@
 			"normMin": [
 				0.0
 			],
-			"order": 9.0,
+			"order": 10.0,
 			"owner": "/project1/SIMPLE_UI1",
 			"parGroup": [
 				"ParGroup",
@@ -1117,7 +1117,7 @@
 				0.0
 			],
 			"normVal": 0.0,
-			"order": 10.0,
+			"order": 11.0,
 			"owner": "/project1/SIMPLE_UI1",
 			"parGroup": [
 				"ParGroup",
@@ -1220,7 +1220,7 @@
 			"normMin": [
 				0.0
 			],
-			"order": 11.0,
+			"order": 12.0,
 			"owner": "/project1/SIMPLE_UI1",
 			"parGroup": [
 				"ParGroup",
@@ -1333,7 +1333,7 @@
 			"normMin": [
 				0.0
 			],
-			"order": 12.0,
+			"order": 13.0,
 			"owner": "/project1/SIMPLE_UI1",
 			"parGroup": [
 				"ParGroup",
@@ -1437,7 +1437,7 @@
 				"CONSTANT"
 			],
 			"normVal": 0.23076923076923078,
-			"order": 13.0,
+			"order": 14.0,
 			"owner": "/project1/SIMPLE_UI1",
 			"parGroup": [
 				"ParGroup",
@@ -1541,7 +1541,7 @@
 				"CONSTANT"
 			],
 			"normVal": 0.33333333333333337,
-			"order": 14.0,
+			"order": 15.0,
 			"owner": "/project1/SIMPLE_UI1",
 			"parGroup": [
 				"ParGroup",
@@ -1651,7 +1651,7 @@
 				0.0
 			],
 			"normVal": 1.0,
-			"order": 15.0,
+			"order": 16.0,
 			"owner": "/project1/SIMPLE_UI1",
 			"parGroup": [
 				"ParGroup",
@@ -1676,6 +1676,110 @@
 		}
 	},
 	"COMMON": {
+		"Help": {
+			"name": "Help",
+			"tupletName": "Help",
+			"label": "Help",
+			"page": "COMMON",
+			"sequence": null,
+			"style": "Pulse",
+			"size": 1,
+			"defaultMode": [
+				"CONSTANT"
+			],
+			"default": [
+				false
+			],
+			"defaultExpr": [
+				""
+			],
+			"defaultBindExpr": [
+				""
+			],
+			"enable": true,
+			"startSection": false,
+			"readOnly": false,
+			"enableExpr": null,
+			"help": "",
+			"bindExpr": [
+				null
+			],
+			"bindRange": false,
+			"clampMax": [
+				false
+			],
+			"clampMin": [
+				false
+			],
+			"collapsable": false,
+			"collapser": false,
+			"exportOP": [
+				null
+			],
+			"exportSource": [
+				null
+			],
+			"expr": [
+				null
+			],
+			"hidden": false,
+			"index": 166,
+			"isCustom": true,
+			"isDefault": true,
+			"isFloat": false,
+			"isInt": false,
+			"isMenu": false,
+			"isMomentary": false,
+			"isNumber": false,
+			"isOP": false,
+			"isPulse": true,
+			"isPython": false,
+			"isSequence": false,
+			"isString": false,
+			"isToggle": false,
+			"max": [
+				1.0
+			],
+			"menuIndex": null,
+			"menuLabels": null,
+			"menuNames": null,
+			"menuSource": "",
+			"min": [
+				0.0
+			],
+			"mode": [
+				"CONSTANT"
+			],
+			"normMax": [
+				1.0
+			],
+			"normMin": [
+				0.0
+			],
+			"normVal": 0.0,
+			"order": 0.0,
+			"owner": "/project1/SIMPLE_UI1",
+			"parGroup": [
+				"ParGroup",
+				"/project1/SIMPLE_UI1",
+				"Help"
+			],
+			"password": false,
+			"prevMode": [
+				"CONSTANT"
+			],
+			"sequenceBlock": null,
+			"styleCloneImmune": false,
+			"subLabel": "Help",
+			"tuplet": [
+				"Help"
+			],
+			"val": [
+				0
+			],
+			"valid": true,
+			"vecIndex": 0
+		},
 		"Layoutconfig": {
 			"name": "Layoutconfig",
 			"tupletName": "Layoutconfig",
@@ -1697,7 +1801,7 @@
 				""
 			],
 			"enable": true,
-			"startSection": false,
+			"startSection": true,
 			"readOnly": false,
 			"enableExpr": null,
 			"help": "",
@@ -1756,7 +1860,7 @@
 			"normMin": [
 				0.0
 			],
-			"order": 0.0,
+			"order": 1.0,
 			"owner": "/project1/SIMPLE_UI1",
 			"parGroup": [
 				"ParGroup",
@@ -1859,7 +1963,7 @@
 			"normMin": [
 				0.0
 			],
-			"order": 1.0,
+			"order": 2.0,
 			"owner": "/project1/SIMPLE_UI1",
 			"parGroup": [
 				"ParGroup",
@@ -1963,7 +2067,7 @@
 				0.0
 			],
 			"normVal": 0.0,
-			"order": 2.0,
+			"order": 3.0,
 			"owner": "/project1/SIMPLE_UI1",
 			"parGroup": [
 				"ParGroup",
@@ -2067,7 +2171,7 @@
 				0.0
 			],
 			"normVal": 0.0,
-			"order": 3.0,
+			"order": 4.0,
 			"owner": "/project1/SIMPLE_UI1",
 			"parGroup": [
 				"ParGroup",
@@ -2171,7 +2275,7 @@
 				0.0
 			],
 			"normVal": 0.0,
-			"order": 4.0,
+			"order": 5.0,
 			"owner": "/project1/SIMPLE_UI1",
 			"parGroup": [
 				"ParGroup",
@@ -2274,7 +2378,7 @@
 			"normMin": [
 				0.0
 			],
-			"order": 5.0,
+			"order": 6.0,
 			"owner": "/project1/SIMPLE_UI1",
 			"parGroup": [
 				"ParGroup",
@@ -2384,7 +2488,7 @@
 				0.0
 			],
 			"normVal": 0.0,
-			"order": 6.0,
+			"order": 7.0,
 			"owner": "/project1/SIMPLE_UI1",
 			"parGroup": [
 				"ParGroup",
@@ -2494,7 +2598,7 @@
 				0.0
 			],
 			"normVal": 1.0,
-			"order": 7.0,
+			"order": 8.0,
 			"owner": "/project1/SIMPLE_UI1",
 			"parGroup": [
 				"ParGroup",
@@ -2604,7 +2708,7 @@
 				0.0
 			],
 			"normVal": 1.0,
-			"order": 8.0,
+			"order": 9.0,
 			"owner": "/project1/SIMPLE_UI1",
 			"parGroup": [
 				"ParGroup",
@@ -2708,7 +2812,7 @@
 				"CONSTANT"
 			],
 			"normVal": 0.0,
-			"order": 9.0,
+			"order": 10.0,
 			"owner": "/project1/SIMPLE_UI1",
 			"parGroup": [
 				"ParGroup",
@@ -2812,7 +2916,7 @@
 				"CONSTANT"
 			],
 			"normVal": 0.0,
-			"order": 10.0,
+			"order": 11.0,
 			"owner": "/project1/SIMPLE_UI1",
 			"parGroup": [
 				"ParGroup",
@@ -2915,7 +3019,7 @@
 			"normMin": [
 				0.0
 			],
-			"order": 11.0,
+			"order": 12.0,
 			"owner": "/project1/SIMPLE_UI1",
 			"parGroup": [
 				"ParGroup",
@@ -3025,7 +3129,7 @@
 				0.0
 			],
 			"normVal": 0.0,
-			"order": 12.0,
+			"order": 13.0,
 			"owner": "/project1/SIMPLE_UI1",
 			"parGroup": [
 				"ParGroup",
@@ -3128,7 +3232,7 @@
 			"normMin": [
 				0.0
 			],
-			"order": 13.0,
+			"order": 14.0,
 			"owner": "/project1/SIMPLE_UI1",
 			"parGroup": [
 				"ParGroup",
@@ -3238,7 +3342,7 @@
 				0.0
 			],
 			"normVal": 1.0,
-			"order": 14.0,
+			"order": 15.0,
 			"owner": "/project1/SIMPLE_UI1",
 			"parGroup": [
 				"ParGroup",
@@ -3347,7 +3451,7 @@
 			"normMin": [
 				0.0
 			],
-			"order": 15.0,
+			"order": 16.0,
 			"owner": "/project1/SIMPLE_UI1",
 			"parGroup": [
 				"ParGroup",
@@ -3451,7 +3555,7 @@
 				0.0
 			],
 			"normVal": 0.0,
-			"order": 16.0,
+			"order": 17.0,
 			"owner": "/project1/SIMPLE_UI1",
 			"parGroup": [
 				"ParGroup",
