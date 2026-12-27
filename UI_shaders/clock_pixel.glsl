@@ -12,13 +12,13 @@ out vec4 oFragColor;
 
 
 float pModPolar(inout vec2 p, float repetitions) {
-	float angle = 2*PI/repetitions;
+	float angle = 2.0*PI/repetitions;
 	float a = atan(p.y, p.x) + angle/2.;
 	float r = length(p);
 	float c = floor(a/angle);
 	a = mod(a,angle) - angle/2.;
 	p = vec2(cos(a), sin(a))*r;
-	if (abs(c) >= (repetitions/2)) c = abs(c);
+	if (abs(c) >= (repetitions/2.0)) c = abs(c);
 	return c;
 }
 
@@ -44,13 +44,13 @@ float clockHand(vec2 uv, float thickness, float len, float normVal){
 }
 
 float clockface(vec2 uv){
-	float cd = (length(uv) - clockradius * 2);
+	float cd = (length(uv) - clockradius * 2.0);
 	vec2 ruv = uv ;
 	float id = pModPolar(ruv, 60.0);
 	float h = mod(id, 5.0) > 0.01? 0.5: 1.0;
-	float h3 = mod(id, 15) > 0.01? 1.0: 1.5;
+	float h3 = mod(id, 15.0) > 0.01? 1.0: 1.5;
 	h *= h3;
-	float r = rect(ruv - vec2(clockradius * 2, 0), vec2(0.04 * h, 0.0075 * h));
+	float r = rect(ruv - vec2(clockradius * 2.0, 0), vec2(0.04 * h, 0.0075 * h));
 	r = max(cd, r);
 	
 	return r;

@@ -12025,7 +12025,7 @@
 									},
 									"overshoot1": {
 										"mode": "CONSTANT",
-										"val": 0.10000000000000002
+										"val": 0.1
 									},
 									"overshoot2": {
 										"mode": "CONSTANT",
@@ -30783,7 +30783,7 @@
 							},
 							"Val": {
 								"mode": "CONSTANT",
-								"val": 0.86
+								"val": 0.76
 							},
 							"Rangex": {
 								"mode": "CONSTANT",
@@ -31787,7 +31787,7 @@
 								"pars": {
 									"pageindex": {
 										"mode": "CONSTANT",
-										"val": 5
+										"val": 3
 									},
 									"pixeldat": {
 										"mode": "EXPRESSION",
@@ -31823,7 +31823,7 @@
 									},
 									"vec0valuex": {
 										"mode": "EXPRESSION",
-										"expr": "parent.elem.par.Val"
+										"expr": "tdu.remap(parent.elem.par.Val, parent.elem.par.Rangex.eval(),  parent.elem.par.Rangey.eval(), 0.0, 1.0)"
 									},
 									"vec0valuey": {
 										"mode": "CONSTANT",
@@ -34651,10 +34651,6 @@
 									"iop": 1
 								},
 								"pars": {
-									"pageindex": {
-										"mode": "CONSTANT",
-										"val": 2
-									},
 									"text": {
 										"mode": "BIND",
 										"expr": "parent().par.Val.eval()",
@@ -34995,10 +34991,6 @@
 									"iop": 1
 								},
 								"pars": {
-									"pageindex": {
-										"mode": "CONSTANT",
-										"val": 2
-									},
 									"text": {
 										"mode": "BIND",
 										"expr": "parent().par.Val.eval()",
@@ -36896,7 +36888,7 @@
 							}
 						},
 						"content": {
-							"text": "const float radius = 16;\nconst float tension = 4;\n\nuniform vec4\n\tu_color0, u_color1;\n\t\nuniform bool\n\tu_editMode,\n\tu_midiMapMode;\n\t\nuniform int\n\tu_gradientMode;\n\n\n\nfloat sdSquircleBox(vec2 p, vec2 b, float r, float n){\n\tvec2 q = abs(p) - b + r;\n\tvec2 c = max(q, 0.0);\n\tfloat cornerDist = pow(pow(c.x, n) + pow(c.y, n), 1.0 / n);\n\treturn cornerDist + min(max(q.x, q.y), 0.0) - r;\n}\n\nfloat circle;\n\nout vec4 fragColor;\nvoid main()\n{\n\n\tvec2 size = TDPanelSize();\n\tvec2 pos  = TDPanelPos();\n\tfloat px  = TDPanelPixelSize();\n\tvec2 uv = TDPanelUV();\n\t\n\tvec2 coord = pos;\n\tvec2 halfSize = size / 2.0;\n\tfloat sqbox = sdSquircleBox(coord - halfSize, halfSize -4, radius, tension);\n\t\n\t\n\tfloat gradient;\n\tswitch(u_gradientMode){\n\tcase 0: gradient = smoothstep(0.0, 1.0, uv.y); break;\n\tcase 1: gradient = smoothstep(0.0, 1.0, uv.x); break;\n\tcase 2: gradient = smoothstep(0.0, 1.0, abs(uv.x  - uv.y )); break;\n\tcase 3: gradient = sqrt(exp(-abs(sqbox) * 0.1)); break;\n\tdefault: uv.y; break;\n\t}\n\t\n\n\t\t  //gradient = smoothstep(0.0, 0.5, 1.0 - abs(vUV.y * 2.0 - 1.0));\n\t\t  \n\t\t // gradient = smoothstep(0.0, 1.0, vUV.x);\n\t\t  \n\n\t\n\t\n\t\n\t\n\t\n\t\n\t\n\n\t\n\n\tvec4 col = mix(u_color0, u_color1, gradient);\n\n\n\t\n\t\n\n\tif(u_editMode){\n\t\tfloat editModeEdge = exp(-abs(sqbox) * 0.11);\n\t\tcol = mix(col, vec4(1,0,0,1), editModeEdge);\n\t}\n\t\n\tif(u_midiMapMode){\n\t\tfloat midiModeEdge = exp(-abs(sqbox) * 0.05);\n\t\tcol = mix(col, vec4(0,1,0,1), midiModeEdge);\n\t}\n\t\n\tvec4 color = vec4(col.rgba * smoothstep(1, 0, sqbox));\n\t\n//\tTDDither(color);\n\t\t\n\tfragColor = TDOutputSwizzle(color);\n}\n"
+							"text": "const float radius = 16.0;\nconst float tension = 4.0;\n\nuniform vec4\n\tu_color0, u_color1;\n\t\nuniform bool\n\tu_editMode,\n\tu_midiMapMode;\n\t\nuniform int\n\tu_gradientMode;\n\n\n\nfloat sdSquircleBox(vec2 p, vec2 b, float r, float n){\n\tvec2 q = abs(p) - b + r;\n\tvec2 c = max(q, 0.0);\n\tfloat cornerDist = pow(pow(c.x, n) + pow(c.y, n), 1.0 / n);\n\treturn cornerDist + min(max(q.x, q.y), 0.0) - r;\n}\n\nfloat circle;\n\nout vec4 fragColor;\nvoid main()\n{\n\n\tvec2 size = TDPanelSize();\n\tvec2 pos  = TDPanelPos();\n\tfloat px  = TDPanelPixelSize();\n\tvec2 uv = TDPanelUV();\n\t\n\tvec2 coord = pos;\n\tvec2 halfSize = size / 2.0;\n\tfloat sqbox = sdSquircleBox(coord - halfSize, halfSize - 4.0, radius, tension);\n\t\n\t\n\tfloat gradient;\n\tswitch(u_gradientMode){\n\tcase 0: gradient = smoothstep(0.0, 1.0, uv.y); break;\n\tcase 1: gradient = smoothstep(0.0, 1.0, uv.x); break;\n\tcase 2: gradient = smoothstep(0.0, 1.0, abs(uv.x  - uv.y )); break;\n\tcase 3: gradient = sqrt(exp(-abs(sqbox) * 0.1)); break;\n\tdefault: uv.y; break;\n\t}\n\t\n\n\t\t  //gradient = smoothstep(0.0, 0.5, 1.0 - abs(vUV.y * 2.0 - 1.0));\n\t\t  \n\t\t // gradient = smoothstep(0.0, 1.0, vUV.x);\n\t\t  \n\n\t\n\t\n\t\n\t\n\t\n\t\n\t\n\n\t\n\n\tvec4 col = mix(u_color0, u_color1, gradient);\n\n\n\t\n\t\n\n\tif(u_editMode){\n\t\tfloat editModeEdge = exp(-abs(sqbox) * 0.11);\n\t\tcol = mix(col, vec4(1,0,0,1), editModeEdge);\n\t}\n\t\n\tif(u_midiMapMode){\n\t\tfloat midiModeEdge = exp(-abs(sqbox) * 0.05);\n\t\tcol = mix(col, vec4(0,1,0,1), midiModeEdge);\n\t}\n\t\n\tvec4 color = vec4(col.rgba * smoothstep(1.0, 0.0, sqbox));\n\t\n//\tTDDither(color);\n\t\t\n\tfragColor = TDOutputSwizzle(color);\n}\n"
 						}
 					},
 					{
@@ -36947,7 +36939,7 @@
 							}
 						},
 						"content": {
-							"text": "const float radius = 16;\nconst float tension = 4;\n\nfloat sdSquircleBox(vec2 p, vec2 b, float r, float n){\n\tvec2 q = abs(p) - b + r;\n\tvec2 c = max(q, 0.0);\n\tfloat cornerDist = pow(pow(c.x, n) + pow(c.y, n), 1.0 / n);\n\treturn cornerDist + min(max(q.x, q.y), 0.0) - r;\n}\n\nuniform vec4\n\tu_accent;\nuniform float \n\tu_val;\n\nout vec4 oFragColor;\nvoid main()\n{\n\tvec2 pos = TDPanelPos();\n\tvec2 size = TDPanelSize();\n\tfloat pixel = TDPanelPixelSize();\n\n\tvec2 halfSize = size / 2.0;\n\t\n\tfloat boxSD = sdSquircleBox(pos - halfSize * vec2(1,2), halfSize * vec2(1,2), radius, tension);\n\tfloat box = smoothstep(0.5 * pixel, -0.5 * pixel, boxSD);\n\tvec4 color = vec4(1,1,1,box * u_val) * u_accent;\n\n\toFragColor = TDOutputSwizzle(color);\n}\n\n"
+							"text": "const float radius = 16.0;\nconst float tension = 4.0;\n\nfloat sdSquircleBox(vec2 p, vec2 b, float r, float n){\n\tvec2 q = abs(p) - b + r;\n\tvec2 c = max(q, 0.0);\n\tfloat cornerDist = pow(pow(c.x, n) + pow(c.y, n), 1.0 / n);\n\treturn cornerDist + min(max(q.x, q.y), 0.0) - r;\n}\n\nuniform vec4\n\tu_accent;\nuniform float \n\tu_val;\n\nout vec4 oFragColor;\nvoid main()\n{\n\tvec2 pos = TDPanelPos();\n\tvec2 size = TDPanelSize();\n\tfloat pixel = TDPanelPixelSize();\n\n\tvec2 halfSize = size / 2.0;\n\t\n\tfloat boxSD = sdSquircleBox(pos - halfSize * vec2(1,2), halfSize * vec2(1,2), radius, tension);\n\tfloat box = smoothstep(0.5 * pixel, -0.5 * pixel, boxSD);\n\tvec4 color = vec4(1,1,1,box * u_val) * u_accent;\n\n\toFragColor = TDOutputSwizzle(color);\n}\n\n"
 						}
 					},
 					{
@@ -37049,7 +37041,7 @@
 							}
 						},
 						"content": {
-							"text": "const float clockradius = 0.175;\nconst float tau = 3.14159 * 2.0;\nconst float PI = 3.14159;\n\nuniform vec4\n\tu_clock,\n\tu_fadedcolor,\n\tu_color;\n\t\nout vec4 oFragColor;\n\n\n\nfloat pModPolar(inout vec2 p, float repetitions) {\n\tfloat angle = 2*PI/repetitions;\n\tfloat a = atan(p.y, p.x) + angle/2.;\n\tfloat r = length(p);\n\tfloat c = floor(a/angle);\n\ta = mod(a,angle) - angle/2.;\n\tp = vec2(cos(a), sin(a))*r;\n\tif (abs(c) >= (repetitions/2)) c = abs(c);\n\treturn c;\n}\n\n\nmat2 rot(float a){\n\tfloat s = sin(a), c = cos(a);\n\treturn mat2(c,-s,s,c);\n}\n\nfloat rect(vec2 p, vec2 b){\n\tp = abs(p) - b;\n\tfloat d = max(p.x, p.y);\n\treturn d;\n}\n\nfloat clockHand(vec2 uv, float thickness, float len, float normVal){\n\tvec2 ruv = uv * rot(normVal * tau);\n\truv.y -= len * 0.9;\n\tfloat thiccmod = smoothstep(0.0, 0.25, abs(ruv.y - len)) * 0.8 + 0.2;\n\t//thiccmod *= smoothstep(0.5, 0.0, abs(ruv.y - len));\n\tfloat d = rect(ruv, vec2(thickness * thiccmod, len));\n\treturn d;\n}\n\nfloat clockface(vec2 uv){\n\tfloat cd = (length(uv) - clockradius * 2);\n\tvec2 ruv = uv ;\n\tfloat id = pModPolar(ruv, 60.0);\n\tfloat h = mod(id, 5.0) > 0.01? 0.5: 1.0;\n\tfloat h3 = mod(id, 15) > 0.01? 1.0: 1.5;\n\th *= h3;\n\tfloat r = rect(ruv - vec2(clockradius * 2, 0), vec2(0.04 * h, 0.0075 * h));\n\tr = max(cd, r);\n\t\n\treturn r;\n}\n\nvoid main()\n{\n\tvec2 size = TDPanelSize();\n\tvec2 uv = TDPanelUV() - 0.5;\n\tuv.x *= size.x / size.y;\n\t\n\tfloat normSec = u_clock.z / 60.0;\n\tfloat normMin = u_clock.y / 60.0 + normSec / 60.0;\n\tfloat normHour = u_clock.x / 12.0 + normMin / 12.0; \n\t\n\t\n\t\n\t\n\tvec4 color = vec4(0,0,0,0);\n\tfloat hourHandSD   = clockHand(uv, 0.02, 0.1, normHour);\n\tfloat minHandSD = clockHand(uv, 0.01, 0.15, normMin);\n\tfloat secHand  = clockHand(uv, 0.005, 0.17, normSec);\n\t\n\tfloat clockSD = min(hourHandSD, minHandSD);\n//\tclock = min(clock, clockface(uv));\n\tclockSD = min(clockSD, secHand);\n\tfloat clock = smoothstep(fwidth(clockSD), -fwidth(clockSD), clockSD); \n\tfloat clockfaceSD = clockface(uv);\n\tfloat cf = smoothstep(fwidth(clockfaceSD), -fwidth(clockfaceSD), clockfaceSD);\n\t\n\tcolor = vec4(1,1,1, clock) * u_color;\n\tcolor = mix(color, u_fadedcolor, cf);\n\toFragColor = TDOutputSwizzle(color);\n}\n\n"
+							"text": "const float clockradius = 0.175;\nconst float tau = 3.14159 * 2.0;\nconst float PI = 3.14159;\n\nuniform vec4\n\tu_clock,\n\tu_fadedcolor,\n\tu_color;\n\t\nout vec4 oFragColor;\n\n\n\nfloat pModPolar(inout vec2 p, float repetitions) {\n\tfloat angle = 2.0*PI/repetitions;\n\tfloat a = atan(p.y, p.x) + angle/2.;\n\tfloat r = length(p);\n\tfloat c = floor(a/angle);\n\ta = mod(a,angle) - angle/2.;\n\tp = vec2(cos(a), sin(a))*r;\n\tif (abs(c) >= (repetitions/2.0)) c = abs(c);\n\treturn c;\n}\n\n\nmat2 rot(float a){\n\tfloat s = sin(a), c = cos(a);\n\treturn mat2(c,-s,s,c);\n}\n\nfloat rect(vec2 p, vec2 b){\n\tp = abs(p) - b;\n\tfloat d = max(p.x, p.y);\n\treturn d;\n}\n\nfloat clockHand(vec2 uv, float thickness, float len, float normVal){\n\tvec2 ruv = uv * rot(normVal * tau);\n\truv.y -= len * 0.9;\n\tfloat thiccmod = smoothstep(0.0, 0.25, abs(ruv.y - len)) * 0.8 + 0.2;\n\t//thiccmod *= smoothstep(0.5, 0.0, abs(ruv.y - len));\n\tfloat d = rect(ruv, vec2(thickness * thiccmod, len));\n\treturn d;\n}\n\nfloat clockface(vec2 uv){\n\tfloat cd = (length(uv) - clockradius * 2.0);\n\tvec2 ruv = uv ;\n\tfloat id = pModPolar(ruv, 60.0);\n\tfloat h = mod(id, 5.0) > 0.01? 0.5: 1.0;\n\tfloat h3 = mod(id, 15.0) > 0.01? 1.0: 1.5;\n\th *= h3;\n\tfloat r = rect(ruv - vec2(clockradius * 2.0, 0), vec2(0.04 * h, 0.0075 * h));\n\tr = max(cd, r);\n\t\n\treturn r;\n}\n\nvoid main()\n{\n\tvec2 size = TDPanelSize();\n\tvec2 uv = TDPanelUV() - 0.5;\n\tuv.x *= size.x / size.y;\n\t\n\tfloat normSec = u_clock.z / 60.0;\n\tfloat normMin = u_clock.y / 60.0 + normSec / 60.0;\n\tfloat normHour = u_clock.x / 12.0 + normMin / 12.0; \n\t\n\t\n\t\n\t\n\tvec4 color = vec4(0,0,0,0);\n\tfloat hourHandSD   = clockHand(uv, 0.02, 0.1, normHour);\n\tfloat minHandSD = clockHand(uv, 0.01, 0.15, normMin);\n\tfloat secHand  = clockHand(uv, 0.005, 0.17, normSec);\n\t\n\tfloat clockSD = min(hourHandSD, minHandSD);\n//\tclock = min(clock, clockface(uv));\n\tclockSD = min(clockSD, secHand);\n\tfloat clock = smoothstep(fwidth(clockSD), -fwidth(clockSD), clockSD); \n\tfloat clockfaceSD = clockface(uv);\n\tfloat cf = smoothstep(fwidth(clockfaceSD), -fwidth(clockfaceSD), clockfaceSD);\n\t\n\tcolor = vec4(1,1,1, clock) * u_color;\n\tcolor = mix(color, u_fadedcolor, cf);\n\toFragColor = TDOutputSwizzle(color);\n}\n\n"
 						}
 					},
 					{
@@ -37100,7 +37092,7 @@
 							}
 						},
 						"content": {
-							"text": "const float radius = 10;\nconst float tension = 4;\nuniform vec4 \n\tu_color;\n\t\nfloat sdSquircleBox(vec2 p, vec2 b, float r, float n){\n\tvec2 q = abs(p) - b + r;\n\tvec2 c = max(q, 0.0);\n\tfloat cornerDist = pow(pow(c.x, n) + pow(c.y, n), 1.0 / n);\n\treturn cornerDist + min(max(q.x, q.y), 0.0) - r;\n}\n\nout vec4 oFragColor;\nvoid main()\n{\n\tvec2 pos = TDPanelPos();\n\tvec2 size = TDPanelSize();\n\tfloat pixel = TDPanelPixelSize();\n\n\tvec2 halfSize = size / 2.0;\n\t\n\tfloat boxSD = sdSquircleBox(pos - halfSize, halfSize * 0.8, radius, tension);\n\tfloat box = smoothstep(0.5 * pixel, -0.5 * pixel, boxSD);\n\tvec4 color = vec4(1,1,1,box ) * u_color;\n\n\toFragColor = TDOutputSwizzle(color);\n}\n\n"
+							"text": "const float radius = 10.0;\nconst float tension = 4.0;\nuniform vec4 \n\tu_color;\n\t\nfloat sdSquircleBox(vec2 p, vec2 b, float r, float n){\n\tvec2 q = abs(p) - b + r;\n\tvec2 c = max(q, 0.0);\n\tfloat cornerDist = pow(pow(c.x, n) + pow(c.y, n), 1.0 / n);\n\treturn cornerDist + min(max(q.x, q.y), 0.0) - r;\n}\n\nout vec4 oFragColor;\nvoid main()\n{\n\tvec2 pos = TDPanelPos();\n\tvec2 size = TDPanelSize();\n\tfloat pixel = TDPanelPixelSize();\n\n\tvec2 halfSize = size / 2.0;\n\t\n\tfloat boxSD = sdSquircleBox(pos - halfSize, halfSize * 0.8, radius, tension);\n\tfloat box = smoothstep(0.5 * pixel, -0.5 * pixel, boxSD);\n\tvec4 color = vec4(1,1,1,box ) * u_color;\n\n\toFragColor = TDOutputSwizzle(color);\n}\n\n"
 						}
 					},
 					{
@@ -37151,7 +37143,7 @@
 							}
 						},
 						"content": {
-							"text": "uniform vec2 \n\tu_hoveredUV, \n\tu_selectedUV;\n\nvec3 hsvtorgb(float h, float s, float v){\n\treturn TDHSVToRGB(vec3(h,s,v)); \n}\nvec3 hsvtorgb(vec3 hsv){\n\treturn TDHSVToRGB(hsv); \n}\n\nvec2 uvtoradial(vec2 uv){\n\t//-0.5..0.5\n\n\treturn vec2( atan(uv.y, uv.x) / (3.14159 * 2) + 0.5, length(uv)*2);\n}\nout vec4 oFragColor;\nvoid main()\n{\n\tconst float aspect = TDPanelSize().x / TDPanelSize().y;\n\t\n\tvec4 color = vec4(1,0,0,1);\n\n\n\tvec2 uv = TDPanelUV() - 0.5;\n\tvec2 grad = uvtoradial(uv);\n\tcolor.rgb = hsvtorgb(grad.x, grad.y, 1);\n\t\n\tfloat circ = length(uv) - 0.5;\n\tcirc = smoothstep(fwidth(circ), 0.0, circ);\n\tcolor *= circ;\n\t\n\tfloat hoveredCircle = length(uv - vec2(-0.45, 0.45)) - 0.05;\n\tfloat inCircle = length(u_hoveredUV - 0.5) - 0.5 < 0.0? 1.0 : 0.0;\n\tvec3 hoveredColor = hsvtorgb(vec3(uvtoradial(u_hoveredUV - 0.5), 1));\n\tcolor += vec4(hoveredColor, 1) * smoothstep(fwidth(hoveredCircle), 0, hoveredCircle) * inCircle * TDPanelInside();\n\t\n\t\n\tfloat selectedCircle = length(uv - u_selectedUV + 0.5) - 0.05;\n\tvec3 selectedcol = hsvtorgb(vec3(uvtoradial(u_selectedUV - 0.5), 1));\n\t\n\tfloat circleoutline = smoothstep(fwidth(selectedCircle), 0, abs(selectedCircle));\n\tfloat  selectcircle = smoothstep(fwidth(selectedCircle), 0, selectedCircle);\n\tcolor = mix(color, vec4(selectedcol, selectcircle), selectcircle);\n\tcolor *= 1.0 - circleoutline;\n\n\toFragColor = TDOutputSwizzle(color);\n}\n\n"
+							"text": "uniform vec2 \n\tu_hoveredUV, \n\tu_selectedUV;\n\nvec3 hsvtorgb(float h, float s, float v){\n\treturn TDHSVToRGB(vec3(h,s,v)); \n}\nvec3 hsvtorgb(vec3 hsv){\n\treturn TDHSVToRGB(hsv); \n}\n\nvec2 uvtoradial(vec2 uv){\n\t//-0.5..0.5\n\n\treturn vec2( atan(uv.y, uv.x) / (3.14159 * 2.0) + 0.5, length(uv)*2.0);\n}\nout vec4 oFragColor;\nvoid main()\n{\n\tfloat aspect = TDPanelSize().x / TDPanelSize().y;\n\t\n\tvec4 color = vec4(1,0,0,1);\n\n\n\tvec2 uv = TDPanelUV() - 0.5;\n\tvec2 grad = uvtoradial(uv);\n\tcolor.rgb = hsvtorgb(grad.x, grad.y, 1.0);\n\t\n\tfloat circ = length(uv) - 0.5;\n\tcirc = smoothstep(fwidth(circ), 0.0, circ);\n\tcolor *= circ;\n\t\n\tfloat hoveredCircle = length(uv - vec2(-0.45, 0.45)) - 0.05;\n\tfloat inCircle = length(u_hoveredUV - 0.5) - 0.5 < 0.0? 1.0 : 0.0;\n\tvec3 hoveredColor = hsvtorgb(vec3(uvtoradial(u_hoveredUV - 0.5), 1));\n\tcolor += vec4(hoveredColor, 1) * smoothstep(fwidth(hoveredCircle), 0.0, hoveredCircle) * inCircle * TDPanelInside();\n\t\n\t\n\tfloat selectedCircle = length(uv - u_selectedUV + 0.5) - 0.05;\n\tvec3 selectedcol = hsvtorgb(vec3(uvtoradial(u_selectedUV - 0.5), 1));\n\t\n\tfloat circleoutline = smoothstep(fwidth(selectedCircle), 0.0, abs(selectedCircle));\n\tfloat  selectcircle = smoothstep(fwidth(selectedCircle), 0.0, selectedCircle);\n\tcolor = mix(color, vec4(selectedcol, selectcircle), selectcircle);\n\tcolor *= 1.0 - circleoutline;\n\n\toFragColor = TDOutputSwizzle(color);\n}\n\n"
 						}
 					},
 					{
@@ -37202,7 +37194,7 @@
 							}
 						},
 						"content": {
-							"text": "uniform vec4 \t\n\tu_color;\n\t\nuniform bool\n\tu_incr;\n\nfloat rect(vec2 p, vec2 s){\n\tp = abs(p);\n\treturn max(p.x - s.x, p.y - s.y);\n}\n\n\nout vec4 oFragColor;\nvoid main()\n{\n\tvec4 color = vec4(0);\n\tvec2 pos = TDPanelPos();\n\tvec2 hsize = TDPanelSize() / 2.0;\n\tfloat px = TDPanelPixelSize();\n\t\n\tfloat scale = 1 + TDPanelInside() * 0.2;\n\tfloat d = rect(pos - hsize, vec2(3, 0.5) * scale);\n\tif(u_incr)\n\t\td = min(d, rect(pos - hsize, vec2(0.5, 3) * scale));\n\t\n\tcolor += vec4(1,1,1,smoothstep(px, 0, d)) * u_color;\n\t\n\toFragColor = TDOutputSwizzle(color);\n}\n\n"
+							"text": "uniform vec4 \t\n\tu_color;\n\t\nuniform bool\n\tu_incr;\n\nfloat rect(vec2 p, vec2 s){\n\tp = abs(p);\n\treturn max(p.x - s.x, p.y - s.y);\n}\n\n\nout vec4 oFragColor;\nvoid main()\n{\n\tvec4 color = vec4(0);\n\tvec2 pos = TDPanelPos();\n\tvec2 hsize = TDPanelSize() / 2.0;\n\tfloat px = TDPanelPixelSize();\n\t\n\tfloat scale = 1.0 + TDPanelInside() * 0.2;\n\tfloat d = rect(pos - hsize, vec2(3, 0.5) * scale);\n\tif(u_incr)\n\t\td = min(d, rect(pos - hsize, vec2(0.5, 3) * scale));\n\t\n\tcolor += vec4(1,1,1,smoothstep(px, 0.0, d)) * u_color;\n\t\n\toFragColor = TDOutputSwizzle(color);\n}\n\n"
 						}
 					},
 					{
@@ -37394,7 +37386,7 @@
 							}
 						},
 						"content": {
-							"text": "const float radius = 16;\nconst float tension = 4;\n\nuniform vec4\n\tu_color;\n\t\nuniform uvec4\n\tu_corner,\n\tu_edge,\n\tu_quadrant;\n\t\nfloat sdSquircleBox(vec2 p, vec2 b, float r, float n){\n\tvec2 q = abs(p) - b + r;\n\tvec2 c = max(q, 0.0);\n\tfloat cornerDist = pow(pow(c.x, n) + pow(c.y, n), 1.0 / n);\n\treturn cornerDist + min(max(q.x, q.y), 0.0) - r;\n}\n\nout vec4 oFragColor;\nvoid main()\n{\n\n\tconst float inset = 0.0;\n\tconst float radius = radius;\n\tconst float squircle = tension;\n\tconst float linewidth = 1.0;\n\t\n\tvec2 size = TDPanelSize();\n\tvec2 pos  = TDPanelPos();\n\tfloat px  = TDPanelPixelSize();\n\n\tfloat lineW = linewidth * px;\n\n\tbvec4 edge     = bvec4(u_edge);   // x = bottom, y = right, z = top, w = left\n\tbvec4 quadrant = bvec4(u_quadrant); // x = BL, y = BR, z = TR, w = TL\n\tbvec4 corner   = bvec4(u_corner); // x = BL, y = BR, z = TR, w = TL\n\n\tvec2 lo = vec2(inset + lineW * 0.5);\n\tvec2 hi = size - lo;\n\tfloat r = clamp(radius, 0.0, 0.5 * min(hi.x - lo.x, hi.y - lo.y));\n\n\tfloat ext = r + inset + 2.0 * lineW + px;\n\tif (!edge.x) lo.y = -ext;\n\tif (!edge.y) hi.x = size.x + ext;\n\tif (!edge.z) hi.y = size.y + ext;\n\tif (!edge.w) lo.x = -ext;\n\n\tvec2 center   = 0.5 * (lo + hi);\n\tvec2 halfSize = 0.5 * (hi - lo);\n\n\tfloat d = sdSquircleBox(pos - center, halfSize, r, squircle);\n\n\tfloat aa = max(fwidth(d), 1e-5);\n\tfloat alpha = clamp((lineW * 0.5 - abs(d)) / aa + 0.5, 0.0, 1.0);\n\n\tfloat cut = round((inset + r) / px) * px;\n\tvec2 cLo = vec2(cut);\n\tvec2 cHi = size - cLo;\n\tbool inL = pos.x < cLo.x, inR = pos.x > cHi.x;\n\tbool inB = pos.y < cLo.y, inT = pos.y > cHi.y;\n\n\t\n\tvec4 color = u_color * vec4(1,1,1,alpha); \n\n\toFragColor = TDOutputSwizzle(color);\n}\n"
+							"text": "const float radius = 16.0;\nconst float tension = 4.0;\n\nuniform vec4\n\tu_color;\n\t\nuniform uvec4\n\tu_corner,\n\tu_edge,\n\tu_quadrant;\n\t\nfloat sdSquircleBox(vec2 p, vec2 b, float r, float n){\n\tvec2 q = abs(p) - b + r;\n\tvec2 c = max(q, 0.0);\n\tfloat cornerDist = pow(pow(c.x, n) + pow(c.y, n), 1.0 / n);\n\treturn cornerDist + min(max(q.x, q.y), 0.0) - r;\n}\n\nout vec4 oFragColor;\nvoid main()\n{\n\n\tconst float inset = 0.0;\n\tconst float radius = radius;\n\tconst float squircle = tension;\n\tconst float linewidth = 1.0;\n\t\n\tvec2 size = TDPanelSize();\n\tvec2 pos  = TDPanelPos();\n\tfloat px  = TDPanelPixelSize();\n\n\tfloat lineW = linewidth * px;\n\n\tbvec4 edge     = bvec4(u_edge);   // x = bottom, y = right, z = top, w = left\n\tbvec4 quadrant = bvec4(u_quadrant); // x = BL, y = BR, z = TR, w = TL\n\tbvec4 corner   = bvec4(u_corner); // x = BL, y = BR, z = TR, w = TL\n\n\tvec2 lo = vec2(inset + lineW * 0.5);\n\tvec2 hi = size - lo;\n\tfloat r = clamp(radius, 0.0, 0.5 * min(hi.x - lo.x, hi.y - lo.y));\n\n\tfloat ext = r + inset + 2.0 * lineW + px;\n\tif (!edge.x) lo.y = -ext;\n\tif (!edge.y) hi.x = size.x + ext;\n\tif (!edge.z) hi.y = size.y + ext;\n\tif (!edge.w) lo.x = -ext;\n\n\tvec2 center   = 0.5 * (lo + hi);\n\tvec2 halfSize = 0.5 * (hi - lo);\n\n\tfloat d = sdSquircleBox(pos - center, halfSize, r, squircle);\n\n\tfloat aa = max(fwidth(d), 1e-5);\n\tfloat alpha = clamp((lineW * 0.5 - abs(d)) / aa + 0.5, 0.0, 1.0);\n\n\tfloat cut = round((inset + r) / px) * px;\n\tvec2 cLo = vec2(cut);\n\tvec2 cHi = size - cLo;\n\tbool inL = pos.x < cLo.x, inR = pos.x > cHi.x;\n\tbool inB = pos.y < cLo.y, inT = pos.y > cHi.y;\n\n\t\n\tvec4 color = u_color * vec4(1,1,1,alpha); \n\n\toFragColor = TDOutputSwizzle(color);\n}\n"
 						}
 					},
 					{
@@ -37445,7 +37437,7 @@
 							}
 						},
 						"content": {
-							"text": "uniform float\n\tu_val;\n\t\nuniform vec4\n\tu_linework,\n\tu_sliderColor;\n\n\nout vec4 oFragColor;\nvoid main()\n{\n\tconst float squircle  = 2.0; \n\tconst float linewidth = 1.0;\n\n\n\tfloat ppx  = TDPanelPixelSize();\n\tvec2  pos  = TDPanelPos()  / ppx;\n\tvec2  size = TDPanelSize() / ppx;\n\n\tfloat filled = clamp(u_val * size.x - pos.x + 0.5, 0.0, 1.0);\n\t\n\n\tfloat trackShape = smoothstep(1, 0, abs(pos.y - size.y / 2.0));\n\n\n\n\tvec4  lineColor = vec4(1,1,1, filled) * u_sliderColor;\n\t\n\tvec4 track = vec4(1,1,1 ,trackShape) * u_linework;\n\n\n\tvec2 uv = TDPanelUV();\n\t\n\n\tfloat trackFill =  filled * smoothstep(1, 0, abs(pos.y - size.y / 2.0) - 4);\n\t\n\t\n\n\n\tvec4 fillColor = u_sliderColor * vec4(1,1,1, trackFill);\n\n\n\t\n\tvec4 color = mix(track, fillColor, fillColor.w);\n\t\n\toFragColor = TDOutputSwizzle(color);\n}\n\n"
+							"text": "uniform float\n\tu_val;\n\t\nuniform vec4\n\tu_linework,\n\tu_sliderColor;\n\n\nout vec4 oFragColor;\nvoid main()\n{\n\tconst float squircle  = 2.0; \n\tconst float linewidth = 1.0;\n\n\n\tfloat ppx  = TDPanelPixelSize();\n\tvec2  pos  = TDPanelPos()  / ppx;\n\tvec2  size = TDPanelSize() / ppx;\n\n\tfloat filled = clamp(u_val * size.x - pos.x + 0.5, 0.0, 1.0);\n\t\n\n\tfloat trackShape = smoothstep(1.0, 0.0, abs(pos.y - size.y / 2.0));\n\n\n\n\tvec4  lineColor = vec4(1,1,1, filled) * u_sliderColor;\n\t\n\tvec4 track = vec4(1,1,1 ,trackShape) * u_linework;\n\n\n\tvec2 uv = TDPanelUV();\n\t\n\n\tfloat trackFill =  filled * smoothstep(1.0, 0.0, abs(pos.y - size.y / 2.0) - 4.0);\n\t\n\t\n\n\n\tvec4 fillColor = u_sliderColor * vec4(1,1,1, trackFill);\n\n\n\t\n\tvec4 color = mix(track, fillColor, fillColor.w);\n\t\n\toFragColor = TDOutputSwizzle(color);\n}\n\n"
 						}
 					},
 					{
@@ -37496,7 +37488,7 @@
 							}
 						},
 						"content": {
-							"text": "uniform float \n\tu_val;\n\t\nuniform vec4\n\tu_color;\n\t\nfloat rect(vec2 p, vec2 b){\n\tp = abs(p);\n\treturn max(p.x - b.x, p.y - b.y);\n}\n\nfloat sdTri( in vec2 p, in float r ){\n    const float k = sqrt(3.0);\n    p.x = abs(p.x) - r;\n    p.y = p.y + r/k;\n    if( p.x+k*p.y>0.0 ) p = vec2(p.x-k*p.y,-k*p.x-p.y)/2.0;\n    p.x -= clamp( p.x, -2.0*r, 0.0 );\n    return -length(p)*sign(p.y);\n}\n\nfloat downTri(vec2 p, float r){\n\tp *= vec2(1,-1); \n\tfloat tri = sdTri(p, r); \n\ttri = max(tri, -sdTri(p - vec2(0, -r * 1), r));\n\treturn tri;\n} \n\nfloat bracket(vec2 pos, vec2 halfSize, float width, float on){\n\tfloat open = rect(pos, vec2(width * 4, width * 1.));\n\tfloat closed = downTri(pos, width * 3);\n\treturn mix(closed, open, on);\n}\n\nout vec4 oFragColor;\nvoid main()\n{\n\tvec4 color = vec4(0);\n\tvec2 pos = TDPanelPos();\n\tvec2 halfSize = TDPanelSize() / 2;\n\tfloat px = TDPanelPixelSize();\n\t\n\tfloat shape = bracket(pos - halfSize - vec2(0, 0), halfSize * vec2(0.5, 1), 1, u_val);\n\tshape = smoothstep(px, 0, shape);\n\tcolor = u_color * vec4(1,1,1,shape);\n\toFragColor = TDOutputSwizzle(color);\n}\n\n"
+							"text": "uniform float \n\tu_val;\n\t\nuniform vec4\n\tu_color;\n\t\nfloat rect(vec2 p, vec2 b){\n\tp = abs(p);\n\treturn max(p.x - b.x, p.y - b.y);\n}\n\nfloat sdTri( in vec2 p, in float r ){\n    const float k = sqrt(3.0);\n    p.x = abs(p.x) - r;\n    p.y = p.y + r/k;\n    if( p.x+k*p.y>0.0 ) p = vec2(p.x-k*p.y,-k*p.x-p.y)/2.0;\n    p.x -= clamp( p.x, -2.0*r, 0.0 );\n    return -length(p)*sign(p.y);\n}\n\nfloat downTri(vec2 p, float r){\n\tp *= vec2(1,-1); \n\tfloat tri = sdTri(p, r); \n\ttri = max(tri, -sdTri(p - vec2(0, -r * 1.0), r));\n\treturn tri;\n} \n\nfloat bracket(vec2 pos, vec2 halfSize, float width, float on){\n\tfloat open = rect(pos, vec2(width * 4.0, width * 1.));\n\tfloat closed = downTri(pos, width * 3.0);\n\treturn mix(closed, open, on);\n}\n\nout vec4 oFragColor;\nvoid main()\n{\n\tvec4 color = vec4(0);\n\tvec2 pos = TDPanelPos();\n\tvec2 halfSize = TDPanelSize() / 2.0;\n\tfloat px = TDPanelPixelSize();\n\t\n\tfloat shape = bracket(pos - halfSize - vec2(0, 0), halfSize * vec2(0.5, 1), 1.0, u_val);\n\tshape = smoothstep(px, 0.0, shape);\n\tcolor = u_color * vec4(1,1,1,shape);\n\toFragColor = TDOutputSwizzle(color);\n}\n\n"
 						}
 					},
 					{
@@ -37547,7 +37539,7 @@
 							}
 						},
 						"content": {
-							"text": "const float radius = 16.0;\nconst float tension = 4.0;\n\nuniform vec4 \n\tu_color;\n\n\nfloat sdSquircleBox(vec2 p, vec2 b, float r, float n){\n    vec2 q = abs(p) - b + r;\n    vec2 c = max(q, 0.0);\n    float cornerDist = pow(pow(c.x, n) + pow(c.y, n), 1.0 / n);\n    return cornerDist + min(max(q.x, q.y), 0.0) - r;\n}\n\nuniform float \n\tu_val;\nout vec4 oFragColor;\nvoid main()\n{\n\n\tvec2 pos = TDPanelPos();\n\tvec2 size = TDPanelSize();\n\tfloat pixel = TDPanelPixelSize();\n\tvec2 halfSize = size / 2.0;\n\t\n\tfloat box = sdSquircleBox(pos - halfSize, halfSize, radius, tension);\n\tvec2 uv = TDPanelUV();\n\tfloat t = - ((1.0 - uv.x) - u_val);\n\tt = smoothstep(0.0, 1.0, t);\n\n\tvec4 color = vec4(1,1,1,t) * u_color;\n\tcolor *= clamp(-box,0,1);\n\toFragColor = TDOutputSwizzle(color);\n}\n\n"
+							"text": "const float radius = 16.0;\nconst float tension = 4.0;\n\nuniform vec4 \n\tu_color;\n\n\nfloat sdSquircleBox(vec2 p, vec2 b, float r, float n){\n    vec2 q = abs(p) - b + r;\n    vec2 c = max(q, 0.0);\n    float cornerDist = pow(pow(c.x, n) + pow(c.y, n), 1.0 / n);\n    return cornerDist + min(max(q.x, q.y), 0.0) - r;\n}\n\nuniform float \n\tu_val;\nout vec4 oFragColor;\nvoid main()\n{\n\n\tvec2 pos = TDPanelPos();\n\tvec2 size = TDPanelSize();\n\tfloat pixel = TDPanelPixelSize();\n\tvec2 halfSize = size / 2.0;\n\t\n\tfloat box = sdSquircleBox(pos - halfSize, halfSize, radius, tension);\n\tvec2 uv = TDPanelUV();\n\tfloat t = - ((1.0 - uv.x) - u_val);\n\tt = smoothstep(0.0, 1.0, t);\n\n\tvec4 color = vec4(1,1,1,t) * u_color;\n\tcolor *= clamp(-box, 0.0, 1.0);\n\toFragColor = TDOutputSwizzle(color);\n}\n\n"
 						}
 					},
 					{
@@ -37692,7 +37684,7 @@
 							}
 						},
 						"content": {
-							"text": "const float rounded = 6;\nconst float tension = 4;\nconst float circleRadius = 0.3;\nconst float circleFraction = 0.75;\n\nuniform float \n\tu_val;\n\t\nuniform vec4\n\tu_linework,\n\tu_slidertrack,\n\tu_faded,\n\tu_accent;\n\nfloat sdSquircleBox(vec2 p, vec2 b, float r, float n){\n\tvec2 q = abs(p) - b + r;\n\tvec2 c = max(q, 0.0);\n\tfloat cornerDist = pow(pow(c.x, n) + pow(c.y, n), 1.0 / n);\n\treturn cornerDist + min(max(q.x, q.y), 0.0) - r;\n}\n\nfloat rect(vec2 p, vec2 b){\n\tp = abs(p);\n\treturn max(p.x - b.x, p.y - b.y);\n}\n\nout vec4 oFragColor;\nvoid main()\n{\n\tvec2 pos = TDPanelPos();\n\tvec2 size = TDPanelSize();\n\tfloat pixel = TDPanelPixelSize();\n\tfloat aspect = size.x / size.y;\n\tvec2 halfSize = size / 2.0;\n\t\n\tvec2 centeredPos = pos - size / 2.0;\n\n\t\n\tfloat sig = u_val * 2.0 - 1.0;\n\tvec2 circlePos = vec2(-halfSize.x * circleRadius * sig, 0);\n\tfloat circleSD = length(pos - halfSize + circlePos) - size.y * circleRadius * circleFraction;\n\n//\tfloat outlineSD = sdSquircleBox(centeredPos, size * circleRadius, rounded, tension);\n\tfloat rect = rect(centeredPos, vec2(halfSize.x * 0.3, 1));\n\trect = min(rect, circleSD);\n\n\tcircleSD = mix(abs(circleSD) - pixel * 0.5, circleSD, u_val);\n\tfloat circle = smoothstep( pixel * 0.5, pixel * -0.5, circleSD);\n\n\n\tfloat outline = step(abs(rect), pixel * 0.5);\n\t\nvec4 color = vec4(0);\n\tvec4 fillcolor = mix(u_linework, u_slidertrack, u_val);\n\tvec4 outlinecolor = vec4(1,1,1,outline) * u_linework;\n\tvec4 circlecolor = vec4(1,1,1,circle) * fillcolor;\n\t\n\tcolor = outlinecolor;\n\tcolor = mix(color, circlecolor, circlecolor.w);\n\toFragColor = TDOutputSwizzle(color);\n}\n\n"
+							"text": "const float rounded = 6.0;\nconst float tension = 4.0;\nconst float circleRadius = 0.3;\nconst float circleFraction = 0.75;\n\nuniform float \n\tu_val;\n\t\nuniform vec4\n\tu_linework,\n\tu_slidertrack,\n\tu_faded,\n\tu_accent;\n\nfloat sdSquircleBox(vec2 p, vec2 b, float r, float n){\n\tvec2 q = abs(p) - b + r;\n\tvec2 c = max(q, 0.0);\n\tfloat cornerDist = pow(pow(c.x, n) + pow(c.y, n), 1.0 / n);\n\treturn cornerDist + min(max(q.x, q.y), 0.0) - r;\n}\n\nfloat rect(vec2 p, vec2 b){\n\tp = abs(p);\n\treturn max(p.x - b.x, p.y - b.y);\n}\n\nout vec4 oFragColor;\nvoid main()\n{\n\tvec2 pos = TDPanelPos();\n\tvec2 size = TDPanelSize();\n\tfloat pixel = TDPanelPixelSize();\n\tfloat aspect = size.x / size.y;\n\tvec2 halfSize = size / 2.0;\n\t\n\tvec2 centeredPos = pos - size / 2.0;\n\n\t\n\tfloat sig = u_val * 2.0 - 1.0;\n\tvec2 circlePos = vec2(-halfSize.x * circleRadius * sig, 0);\n\tfloat circleSD = length(pos - halfSize + circlePos) - size.y * circleRadius * circleFraction;\n\n//\tfloat outlineSD = sdSquircleBox(centeredPos, size * circleRadius, rounded, tension);\n\tfloat rect = rect(centeredPos, vec2(halfSize.x * 0.3, 1));\n\trect = min(rect, circleSD);\n\n\tcircleSD = mix(abs(circleSD) - pixel * 0.5, circleSD, u_val);\n\tfloat circle = smoothstep( pixel * 0.5, pixel * -0.5, circleSD);\n\n\n\tfloat outline = step(abs(rect), pixel * 0.5);\n\t\nvec4 color = vec4(0);\n\tvec4 fillcolor = mix(u_linework, u_slidertrack, u_val);\n\tvec4 outlinecolor = vec4(1,1,1,outline) * u_linework;\n\tvec4 circlecolor = vec4(1,1,1,circle) * fillcolor;\n\t\n\tcolor = outlinecolor;\n\tcolor = mix(color, circlecolor, circlecolor.w);\n\toFragColor = TDOutputSwizzle(color);\n}\n\n"
 						}
 					},
 					{

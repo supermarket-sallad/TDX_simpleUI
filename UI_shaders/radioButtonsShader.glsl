@@ -29,7 +29,7 @@ void main()
 	t = smoothstep(0.0, 1.0, t);
 
 	vec4 color = vec4(1,1,1,t) * u_color;
-	color *= clamp(-box,0,1);
+	color *= clamp(-box, 0.0, 1.0);
 	oFragColor = TDOutputSwizzle(color);
 }
 

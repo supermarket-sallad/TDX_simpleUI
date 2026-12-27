@@ -1,5 +1,5 @@
-const float radius = 16;
-const float tension = 4;
+const float radius = 16.0;
+const float tension = 4.0;
 
 uniform vec4
 	u_color0, u_color1;
@@ -33,7 +33,7 @@ void main()
 	
 	vec2 coord = pos;
 	vec2 halfSize = size / 2.0;
-	float sqbox = sdSquircleBox(coord - halfSize, halfSize -4, radius, tension);
+	float sqbox = sdSquircleBox(coord - halfSize, halfSize - 4.0, radius, tension);
 	
 	
 	float gradient;
@@ -77,7 +77,7 @@ void main()
 		col = mix(col, vec4(0,1,0,1), midiModeEdge);
 	}
 	
-	vec4 color = vec4(col.rgba * smoothstep(1, 0, sqbox));
+	vec4 color = vec4(col.rgba * smoothstep(1.0, 0.0, sqbox));
 	
 //	TDDither(color);
 		

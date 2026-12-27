@@ -1,5 +1,5 @@
-const float radius = 16;
-const float tension = 4;
+const float radius = 16.0;
+const float tension = 4.0;
 
 float sdSquircleBox(vec2 p, vec2 b, float r, float n){
 	vec2 q = abs(p) - b + r;

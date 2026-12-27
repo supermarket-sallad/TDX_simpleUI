@@ -1,5 +1,5 @@
-const float radius = 16;
-const float tension = 4;
+const float radius = 16.0;
+const float tension = 4.0;
 
 uniform vec4
 	u_color;

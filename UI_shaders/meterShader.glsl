@@ -20,7 +20,7 @@ void main()
 	float filled = clamp(u_val * size.x - pos.x + 0.5, 0.0, 1.0);
 	
 
-	float trackShape = smoothstep(1, 0, abs(pos.y - size.y / 2.0));
+	float trackShape = smoothstep(1.0, 0.0, abs(pos.y - size.y / 2.0));
 
 
 
@@ -32,7 +32,7 @@ void main()
 	vec2 uv = TDPanelUV();
 	
 
-	float trackFill =  filled * smoothstep(1, 0, abs(pos.y - size.y / 2.0) - 4);
+	float trackFill =  filled * smoothstep(1.0, 0.0, abs(pos.y - size.y / 2.0) - 4.0);
 	
 	
 

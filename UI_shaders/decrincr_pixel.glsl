@@ -18,12 +18,12 @@ void main()
 	vec2 hsize = TDPanelSize() / 2.0;
 	float px = TDPanelPixelSize();
 	
-	float scale = 1 + TDPanelInside() * 0.2;
+	float scale = 1.0 + TDPanelInside() * 0.2;
 	float d = rect(pos - hsize, vec2(3, 0.5) * scale);
 	if(u_incr)
 		d = min(d, rect(pos - hsize, vec2(0.5, 3) * scale));
 	
-	color += vec4(1,1,1,smoothstep(px, 0, d)) * u_color;
+	color += vec4(1,1,1,smoothstep(px, 0.0, d)) * u_color;
 	
 	oFragColor = TDOutputSwizzle(color);
 }

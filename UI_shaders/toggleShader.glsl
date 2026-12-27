@@ -1,5 +1,5 @@
-const float rounded = 6;
-const float tension = 4;
+const float rounded = 6.0;
+const float tension = 4.0;
 const float circleRadius = 0.3;
 const float circleFraction = 0.75;
 
