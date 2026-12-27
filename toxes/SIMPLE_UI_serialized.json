@@ -47,7 +47,7 @@
 				null
 			],
 			"hidden": false,
-			"index": 161,
+			"index": 159,
 			"isCustom": true,
 			"isDefault": true,
 			"isFloat": false,
@@ -81,10 +81,10 @@
 				0.0
 			],
 			"order": 0.0,
-			"owner": "/project1/SIMPLE_UI1",
+			"owner": "/project1/SIMPLE_UI",
 			"parGroup": [
 				"ParGroup",
-				"/project1/SIMPLE_UI1",
+				"/project1/SIMPLE_UI",
 				"Label"
 			],
 			"password": false,
@@ -183,11 +183,11 @@
 			"normMin": [
 				0.0
 			],
-			"order": 2.0,
-			"owner": "/project1/SIMPLE_UI1",
+			"order": 1.0,
+			"owner": "/project1/SIMPLE_UI",
 			"parGroup": [
 				"ParGroup",
-				"/project1/SIMPLE_UI1",
+				"/project1/SIMPLE_UI",
 				"Fontfile"
 			],
 			"password": false,
@@ -287,11 +287,11 @@
 				"CONSTANT"
 			],
 			"normVal": 0.25,
-			"order": 3.0,
-			"owner": "/project1/SIMPLE_UI1",
+			"order": 2.0,
+			"owner": "/project1/SIMPLE_UI",
 			"parGroup": [
 				"ParGroup",
-				"/project1/SIMPLE_UI1",
+				"/project1/SIMPLE_UI",
 				"Fontsize"
 			],
 			"password": false,
@@ -357,7 +357,7 @@
 				null
 			],
 			"hidden": false,
-			"index": 153,
+			"index": 151,
 			"isCustom": true,
 			"isDefault": true,
 			"isFloat": false,
@@ -390,11 +390,11 @@
 			"normMin": [
 				0.0
 			],
-			"order": 4.0,
-			"owner": "/project1/SIMPLE_UI1",
+			"order": 3.0,
+			"owner": "/project1/SIMPLE_UI",
 			"parGroup": [
 				"ParGroup",
-				"/project1/SIMPLE_UI1",
+				"/project1/SIMPLE_UI",
 				"Size"
 			],
 			"password": false,
@@ -409,6 +409,116 @@
 			],
 			"val": [
 				""
+			],
+			"valid": true,
+			"vecIndex": 0
+		},
+		"Inheritsize": {
+			"name": "Inheritsize",
+			"tupletName": "Inheritsize",
+			"label": "Inherit Size",
+			"page": "STYLE",
+			"sequence": null,
+			"style": "Toggle",
+			"size": 1,
+			"defaultMode": [
+				"CONSTANT"
+			],
+			"default": [
+				true
+			],
+			"defaultExpr": [
+				""
+			],
+			"defaultBindExpr": [
+				""
+			],
+			"enable": false,
+			"startSection": false,
+			"readOnly": false,
+			"enableExpr": "me.ParentTui is not None",
+			"help": "",
+			"bindExpr": [
+				null
+			],
+			"bindRange": false,
+			"clampMax": [
+				false
+			],
+			"clampMin": [
+				false
+			],
+			"collapsable": false,
+			"collapser": false,
+			"exportOP": [
+				null
+			],
+			"exportSource": [
+				null
+			],
+			"expr": [
+				null
+			],
+			"hidden": false,
+			"index": 165,
+			"isCustom": true,
+			"isDefault": true,
+			"isFloat": false,
+			"isInt": false,
+			"isMenu": false,
+			"isMomentary": false,
+			"isNumber": false,
+			"isOP": false,
+			"isPulse": false,
+			"isPython": false,
+			"isSequence": false,
+			"isString": false,
+			"isToggle": true,
+			"max": [
+				1.0
+			],
+			"menuIndex": null,
+			"menuLabels": [
+				"Off",
+				"On"
+			],
+			"menuNames": [
+				"off",
+				"on"
+			],
+			"menuSource": "",
+			"min": [
+				0.0
+			],
+			"mode": [
+				"CONSTANT"
+			],
+			"normMax": [
+				1.0
+			],
+			"normMin": [
+				0.0
+			],
+			"normVal": 1.0,
+			"order": 4.0,
+			"owner": "/project1/SIMPLE_UI",
+			"parGroup": [
+				"ParGroup",
+				"/project1/SIMPLE_UI",
+				"Inheritsize"
+			],
+			"password": false,
+			"prevMode": [
+				"CONSTANT"
+			],
+			"sequenceBlock": null,
+			"styleCloneImmune": false,
+			"subLabel": "Inheritsize",
+			"tuplet": [
+				"Inheritsize"
+			],
+			"val": [
+				true
 			],
 			"valid": true,
 			"vecIndex": 0
@@ -436,7 +546,7 @@
 			"enable": true,
 			"startSection": true,
 			"readOnly": false,
-			"enableExpr": null,
+			"enableExpr": "(not me.par.Inheritsize.eval()) or (me.ParentTui is None)",
 			"help": "",
 			"min": [
 				0.0
@@ -495,10 +605,10 @@
 			],
 			"normVal": 0.26881720430107525,
 			"order": 5.0,
-			"owner": "/project1/SIMPLE_UI1",
+			"owner": "/project1/SIMPLE_UI",
 			"parGroup": [
 				"ParGroup",
-				"/project1/SIMPLE_UI1",
+				"/project1/SIMPLE_UI",
 				"Width"
 			],
 			"password": false,
@@ -540,7 +650,7 @@
 			"enable": true,
 			"startSection": false,
 			"readOnly": true,
-			"enableExpr": null,
+			"enableExpr": "me.par.Width.enable",
 			"help": "",
 			"min": [
 				0.0
@@ -576,7 +686,7 @@
 				"me.par.Width.eval() - me.par.Horizontalspacing.eval() * 2"
 			],
 			"hidden": false,
-			"index": 156,
+			"index": 154,
 			"isCustom": true,
 			"isDefault": true,
 			"isFloat": false,
@@ -599,10 +709,10 @@
 			],
 			"normVal": 0.0,
 			"order": 6.0,
-			"owner": "/project1/SIMPLE_UI1",
+			"owner": "/project1/SIMPLE_UI",
 			"parGroup": [
 				"ParGroup",
-				"/project1/SIMPLE_UI1",
+				"/project1/SIMPLE_UI",
 				"Stdwidth"
 			],
 			"password": false,
@@ -644,7 +754,7 @@
 			"enable": true,
 			"startSection": true,
 			"readOnly": false,
-			"enableExpr": null,
+			"enableExpr": "me.par.Width.enable",
 			"help": "",
 			"min": [
 				0.0
@@ -703,10 +813,10 @@
 			],
 			"normVal": 0.375,
 			"order": 7.0,
-			"owner": "/project1/SIMPLE_UI1",
+			"owner": "/project1/SIMPLE_UI",
 			"parGroup": [
 				"ParGroup",
-				"/project1/SIMPLE_UI1",
+				"/project1/SIMPLE_UI",
 				"Rowheight"
 			],
 			"password": false,
@@ -748,7 +858,7 @@
 			"enable": true,
 			"startSection": true,
 			"readOnly": false,
-			"enableExpr": null,
+			"enableExpr": "me.par.Width.enable",
 			"help": "",
 			"min": [
 				0.0
@@ -807,10 +917,10 @@
 			],
 			"normVal": 0.5,
 			"order": 8.0,
-			"owner": "/project1/SIMPLE_UI1",
+			"owner": "/project1/SIMPLE_UI",
 			"parGroup": [
 				"ParGroup",
-				"/project1/SIMPLE_UI1",
+				"/project1/SIMPLE_UI",
 				"Verticalspacing"
 			],
 			"password": false,
@@ -852,7 +962,7 @@
 			"enable": true,
 			"startSection": false,
 			"readOnly": false,
-			"enableExpr": null,
+			"enableExpr": "me.par.Width.enable",
 			"help": "",
 			"min": [
 				0.0
@@ -888,7 +998,7 @@
 				null
 			],
 			"hidden": false,
-			"index": 155,
+			"index": 153,
 			"isCustom": true,
 			"isDefault": true,
 			"isFloat": false,
@@ -911,10 +1021,10 @@
 			],
 			"normVal": 0.6666666666666666,
 			"order": 9.0,
-			"owner": "/project1/SIMPLE_UI1",
+			"owner": "/project1/SIMPLE_UI",
 			"parGroup": [
 				"ParGroup",
-				"/project1/SIMPLE_UI1",
+				"/project1/SIMPLE_UI",
 				"Horizontalspacing"
 			],
 			"password": false,
@@ -980,7 +1090,7 @@
 				null
 			],
 			"hidden": false,
-			"index": 152,
+			"index": 150,
 			"isCustom": true,
 			"isDefault": true,
 			"isFloat": false,
@@ -1014,10 +1124,10 @@
 				0.0
 			],
 			"order": 10.0,
-			"owner": "/project1/SIMPLE_UI1",
+			"owner": "/project1/SIMPLE_UI",
 			"parGroup": [
 				"ParGroup",
-				"/project1/SIMPLE_UI1",
+				"/project1/SIMPLE_UI",
 				"Background"
 			],
 			"password": false,
@@ -1032,6 +1142,116 @@
 			],
 			"val": [
 				""
+			],
+			"valid": true,
+			"vecIndex": 0
+		},
+		"Inheritcolor": {
+			"name": "Inheritcolor",
+			"tupletName": "Inheritcolor",
+			"label": "Inherit Color",
+			"page": "STYLE",
+			"sequence": null,
+			"style": "Toggle",
+			"size": 1,
+			"defaultMode": [
+				"CONSTANT"
+			],
+			"default": [
+				true
+			],
+			"defaultExpr": [
+				""
+			],
+			"defaultBindExpr": [
+				""
+			],
+			"enable": false,
+			"startSection": true,
+			"readOnly": false,
+			"enableExpr": "me.ParentTui is not None",
+			"help": "",
+			"bindExpr": [
+				null
+			],
+			"bindRange": false,
+			"clampMax": [
+				false
+			],
+			"clampMin": [
+				false
+			],
+			"collapsable": false,
+			"collapser": false,
+			"exportOP": [
+				null
+			],
+			"exportSource": [
+				null
+			],
+			"expr": [
+				null
+			],
+			"hidden": false,
+			"index": 164,
+			"isCustom": true,
+			"isDefault": true,
+			"isFloat": false,
+			"isInt": false,
+			"isMenu": false,
+			"isMomentary": false,
+			"isNumber": false,
+			"isOP": false,
+			"isPulse": false,
+			"isPython": false,
+			"isSequence": false,
+			"isString": false,
+			"isToggle": true,
+			"max": [
+				1.0
+			],
+			"menuIndex": null,
+			"menuLabels": [
+				"Off",
+				"On"
+			],
+			"menuNames": [
+				"off",
+				"on"
+			],
+			"menuSource": "",
+			"min": [
+				0.0
+			],
+			"mode": [
+				"CONSTANT"
+			],
+			"normMax": [
+				1.0
+			],
+			"normMin": [
+				0.0
+			],
+			"normVal": 1.0,
+			"order": 11.0,
+			"owner": "/project1/SIMPLE_UI",
+			"parGroup": [
+				"ParGroup",
+				"/project1/SIMPLE_UI",
+				"Inheritcolor"
+			],
+			"password": false,
+			"prevMode": [
+				"CONSTANT"
+			],
+			"sequenceBlock": null,
+			"styleCloneImmune": false,
+			"subLabel": "Inheritcolor",
+			"tuplet": [
+				"Inheritcolor"
+			],
+			"val": [
+				true
 			],
 			"valid": true,
 			"vecIndex": 0
@@ -1059,7 +1279,7 @@
 			"enable": true,
 			"startSection": true,
 			"readOnly": false,
-			"enableExpr": null,
+			"enableExpr": "(not me.par.Inheritcolor.eval()) or (me.ParentTui is None)",
 			"help": "",
 			"bindExpr": [
 				null
@@ -1083,7 +1303,7 @@
 				null
 			],
 			"hidden": false,
-			"index": 154,
+			"index": 152,
 			"isCustom": true,
 			"isDefault": true,
 			"isFloat": false,
@@ -1117,11 +1337,11 @@
 				0.0
 			],
 			"normVal": 0.0,
-			"order": 11.0,
-			"owner": "/project1/SIMPLE_UI1",
+			"order": 12.0,
+			"owner": "/project1/SIMPLE_UI",
 			"parGroup": [
 				"ParGroup",
-				"/project1/SIMPLE_UI1",
+				"/project1/SIMPLE_UI",
 				"Opencoloreditor"
 			],
 			"password": false,
@@ -1187,7 +1407,7 @@
 				null
 			],
 			"hidden": false,
-			"index": 159,
+			"index": 157,
 			"isCustom": true,
 			"isDefault": true,
 			"isFloat": false,
@@ -1220,11 +1440,11 @@
 			"normMin": [
 				0.0
 			],
-			"order": 12.0,
-			"owner": "/project1/SIMPLE_UI1",
+			"order": 13.0,
+			"owner": "/project1/SIMPLE_UI",
 			"parGroup": [
 				"ParGroup",
-				"/project1/SIMPLE_UI1",
+				"/project1/SIMPLE_UI",
 				"Smallstuff"
 			],
 			"password": false,
@@ -1302,7 +1522,7 @@
 				null
 			],
 			"hidden": false,
-			"index": 158,
+			"index": 156,
 			"isCustom": true,
 			"isDefault": true,
 			"isFloat": false,
@@ -1333,11 +1553,11 @@
 			"normMin": [
 				0.0
 			],
-			"order": 13.0,
-			"owner": "/project1/SIMPLE_UI1",
+			"order": 14.0,
+			"owner": "/project1/SIMPLE_UI",
 			"parGroup": [
 				"ParGroup",
-				"/project1/SIMPLE_UI1",
+				"/project1/SIMPLE_UI",
 				"Colmode"
 			],
 			"password": false,
@@ -1415,7 +1635,7 @@
 				null
 			],
 			"hidden": false,
-			"index": 157,
+			"index": 155,
 			"isCustom": true,
 			"isDefault": true,
 			"isFloat": false,
@@ -1437,11 +1657,11 @@
 				"CONSTANT"
 			],
 			"normVal": 0.23076923076923078,
-			"order": 14.0,
-			"owner": "/project1/SIMPLE_UI1",
+			"order": 15.0,
+			"owner": "/project1/SIMPLE_UI",
 			"parGroup": [
 				"ParGroup",
-				"/project1/SIMPLE_UI1",
+				"/project1/SIMPLE_UI",
 				"Maxmenuoptions"
 			],
 			"password": false,
@@ -1519,7 +1739,7 @@
 				null
 			],
 			"hidden": false,
-			"index": 160,
+			"index": 158,
 			"isCustom": true,
 			"isDefault": true,
 			"isFloat": true,
@@ -1541,11 +1761,11 @@
 				"CONSTANT"
 			],
 			"normVal": 0.33333333333333337,
-			"order": 15.0,
-			"owner": "/project1/SIMPLE_UI1",
+			"order": 16.0,
+			"owner": "/project1/SIMPLE_UI",
 			"parGroup": [
 				"ParGroup",
-				"/project1/SIMPLE_UI1",
+				"/project1/SIMPLE_UI",
 				"Knobsensitivity"
 			],
 			"password": false,
@@ -1611,7 +1831,7 @@
 				null
 			],
 			"hidden": false,
-			"index": 162,
+			"index": 160,
 			"isCustom": true,
 			"isDefault": true,
 			"isFloat": false,
@@ -1651,11 +1871,11 @@
 				0.0
 			],
 			"normVal": 1.0,
-			"order": 16.0,
-			"owner": "/project1/SIMPLE_UI1",
+			"order": 17.0,
+			"owner": "/project1/SIMPLE_UI",
 			"parGroup": [
 				"ParGroup",
-				"/project1/SIMPLE_UI1",
+				"/project1/SIMPLE_UI",
 				"Stackelements"
 			],
 			"password": false,
@@ -1723,7 +1943,7 @@
 				null
 			],
 			"hidden": false,
-			"index": 163,
+			"index": 161,
 			"isCustom": true,
 			"isDefault": true,
 			"isFloat": false,
@@ -1758,10 +1978,10 @@
 			],
 			"normVal": 0.0,
 			"order": 0.0,
-			"owner": "/project1/SIMPLE_UI1",
+			"owner": "/project1/SIMPLE_UI",
 			"parGroup": [
 				"ParGroup",
-				"/project1/SIMPLE_UI1",
+				"/project1/SIMPLE_UI",
 				"Help"
 			],
 			"password": false,
@@ -1861,10 +2081,10 @@
 				0.0
 			],
 			"order": 1.0,
-			"owner": "/project1/SIMPLE_UI1",
+			"owner": "/project1/SIMPLE_UI",
 			"parGroup": [
 				"ParGroup",
-				"/project1/SIMPLE_UI1",
+				"/project1/SIMPLE_UI",
 				"Layoutconfig"
 			],
 			"password": false,
@@ -1964,10 +2184,10 @@
 				0.0
 			],
 			"order": 2.0,
-			"owner": "/project1/SIMPLE_UI1",
+			"owner": "/project1/SIMPLE_UI",
 			"parGroup": [
 				"ParGroup",
-				"/project1/SIMPLE_UI1",
+				"/project1/SIMPLE_UI",
 				"Configdat"
 			],
 			"password": false,
@@ -2068,10 +2288,10 @@
 			],
 			"normVal": 0.0,
 			"order": 3.0,
-			"owner": "/project1/SIMPLE_UI1",
+			"owner": "/project1/SIMPLE_UI",
 			"parGroup": [
 				"ParGroup",
-				"/project1/SIMPLE_UI1",
+				"/project1/SIMPLE_UI",
 				"Loadfromconfig"
 			],
 			"password": false,
@@ -2172,10 +2392,10 @@
 			],
 			"normVal": 0.0,
 			"order": 4.0,
-			"owner": "/project1/SIMPLE_UI1",
+			"owner": "/project1/SIMPLE_UI",
 			"parGroup": [
 				"ParGroup",
-				"/project1/SIMPLE_UI1",
+				"/project1/SIMPLE_UI",
 				"Savecurrentconfig"
 			],
 			"password": false,
@@ -2276,10 +2496,10 @@
 			],
 			"normVal": 0.0,
 			"order": 5.0,
-			"owner": "/project1/SIMPLE_UI1",
+			"owner": "/project1/SIMPLE_UI",
 			"parGroup": [
 				"ParGroup",
-				"/project1/SIMPLE_UI1",
+				"/project1/SIMPLE_UI",
 				"Clearcurrentlayout"
 			],
 			"password": false,
@@ -2379,10 +2599,10 @@
 				0.0
 			],
 			"order": 6.0,
-			"owner": "/project1/SIMPLE_UI1",
+			"owner": "/project1/SIMPLE_UI",
 			"parGroup": [
 				"ParGroup",
-				"/project1/SIMPLE_UI1",
+				"/project1/SIMPLE_UI",
 				"Modes"
 			],
 			"password": false,
@@ -2489,10 +2709,10 @@
 			],
 			"normVal": 0.0,
 			"order": 7.0,
-			"owner": "/project1/SIMPLE_UI1",
+			"owner": "/project1/SIMPLE_UI",
 			"parGroup": [
 				"ParGroup",
-				"/project1/SIMPLE_UI1",
+				"/project1/SIMPLE_UI",
 				"Editmode"
 			],
 			"password": false,
@@ -2599,10 +2819,10 @@
 			],
 			"normVal": 1.0,
 			"order": 8.0,
-			"owner": "/project1/SIMPLE_UI1",
+			"owner": "/project1/SIMPLE_UI",
 			"parGroup": [
 				"ParGroup",
-				"/project1/SIMPLE_UI1",
+				"/project1/SIMPLE_UI",
 				"Showeditmodeonui"
 			],
 			"password": false,
@@ -2709,10 +2929,10 @@
 			],
 			"normVal": 1.0,
 			"order": 9.0,
-			"owner": "/project1/SIMPLE_UI1",
+			"owner": "/project1/SIMPLE_UI",
 			"parGroup": [
 				"ParGroup",
-				"/project1/SIMPLE_UI1",
+				"/project1/SIMPLE_UI",
 				"Expanded"
 			],
 			"password": false,
@@ -2813,10 +3033,10 @@
 			],
 			"normVal": 0.0,
 			"order": 10.0,
-			"owner": "/project1/SIMPLE_UI1",
+			"owner": "/project1/SIMPLE_UI",
 			"parGroup": [
 				"ParGroup",
-				"/project1/SIMPLE_UI1",
+				"/project1/SIMPLE_UI",
 				"Currentpage"
 			],
 			"password": false,
@@ -2917,10 +3137,10 @@
 			],
 			"normVal": 0.0,
 			"order": 11.0,
-			"owner": "/project1/SIMPLE_UI1",
+			"owner": "/project1/SIMPLE_UI",
 			"parGroup": [
 				"ParGroup",
-				"/project1/SIMPLE_UI1",
+				"/project1/SIMPLE_UI",
 				"Numpages"
 			],
 			"password": false,
@@ -3020,10 +3240,10 @@
 				0.0
 			],
 			"order": 12.0,
-			"owner": "/project1/SIMPLE_UI1",
+			"owner": "/project1/SIMPLE_UI",
 			"parGroup": [
 				"ParGroup",
-				"/project1/SIMPLE_UI1",
+				"/project1/SIMPLE_UI",
 				"Midimapping"
 			],
 			"password": false,
@@ -3130,10 +3350,10 @@
 			],
 			"normVal": 0.0,
 			"order": 13.0,
-			"owner": "/project1/SIMPLE_UI1",
+			"owner": "/project1/SIMPLE_UI",
 			"parGroup": [
 				"ParGroup",
-				"/project1/SIMPLE_UI1",
+				"/project1/SIMPLE_UI",
 				"Midimap"
 			],
 			"password": false,
@@ -3233,10 +3453,10 @@
 				0.0
 			],
 			"order": 14.0,
-			"owner": "/project1/SIMPLE_UI1",
+			"owner": "/project1/SIMPLE_UI",
 			"parGroup": [
 				"ParGroup",
-				"/project1/SIMPLE_UI1",
+				"/project1/SIMPLE_UI",
 				"Midichop"
 			],
 			"password": false,
@@ -3343,10 +3563,10 @@
 			],
 			"normVal": 1.0,
 			"order": 15.0,
-			"owner": "/project1/SIMPLE_UI1",
+			"owner": "/project1/SIMPLE_UI",
 			"parGroup": [
 				"ParGroup",
-				"/project1/SIMPLE_UI1",
+				"/project1/SIMPLE_UI",
 				"Togglewithmidi"
 			],
 			"password": false,
@@ -3452,10 +3672,10 @@
 				0.0
 			],
 			"order": 16.0,
-			"owner": "/project1/SIMPLE_UI1",
+			"owner": "/project1/SIMPLE_UI",
 			"parGroup": [
 				"ParGroup",
-				"/project1/SIMPLE_UI1",
+				"/project1/SIMPLE_UI",
 				"Midiinputrange"
 			],
 			"password": false,
@@ -3556,10 +3776,10 @@
 			],
 			"normVal": 0.0,
 			"order": 17.0,
-			"owner": "/project1/SIMPLE_UI1",
+			"owner": "/project1/SIMPLE_UI",
 			"parGroup": [
 				"ParGroup",
-				"/project1/SIMPLE_UI1",
+				"/project1/SIMPLE_UI",
 				"Removeallmidimappings"
 			],
 			"password": false,
@@ -3661,10 +3881,10 @@
 				0.0
 			],
 			"order": 0.0,
-			"owner": "/project1/SIMPLE_UI1",
+			"owner": "/project1/SIMPLE_UI",
 			"parGroup": [
 				"ParGroup",
-				"/project1/SIMPLE_UI1",
+				"/project1/SIMPLE_UI",
 				"Devfolder"
 			],
 			"password": false,
@@ -3689,13 +3909,13 @@
 			"label": "Major Version",
 			"page": "(dev)",
 			"sequence": null,
-			"style": "Str",
+			"style": "Int",
 			"size": 1,
 			"defaultMode": [
 				"CONSTANT"
 			],
 			"default": [
-				"0"
+				0
 			],
 			"defaultExpr": [
 				""
@@ -3708,16 +3928,28 @@
 			"readOnly": true,
 			"enableExpr": null,
 			"help": "",
-			"bindExpr": [
-				null
+			"min": [
+				0.0
 			],
-			"bindRange": false,
-			"clampMax": [
-				false
+			"max": [
+				1.0
+			],
+			"normMin": [
+				0.0
+			],
+			"normMax": [
+				1.0
 			],
 			"clampMin": [
 				false
 			],
+			"clampMax": [
+				false
+			],
+			"bindExpr": [
+				null
+			],
+			"bindRange": false,
 			"collapsable": false,
 			"collapser": false,
 			"exportOP": [
@@ -3730,45 +3962,33 @@
 				null
 			],
 			"hidden": false,
-			"index": 151,
+			"index": 163,
 			"isCustom": true,
 			"isDefault": true,
 			"isFloat": false,
-			"isInt": false,
+			"isInt": true,
 			"isMenu": false,
 			"isMomentary": false,
-			"isNumber": false,
+			"isNumber": true,
 			"isOP": false,
 			"isPulse": false,
 			"isPython": false,
 			"isSequence": false,
-			"isString": true,
+			"isString": false,
 			"isToggle": false,
-			"max": [
-				1.0
-			],
 			"menuIndex": null,
 			"menuLabels": null,
 			"menuNames": null,
 			"menuSource": "",
-			"min": [
-				0.0
-			],
 			"mode": [
 				"CONSTANT"
 			],
-			"normMax": [
-				1.0
-			],
-			"normMin": [
-				0.0
-			],
 			"normVal": 0.0,
 			"order": 1.0,
-			"owner": "/project1/SIMPLE_UI1",
+			"owner": "/project1/SIMPLE_UI",
 			"parGroup": [
 				"ParGroup",
-				"/project1/SIMPLE_UI1",
+				"/project1/SIMPLE_UI",
 				"Majorversion"
 			],
 			"password": false,
@@ -3782,7 +4002,7 @@
 				"Majorversion"
 			],
 			"val": [
-				"0"
+				0
 			],
 			"valid": true,
 			"vecIndex": 0
@@ -3793,13 +4013,13 @@
 			"label": "Minor Version",
 			"page": "(dev)",
 			"sequence": null,
-			"style": "Str",
+			"style": "Int",
 			"size": 1,
 			"defaultMode": [
 				"CONSTANT"
 			],
 			"default": [
-				"0.06"
+				2
 			],
 			"defaultExpr": [
 				""
@@ -3812,16 +4032,28 @@
 			"readOnly": true,
 			"enableExpr": null,
 			"help": "",
-			"bindExpr": [
-				null
+			"min": [
+				0.0
 			],
-			"bindRange": false,
-			"clampMax": [
-				false
+			"max": [
+				1.0
+			],
+			"normMin": [
+				0.0
+			],
+			"normMax": [
+				1.0
 			],
 			"clampMin": [
 				false
 			],
+			"clampMax": [
+				false
+			],
+			"bindExpr": [
+				null
+			],
+			"bindRange": false,
 			"collapsable": false,
 			"collapser": false,
 			"exportOP": [
@@ -3834,45 +4066,33 @@
 				null
 			],
 			"hidden": false,
-			"index": 150,
+			"index": 162,
 			"isCustom": true,
 			"isDefault": true,
 			"isFloat": false,
-			"isInt": false,
+			"isInt": true,
 			"isMenu": false,
 			"isMomentary": false,
-			"isNumber": false,
+			"isNumber": true,
 			"isOP": false,
 			"isPulse": false,
 			"isPython": false,
 			"isSequence": false,
-			"isString": true,
+			"isString": false,
 			"isToggle": false,
-			"max": [
-				1.0
-			],
 			"menuIndex": null,
 			"menuLabels": null,
 			"menuNames": null,
 			"menuSource": "",
-			"min": [
-				0.0
-			],
 			"mode": [
 				"CONSTANT"
 			],
-			"normMax": [
-				1.0
-			],
-			"normMin": [
-				0.0
-			],
-			"normVal": 0.06,
+			"normVal": 2.0,
 			"order": 2.0,
-			"owner": "/project1/SIMPLE_UI1",
+			"owner": "/project1/SIMPLE_UI",
 			"parGroup": [
 				"ParGroup",
-				"/project1/SIMPLE_UI1",
+				"/project1/SIMPLE_UI",
 				"Minorversion"
 			],
 			"password": false,
@@ -3886,7 +4106,7 @@
 				"Minorversion"
 			],
 			"val": [
-				"0.06"
+				2
 			],
 			"valid": true,
 			"vecIndex": 0

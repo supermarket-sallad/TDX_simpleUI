@@ -3,6 +3,7 @@ from typing import Any
 def onValueChange(par: Par, prev: Any):
 	if par.name in ('Width', 'Expanded', 'Rowheight', 'Verticalspacing', 'Horizontalspacing', 'Stackelements', 'Currentpage'):
 		parent.tui.Relayout()
+		
 	elif par.name == 'Knobsensitivity':
 		for knob in parent.tui.findChildren(depth=1, tags=['knob']):
 			knob.Sensitivity = par.eval()
@@ -11,8 +12,12 @@ def onValueChange(par: Par, prev: Any):
 			parent.tui.par.Editmode = False
 		else:
 			parent.tui.op('midiMap').Disarm()
+	
 	elif par.name == 'Editmode' and par.eval():
 		parent.tui.par.Midimap = False
+		
+	elif par.name == "Inheritcolor":
+		parent.tui.ChangeColorTable()	
 
 def onPulse(par: Par):
 	if par.name == 'Loadfromconfig':

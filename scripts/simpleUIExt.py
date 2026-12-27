@@ -45,6 +45,35 @@ class simpleUIExt:
 		self.ownerComp = ownerComp
 		self.templates = ownerComp.op('TEMPLATE_COMPONENTS')
 		self.LayoutStore = ownerComp.op('storedLayout')
+	#	self.ColorTable = ownerComp.op('colors/color_table')
+		
+		TDF.createProperty(self, 'ColorTable', value = ownerComp.op('colors/color_table') , dependable=True, readOnly=False)
+		TDF.createProperty(self, 'ParentTui', value = None , dependable=True, readOnly=False)
+	
+	#------parenting
+	def _connectedTui(self):
+		connected = self.ownerComp.inputCOMPs
+		if len(connected) < 1 or "simpleUI_tui" not in connected[0].tags:
+			self.ParentTui = None
+			return None
+			
+		self.ParentTui = connected[0]
+		return connected[0]
+	
+	def onInitTD(self):
+		connected = self._connectedTui()
+		self.ChangeColorTable()
+
+
+	def ChangeColorTable(self):		
+		connected = self._connectedTui()
+		if connected is None or not self.ownerComp.par.Inheritcolor:
+			self.ColorTable = self.ownerComp.op('colors/color_table')
+			return
+		self.ColorTable = connected.ColorTable
+		return
+			
+
 
 	#---------element types
 	def ElementTypes(self):
@@ -439,3 +468,5 @@ class simpleUIExt:
 				continue
 			pageParNames = [p.tupletName for p in page.pars]
 			page.sort(*[n for n in parNames if n in pageParNames])
+			
+	
