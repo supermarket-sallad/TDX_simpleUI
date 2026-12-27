@@ -85,7 +85,7 @@ void main()
 	float handleHeight = 0.5 * (k * 0.5 + 0.5);
 	float handleWidth = mix(0.01, 0.01, k);
 	
-	float handleSD = abs(uv.x - (u_val * (1.0 - handleWidth * 2) + handleWidth )) ;
+	float handleSD = abs(uv.x - (u_val * (1.0 - handleWidth * 2.0) + handleWidth )) ;
 	float handle = smoothstep(fwidth(handleSD), 0.0, handleSD - handleWidth);
 	handle *= smoothstep(fwidth(uv.y), 0.0, abs(uv.y - 0.5) - handleHeight);
 	
@@ -93,7 +93,7 @@ void main()
 	
 	float hFill = smoothstep(0.0, 0.1 + u_val * 0.45, uv.x);
 	float trackFill = abs(uv.y - 0.5) - 0.1 * hFill;
-	trackFill = smoothstep(fwidth(trackFill) * 2, 0.0, trackFill) * hFill;
+	trackFill = smoothstep(fwidth(trackFill) * 2.0, 0.0, trackFill) * hFill;
 	trackFill *=  filled;
 	
 

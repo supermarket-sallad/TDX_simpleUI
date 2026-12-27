@@ -20,6 +20,8 @@ class simpleUIExt:
 	}
 
 	BUILTIN_TYPES = {
+
+	
 		'slider': ('Float', 'Val', ('rangeMin', 'rangeMax', 'default')),
 		'slider-vertical': ('Float', 'Val', ('rangeMin', 'rangeMax', 'default')),
 		'stepper': ('Int', 'Val', ('rangeMin', 'rangeMax', 'default')),
@@ -34,6 +36,9 @@ class simpleUIExt:
 		'knob': ('Float', 'Val', ('rangeMin', 'rangeMax', 'default')),
 		'colorpicker': ('RGB', 'Val', ()),
 		'top-viewer': ('TOP', 'Val', ()),
+		'perform-monitor': ('Header', None, ()),
+		'clock': ('Header', None, ()),
+		'clock-digital': ('Header', None, ()),
 	}
 
 	def __init__(self, ownerComp):
