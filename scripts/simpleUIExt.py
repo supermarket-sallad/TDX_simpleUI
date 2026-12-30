@@ -39,6 +39,7 @@ class simpleUIExt:
 		'perform-monitor': ('Header', None, ()),
 		'clock': ('Header', None, ()),
 		'clock-digital': ('Header', None, ()),
+		'meter-hidden': ('Float', 'Val', ('rangeMin', 'rangeMax', 'default')),
 	}
 
 	def __init__(self, ownerComp):

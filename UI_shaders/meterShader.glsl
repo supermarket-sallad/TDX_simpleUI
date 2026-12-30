@@ -32,7 +32,7 @@ void main()
 	vec2 uv = TDPanelUV();
 	
 
-	float trackFill =  filled * smoothstep(1.0, 0.0, abs(pos.y - size.y / 2.0) - 4.0);
+	float trackFill =  filled * smoothstep(1.0, 0.0, abs(pos.y - size.y / 2.0) - 3.0 / ppx);
 	
 	
 

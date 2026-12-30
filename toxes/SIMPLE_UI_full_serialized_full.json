@@ -6,8 +6,8 @@
 		"name": "SIMPLE_UI",
 		"type": "containerCOMP",
 		"position": [
-			1025,
-			825
+			800,
+			850
 		],
 		"size": [
 			160,
@@ -19,7 +19,7 @@
 			0.35
 		],
 		"flags": {
-			"activeViewer": false,
+			"activeViewer": true,
 			"allowCooking": true,
 			"bypass": false,
 			"cloneImmune": false,
@@ -1786,7 +1786,7 @@
 		"pars": {
 			"pageindex": {
 				"mode": "CONSTANT",
-				"val": 7
+				"val": 9
 			},
 			"w": {
 				"mode": "EXPRESSION",
@@ -17731,6 +17731,2014 @@
 						]
 					},
 					{
+						"name": "display_meter_hidden",
+						"type": "containerCOMP",
+						"position": [
+							5975,
+							-2850
+						],
+						"size": [
+							160,
+							76
+						],
+						"color": [
+							0.35,
+							0.35,
+							0.35
+						],
+						"flags": {
+							"activeViewer": false,
+							"allowCooking": false,
+							"bypass": false,
+							"cloneImmune": false,
+							"display": false,
+							"expose": true,
+							"lock": false,
+							"pickable": false,
+							"render": false,
+							"showCustomOnly": false,
+							"showDocked": true,
+							"viewer": true
+						},
+						"tags": [
+							"meter-hidden",
+							"tuiElement"
+						],
+						"customPars": {
+							"VALS": {
+								"Label": {
+									"name": "Label",
+									"tupletName": "Label",
+									"label": "Label",
+									"page": "VALS",
+									"sequence": null,
+									"style": "Str",
+									"size": 1,
+									"defaultMode": [
+										"CONSTANT"
+									],
+									"default": [
+										""
+									],
+									"defaultExpr": [
+										""
+									],
+									"defaultBindExpr": [
+										""
+									],
+									"enable": true,
+									"startSection": false,
+									"readOnly": false,
+									"enableExpr": null,
+									"help": "",
+									"min": [
+										0.0
+									],
+									"max": [
+										1.0
+									],
+									"normMin": [
+										0.0
+									],
+									"normMax": [
+										1.0
+									],
+									"clampMin": [
+										false
+									],
+									"clampMax": [
+										false
+									]
+								},
+								"Val": {
+									"name": "Val",
+									"tupletName": "Val",
+									"label": "val",
+									"page": "VALS",
+									"sequence": null,
+									"style": "Float",
+									"size": 1,
+									"defaultMode": [
+										"CONSTANT"
+									],
+									"default": [
+										0.0
+									],
+									"defaultExpr": [
+										""
+									],
+									"defaultBindExpr": [
+										""
+									],
+									"enable": true,
+									"startSection": true,
+									"readOnly": false,
+									"enableExpr": null,
+									"help": "",
+									"min": [
+										0.0
+									],
+									"max": [
+										1.0
+									],
+									"normMin": [
+										0.0
+									],
+									"normMax": [
+										1.0
+									],
+									"clampMin": [
+										false
+									],
+									"clampMax": [
+										false
+									]
+								},
+								"Displayval": {
+									"name": "Displayval",
+									"tupletName": "Displayval",
+									"label": "display val",
+									"page": "VALS",
+									"sequence": null,
+									"style": "Float",
+									"size": 1,
+									"defaultMode": [
+										"CONSTANT"
+									],
+									"default": [
+										0.0
+									],
+									"defaultExpr": [
+										""
+									],
+									"defaultBindExpr": [
+										""
+									],
+									"enable": true,
+									"startSection": false,
+									"readOnly": false,
+									"enableExpr": null,
+									"help": "",
+									"min": [
+										0.0
+									],
+									"max": [
+										1.0
+									],
+									"normMin": [
+										0.0
+									],
+									"normMax": [
+										1.0
+									],
+									"clampMin": [
+										false
+									],
+									"clampMax": [
+										false
+									]
+								},
+								"Range": {
+									"name": "Range",
+									"tupletName": "Range",
+									"label": "Range",
+									"page": "VALS",
+									"sequence": null,
+									"style": "XYZW",
+									"size": 2,
+									"defaultMode": [
+										"CONSTANT",
+										"CONSTANT"
+									],
+									"default": [
+										0.0,
+										0.0
+									],
+									"defaultExpr": [
+										"",
+										""
+									],
+									"defaultBindExpr": [
+										"",
+										""
+									],
+									"enable": true,
+									"startSection": false,
+									"readOnly": false,
+									"enableExpr": null,
+									"help": "",
+									"min": [
+										0.0,
+										0.0
+									],
+									"max": [
+										1.0,
+										1.0
+									],
+									"normMin": [
+										0.0,
+										0.0
+									],
+									"normMax": [
+										1.0,
+										1.0
+									],
+									"clampMin": [
+										false,
+										false
+									],
+									"clampMax": [
+										false,
+										false
+									]
+								},
+								"Default": {
+									"name": "Default",
+									"tupletName": "Default",
+									"label": "Default",
+									"page": "VALS",
+									"sequence": null,
+									"style": "Float",
+									"size": 1,
+									"defaultMode": [
+										"CONSTANT"
+									],
+									"default": [
+										0.0
+									],
+									"defaultExpr": [
+										""
+									],
+									"defaultBindExpr": [
+										""
+									],
+									"enable": true,
+									"startSection": false,
+									"readOnly": false,
+									"enableExpr": null,
+									"help": "",
+									"min": [
+										0.0
+									],
+									"max": [
+										1.0
+									],
+									"normMin": [
+										0.0
+									],
+									"normMax": [
+										1.0
+									],
+									"clampMin": [
+										false
+									],
+									"clampMax": [
+										false
+									]
+								},
+								"Page": {
+									"name": "Page",
+									"tupletName": "Page",
+									"label": "Page",
+									"page": "VALS",
+									"sequence": null,
+									"style": "Int",
+									"size": 1,
+									"defaultMode": [
+										"CONSTANT"
+									],
+									"default": [
+										0
+									],
+									"defaultExpr": [
+										""
+									],
+									"defaultBindExpr": [
+										""
+									],
+									"enable": true,
+									"startSection": true,
+									"readOnly": false,
+									"enableExpr": null,
+									"help": "",
+									"min": [
+										0.0
+									],
+									"max": [
+										1.0
+									],
+									"normMin": [
+										0.0
+									],
+									"normMax": [
+										1.0
+									],
+									"clampMin": [
+										false
+									],
+									"clampMax": [
+										false
+									]
+								},
+								"Parname": {
+									"name": "Parname",
+									"tupletName": "Parname",
+									"label": "Parname",
+									"page": "VALS",
+									"sequence": null,
+									"style": "Str",
+									"size": 1,
+									"defaultMode": [
+										"CONSTANT"
+									],
+									"default": [
+										""
+									],
+									"defaultExpr": [
+										""
+									],
+									"defaultBindExpr": [
+										""
+									],
+									"enable": true,
+									"startSection": true,
+									"readOnly": false,
+									"enableExpr": null,
+									"help": "",
+									"min": [
+										0.0
+									],
+									"max": [
+										1.0
+									],
+									"normMin": [
+										0.0
+									],
+									"normMax": [
+										1.0
+									],
+									"clampMin": [
+										false
+									],
+									"clampMax": [
+										false
+									]
+								},
+								"Order": {
+									"name": "Order",
+									"tupletName": "Order",
+									"label": "Order",
+									"page": "VALS",
+									"sequence": null,
+									"style": "Int",
+									"size": 1,
+									"defaultMode": [
+										"CONSTANT"
+									],
+									"default": [
+										0
+									],
+									"defaultExpr": [
+										""
+									],
+									"defaultBindExpr": [
+										""
+									],
+									"enable": true,
+									"startSection": false,
+									"readOnly": false,
+									"enableExpr": null,
+									"help": "",
+									"min": [
+										0.0
+									],
+									"max": [
+										1.0
+									],
+									"normMin": [
+										0.0
+									],
+									"normMax": [
+										1.0
+									],
+									"clampMin": [
+										false
+									],
+									"clampMax": [
+										false
+									]
+								}
+							},
+							"VARIABLES": {
+								"Size": {
+									"name": "Size",
+									"tupletName": "Size",
+									"label": "Size",
+									"page": "VARIABLES",
+									"sequence": null,
+									"style": "XYZW",
+									"size": 2,
+									"defaultMode": [
+										"CONSTANT",
+										"CONSTANT"
+									],
+									"default": [
+										0.0,
+										0.0
+									],
+									"defaultExpr": [
+										"",
+										""
+									],
+									"defaultBindExpr": [
+										"",
+										""
+									],
+									"enable": true,
+									"startSection": false,
+									"readOnly": false,
+									"enableExpr": null,
+									"help": "",
+									"min": [
+										0.0,
+										0.0
+									],
+									"max": [
+										1.0,
+										1.0
+									],
+									"normMin": [
+										0.0,
+										0.0
+									],
+									"normMax": [
+										1.0,
+										1.0
+									],
+									"clampMin": [
+										false,
+										false
+									],
+									"clampMax": [
+										false,
+										false
+									]
+								},
+								"Unit": {
+									"name": "Unit",
+									"tupletName": "Unit",
+									"label": "Unit",
+									"page": "VARIABLES",
+									"sequence": null,
+									"style": "XYZW",
+									"size": 2,
+									"defaultMode": [
+										"CONSTANT",
+										"CONSTANT"
+									],
+									"default": [
+										0.0,
+										0.0
+									],
+									"defaultExpr": [
+										"",
+										""
+									],
+									"defaultBindExpr": [
+										"",
+										""
+									],
+									"enable": true,
+									"startSection": false,
+									"readOnly": true,
+									"enableExpr": null,
+									"help": "",
+									"min": [
+										0.0,
+										0.0
+									],
+									"max": [
+										1.0,
+										1.0
+									],
+									"normMin": [
+										0.0,
+										0.0
+									],
+									"normMax": [
+										1.0,
+										1.0
+									],
+									"clampMin": [
+										false,
+										false
+									],
+									"clampMax": [
+										false,
+										false
+									]
+								}
+							},
+							"SIZE": {}
+						},
+						"sequences": {
+							"ext": 1,
+							"iop": 1
+						},
+						"pars": {
+							"pageindex": {
+								"mode": "CONSTANT",
+								"val": 7
+							},
+							"y": {
+								"mode": "CONSTANT",
+								"val": 0,
+								"expr": "-parent.tui.par.Verticalspacing.eval()"
+							},
+							"w": {
+								"mode": "EXPRESSION",
+								"expr": "me.par.Sizex * (parent.tui.par.Stdwidth + parent.tui.par.Horizontalspacing) / 8 - parent.tui.par.Horizontalspacing"
+							},
+							"h": {
+								"mode": "EXPRESSION",
+								"expr": "me.par.Sizey * parent.tui.par.Rowheight"
+							},
+							"layer": {
+								"mode": "CONSTANT",
+								"val": 10.0
+							},
+							"bottomanchor": {
+								"mode": "CONSTANT",
+								"val": 1.0
+							},
+							"vorigin": {
+								"mode": "CONSTANT",
+								"val": 1.0
+							},
+							"alignallow": {
+								"mode": "CONSTANT",
+								"val": "ignore"
+							},
+							"display": {
+								"mode": "EXPRESSION",
+								"expr": "(parent.tui.par.Currentpage.eval() == me.par.Page.eval()) and parent.tui.par.Expanded.eval()"
+							},
+							"enable": {
+								"mode": "EXPRESSION",
+								"expr": "(parent.tui.par.Currentpage.eval() == me.par.Page.eval()) and parent.tui.par.Expanded.eval()"
+							},
+							"resizecomp": {
+								"mode": "EXPRESSION",
+								"expr": "me"
+							},
+							"repocomp": {
+								"mode": "EXPRESSION",
+								"expr": "me"
+							},
+							"borderar": {
+								"mode": "CONSTANT",
+								"val": 0.0
+							},
+							"borderag": {
+								"mode": "CONSTANT",
+								"val": 1.0
+							},
+							"borderab": {
+								"mode": "CONSTANT",
+								"val": 0.0
+							},
+							"borderaalpha": {
+								"mode": "CONSTANT",
+								"val": 0.0
+							},
+							"borderbr": {
+								"mode": "CONSTANT",
+								"val": 1.0
+							},
+							"borderbg": {
+								"mode": "CONSTANT",
+								"val": 0.0
+							},
+							"borderbb": {
+								"mode": "CONSTANT",
+								"val": 0.0
+							},
+							"borderbalpha": {
+								"mode": "CONSTANT",
+								"val": 0.0
+							},
+							"leftborder": {
+								"mode": "CONSTANT",
+								"val": "bordera"
+							},
+							"leftborderi": {
+								"mode": "CONSTANT",
+								"val": "borderb"
+							},
+							"rightborder": {
+								"mode": "CONSTANT",
+								"val": "bordera"
+							},
+							"rightborderi": {
+								"mode": "CONSTANT",
+								"val": "borderb"
+							},
+							"bottomborder": {
+								"mode": "CONSTANT",
+								"val": "bordera"
+							},
+							"bottomborderi": {
+								"mode": "CONSTANT",
+								"val": "borderb"
+							},
+							"topborder": {
+								"mode": "CONSTANT",
+								"val": "bordera"
+							},
+							"topborderi": {
+								"mode": "CONSTANT",
+								"val": "borderb"
+							},
+							"drag": {
+								"mode": "EXPRESSION",
+								"expr": "2 if parent.tui.par.Editmode else 0"
+							},
+							"drop": {
+								"mode": "EXPRESSION",
+								"expr": "2 if parent.tui.par.Editmode else 0"
+							},
+							"builtindrop": {
+								"mode": "CONSTANT",
+								"val": false
+							},
+							"dragdropcallbacks": {
+								"mode": "EXPRESSION",
+								"expr": "parent.tui.op('scripts/SIMPLE_UI_element_dragdrop')"
+							},
+							"parentshortcut": {
+								"mode": "CONSTANT",
+								"val": "elem"
+							},
+							"Label": {
+								"mode": "CONSTANT",
+								"val": "meter-hidden"
+							},
+							"Val": {
+								"mode": "CONSTANT",
+								"val": 0.83
+							},
+							"Displayval": {
+								"mode": "CONSTANT",
+								"val": 0.0,
+								"expr": "math.sin(absTime.seconds) * 0.5 + 0.5"
+							},
+							"Rangex": {
+								"mode": "CONSTANT",
+								"val": 0.0
+							},
+							"Rangey": {
+								"mode": "CONSTANT",
+								"val": 1.0
+							},
+							"Default": {
+								"mode": "CONSTANT",
+								"val": 0.5
+							},
+							"Page": {
+								"mode": "CONSTANT",
+								"val": 0
+							},
+							"Parname": {
+								"mode": "CONSTANT",
+								"val": ""
+							},
+							"Order": {
+								"mode": "CONSTANT",
+								"val": 0
+							},
+							"Sizex": {
+								"mode": "CONSTANT",
+								"val": 8.0
+							},
+							"Sizey": {
+								"mode": "CONSTANT",
+								"val": 1.0
+							},
+							"Unitx": {
+								"mode": "EXPRESSION",
+								"expr": "me.par.w / me.par.Sizex"
+							},
+							"Unity": {
+								"mode": "EXPRESSION",
+								"expr": "parent.tui.par.Rowheight"
+							}
+						},
+						"children": [
+							{
+								"name": "info1",
+								"type": "infoDAT",
+								"position": [
+									-150,
+									-225
+								],
+								"size": [
+									130,
+									90
+								],
+								"color": [
+									0.67,
+									0.67,
+									0.67
+								],
+								"flags": {
+									"activeViewer": false,
+									"allowCooking": true,
+									"bypass": false,
+									"cloneImmune": false,
+									"display": false,
+									"expose": true,
+									"lock": false,
+									"render": false,
+									"showCustomOnly": false,
+									"showDocked": true,
+									"viewer": true
+								},
+								"pars": {
+									"op": {
+										"mode": "CONSTANT",
+										"val": "meter_glsl"
+									},
+									"language": {
+										"mode": "CONSTANT",
+										"val": "text"
+									}
+								},
+								"content": {
+									"text": ""
+								}
+							},
+							{
+								"name": "label",
+								"type": "textCOMP",
+								"position": [
+									-375,
+									-75
+								],
+								"size": [
+									160,
+									88
+								],
+								"color": [
+									0.67,
+									0.67,
+									0.67
+								],
+								"flags": {
+									"activeViewer": false,
+									"allowCooking": true,
+									"bypass": false,
+									"cloneImmune": false,
+									"display": false,
+									"expose": true,
+									"lock": false,
+									"pickable": false,
+									"render": false,
+									"showCustomOnly": false,
+									"showDocked": true,
+									"viewer": true
+								},
+								"sequences": {
+									"ext": 1,
+									"iop": 1
+								},
+								"pars": {
+									"pageindex": {
+										"mode": "CONSTANT",
+										"val": 2
+									},
+									"text": {
+										"mode": "BIND",
+										"expr": "parent().par.Val.eval()",
+										"bindExpr": "parent().par.Label"
+									},
+									"formatting": {
+										"mode": "CONSTANT",
+										"val": "number"
+									},
+									"editmode": {
+										"mode": "EXPRESSION",
+										"expr": "\"editable\" if parent.tui.par.Editmode.eval() else \"locked\""
+									},
+									"placeholdertext": {
+										"mode": "CONSTANT",
+										"val": "meter"
+									},
+									"placeholdercolorr": {
+										"mode": "EXPRESSION",
+										"expr": "parent.tui.ColorTable['font_faded', 'r']"
+									},
+									"placeholdercolorg": {
+										"mode": "EXPRESSION",
+										"expr": "parent.tui.ColorTable['font_faded', 'g']"
+									},
+									"placeholdercolorb": {
+										"mode": "EXPRESSION",
+										"expr": "parent.tui.ColorTable['font_faded', 'b']"
+									},
+									"fieldfocus": {
+										"mode": "EXPRESSION",
+										"expr": "parent.tui.op('focusFinder/labelFocusField')"
+									},
+									"dragdropmode": {
+										"mode": "CONSTANT",
+										"val": "panel"
+									},
+									"font": {
+										"mode": "CONSTANT",
+										"val": "Atkinson Hyperlegible Mono"
+									},
+									"fontfile": {
+										"mode": "EXPRESSION",
+										"expr": "parent.tui.par.Fontfile.eval()"
+									},
+									"typeface": {
+										"mode": "CONSTANT",
+										"val": "Bold"
+									},
+									"fontsize": {
+										"mode": "EXPRESSION",
+										"expr": "parent.tui.par.Fontsize.eval()"
+									},
+									"fontcolorr": {
+										"mode": "EXPRESSION",
+										"expr": "parent.tui.ColorTable['font_label', 'r']"
+									},
+									"fontcolorg": {
+										"mode": "EXPRESSION",
+										"expr": "parent.tui.ColorTable['font_label', 'g']"
+									},
+									"fontcolorb": {
+										"mode": "EXPRESSION",
+										"expr": "parent.tui.ColorTable['font_label', 'b']"
+									},
+									"fontalpha": {
+										"mode": "EXPRESSION",
+										"expr": "parent.tui.ColorTable['font_label', 'a']"
+									},
+									"customselectcolor": {
+										"mode": "CONSTANT",
+										"val": true
+									},
+									"selectcolorr": {
+										"mode": "EXPRESSION",
+										"expr": "parent.tui.ColorTable['highlight', 'r']"
+									},
+									"selectcolorg": {
+										"mode": "EXPRESSION",
+										"expr": "parent.tui.ColorTable['highlight', 'g']"
+									},
+									"selectcolorb": {
+										"mode": "EXPRESSION",
+										"expr": "parent.tui.ColorTable['highlight', 'b']"
+									},
+									"textpaddingl": {
+										"mode": "CONSTANT",
+										"val": 10.0
+									},
+									"textpaddingr": {
+										"mode": "CONSTANT",
+										"val": 0.0
+									},
+									"textpaddingb": {
+										"mode": "CONSTANT",
+										"val": 0.0
+									},
+									"textpaddingt": {
+										"mode": "CONSTANT",
+										"val": 0.0
+									},
+									"alignx": {
+										"mode": "CONSTANT",
+										"val": "left"
+									},
+									"w": {
+										"mode": "EXPRESSION",
+										"expr": "parent.elem.par.Unitx.eval() * 2"
+									},
+									"h": {
+										"mode": "EXPRESSION",
+										"expr": "parent.elem.par.Unity"
+									},
+									"resizecomp": {
+										"mode": "EXPRESSION",
+										"expr": "me"
+									},
+									"repocomp": {
+										"mode": "EXPRESSION",
+										"expr": "me"
+									},
+									"borderar": {
+										"mode": "CONSTANT",
+										"val": 0.0,
+										"expr": "parent.tui.par.Primaryr"
+									},
+									"borderag": {
+										"mode": "CONSTANT",
+										"val": 0.0,
+										"expr": "parent.tui.par.Primaryg"
+									},
+									"borderab": {
+										"mode": "CONSTANT",
+										"val": 0.0,
+										"expr": "parent.tui.par.Primaryb"
+									},
+									"borderaalpha": {
+										"mode": "CONSTANT",
+										"val": 0.0
+									}
+								},
+								"children": [
+									{
+										"name": "labelBG",
+										"type": "glslCOMP",
+										"position": [
+											125,
+											125
+										],
+										"size": [
+											160,
+											130
+										],
+										"color": [
+											0.67,
+											0.67,
+											0.67
+										],
+										"flags": {
+											"activeViewer": false,
+											"allowCooking": true,
+											"bypass": false,
+											"cloneImmune": false,
+											"display": false,
+											"expose": true,
+											"lock": false,
+											"pickable": false,
+											"render": false,
+											"showCustomOnly": false,
+											"showDocked": true,
+											"viewer": true
+										},
+										"sequences": {
+											"sampler": 1,
+											"color": 1,
+											"vec": 5,
+											"const": 1,
+											"ext": 1,
+											"iop": 1
+										},
+										"pars": {
+											"pageindex": {
+												"mode": "CONSTANT",
+												"val": 3
+											},
+											"pixeldat": {
+												"mode": "EXPRESSION",
+												"expr": "parent.tui.op('UI_shaders/labelBG_pixel')"
+											},
+											"premultrgbbyalpha": {
+												"mode": "CONSTANT",
+												"val": false
+											},
+											"color0name": {
+												"mode": "CONSTANT",
+												"val": "u_color"
+											},
+											"color0rgbr": {
+												"mode": "EXPRESSION",
+												"expr": "parent.tui.ColorTable['linework', 'r']"
+											},
+											"color0rgbg": {
+												"mode": "EXPRESSION",
+												"expr": "parent.tui.ColorTable['linework', 'g']"
+											},
+											"color0rgbb": {
+												"mode": "EXPRESSION",
+												"expr": "parent.tui.ColorTable['linework', 'b']"
+											},
+											"color0alpha": {
+												"mode": "EXPRESSION",
+												"expr": "parent.tui.ColorTable['linework', 'a']"
+											},
+											"vec0valuex": {
+												"mode": "CONSTANT",
+												"val": 0.0,
+												"expr": "parent.tui.par.Primaryr"
+											},
+											"vec0valuey": {
+												"mode": "CONSTANT",
+												"val": 0.0,
+												"expr": "parent.tui.par.Primaryg"
+											},
+											"vec0valuez": {
+												"mode": "CONSTANT",
+												"val": 0.0,
+												"expr": "parent.tui.par.Primaryb"
+											},
+											"vec0valuew": {
+												"mode": "CONSTANT",
+												"val": 0.0,
+												"expr": "parent.tui.par.Outlinealpha"
+											},
+											"w": {
+												"mode": "EXPRESSION",
+												"expr": "parent().par.w.eval()"
+											},
+											"h": {
+												"mode": "EXPRESSION",
+												"expr": "parent().par.h.eval()"
+											},
+											"enable": {
+												"mode": "CONSTANT",
+												"val": false
+											},
+											"clickthrough": {
+												"mode": "CONSTANT",
+												"val": true
+											},
+											"resizecomp": {
+												"mode": "EXPRESSION",
+												"expr": "me"
+											},
+											"repocomp": {
+												"mode": "EXPRESSION",
+												"expr": "me"
+											},
+											"clone": {
+												"mode": "EXPRESSION",
+												"expr": "parent.tui.op('TEMPLATE_COMPONENTS/BG_cloneMasterContainer/labelBG_master')"
+											},
+											"vec1name": {
+												"mode": "CONSTANT",
+												"val": "u_corner"
+											},
+											"vec1valuex": {
+												"mode": "CONSTANT",
+												"val": 1.0
+											},
+											"vec1valuey": {
+												"mode": "CONSTANT",
+												"val": 1.0
+											},
+											"vec1valuez": {
+												"mode": "CONSTANT",
+												"val": 1.0
+											},
+											"vec1valuew": {
+												"mode": "CONSTANT",
+												"val": 1.0
+											},
+											"vec2name": {
+												"mode": "CONSTANT",
+												"val": "u_edge"
+											},
+											"vec2valuex": {
+												"mode": "CONSTANT",
+												"val": 1.0
+											},
+											"vec2valuey": {
+												"mode": "CONSTANT",
+												"val": 1.0
+											},
+											"vec2valuez": {
+												"mode": "CONSTANT",
+												"val": 1.0
+											},
+											"vec2valuew": {
+												"mode": "CONSTANT",
+												"val": 0.0
+											},
+											"vec3name": {
+												"mode": "CONSTANT",
+												"val": "u_quadrant"
+											},
+											"vec3valuex": {
+												"mode": "CONSTANT",
+												"val": 1.0
+											},
+											"vec3valuey": {
+												"mode": "CONSTANT",
+												"val": 1.0
+											},
+											"vec3valuez": {
+												"mode": "CONSTANT",
+												"val": 1.0
+											},
+											"vec3valuew": {
+												"mode": "CONSTANT",
+												"val": 1.0
+											}
+										}
+									}
+								]
+							},
+							{
+								"name": "locked_numDisplay",
+								"type": "textCOMP",
+								"position": [
+									50,
+									-75
+								],
+								"size": [
+									160,
+									130
+								],
+								"color": [
+									0.67,
+									0.67,
+									0.67
+								],
+								"flags": {
+									"activeViewer": true,
+									"allowCooking": true,
+									"bypass": false,
+									"cloneImmune": false,
+									"display": false,
+									"expose": true,
+									"lock": false,
+									"pickable": false,
+									"render": false,
+									"showCustomOnly": false,
+									"showDocked": true,
+									"viewer": true
+								},
+								"sequences": {
+									"ext": 1,
+									"iop": 1
+								},
+								"pars": {
+									"pageindex": {
+										"mode": "CONSTANT",
+										"val": 2
+									},
+									"text": {
+										"mode": "BIND",
+										"expr": "parent().par.Val.eval()",
+										"bindExpr": "parent().par.Val"
+									},
+									"type": {
+										"mode": "CONSTANT",
+										"val": "float"
+									},
+									"formatting": {
+										"mode": "CONSTANT",
+										"val": "number"
+									},
+									"placeholdercolorr": {
+										"mode": "EXPRESSION",
+										"expr": "parent.tui.ColorTable['font_faded', 'r']"
+									},
+									"placeholdercolorg": {
+										"mode": "EXPRESSION",
+										"expr": "parent.tui.ColorTable['font_faded', 'g']"
+									},
+									"placeholdercolorb": {
+										"mode": "EXPRESSION",
+										"expr": "parent.tui.ColorTable['font_faded', 'b']"
+									},
+									"fieldfocus": {
+										"mode": "EXPRESSION",
+										"expr": "parent.tui.op('focusFinder/numDisplayFocusField')"
+									},
+									"dragdropmode": {
+										"mode": "CONSTANT",
+										"val": "panel"
+									},
+									"font": {
+										"mode": "CONSTANT",
+										"val": "Atkinson Hyperlegible Mono"
+									},
+									"fontfile": {
+										"mode": "EXPRESSION",
+										"expr": "parent.tui.par.Fontfile.eval()"
+									},
+									"typeface": {
+										"mode": "CONSTANT",
+										"val": "SemiBold"
+									},
+									"fontsize": {
+										"mode": "EXPRESSION",
+										"expr": "parent.tui.par.Fontsize.eval()"
+									},
+									"fontcolorr": {
+										"mode": "EXPRESSION",
+										"expr": "parent.tui.ColorTable['font_label', 'r']"
+									},
+									"fontcolorg": {
+										"mode": "EXPRESSION",
+										"expr": "parent.tui.ColorTable['font_label', 'g']"
+									},
+									"fontcolorb": {
+										"mode": "EXPRESSION",
+										"expr": "parent.tui.ColorTable['font_label', 'b']"
+									},
+									"fontalpha": {
+										"mode": "EXPRESSION",
+										"expr": "parent.tui.ColorTable['font_label', 'a']"
+									},
+									"customselectcolor": {
+										"mode": "CONSTANT",
+										"val": true
+									},
+									"selectcolorr": {
+										"mode": "EXPRESSION",
+										"expr": "parent.tui.ColorTable['highlight', 'r']"
+									},
+									"selectcolorg": {
+										"mode": "EXPRESSION",
+										"expr": "parent.tui.ColorTable['highlight', 'g']"
+									},
+									"selectcolorb": {
+										"mode": "EXPRESSION",
+										"expr": "parent.tui.ColorTable['highlight', 'b']"
+									},
+									"textpaddingl": {
+										"mode": "CONSTANT",
+										"val": 0.0
+									},
+									"textpaddingr": {
+										"mode": "CONSTANT",
+										"val": 10.0
+									},
+									"textpaddingb": {
+										"mode": "CONSTANT",
+										"val": 0.0
+									},
+									"textpaddingt": {
+										"mode": "CONSTANT",
+										"val": 0.0
+									},
+									"alignx": {
+										"mode": "CONSTANT",
+										"val": "right"
+									},
+									"w": {
+										"mode": "EXPRESSION",
+										"expr": "parent.elem.par.Unitx"
+									},
+									"h": {
+										"mode": "EXPRESSION",
+										"expr": "parent.elem.par.Unity"
+									},
+									"leftanchor": {
+										"mode": "CONSTANT",
+										"val": 1.0
+									},
+									"horigin": {
+										"mode": "CONSTANT",
+										"val": 1.0
+									},
+									"resizecomp": {
+										"mode": "EXPRESSION",
+										"expr": "me"
+									},
+									"repocomp": {
+										"mode": "EXPRESSION",
+										"expr": "me"
+									},
+									"borderar": {
+										"mode": "CONSTANT",
+										"val": 1.0,
+										"expr": "parent.tui.par.Primaryr"
+									},
+									"borderag": {
+										"mode": "CONSTANT",
+										"val": 1.0,
+										"expr": "parent.tui.par.Primaryg"
+									},
+									"borderab": {
+										"mode": "CONSTANT",
+										"val": 1.0,
+										"expr": "parent.tui.par.Primaryb"
+									},
+									"borderaalpha": {
+										"mode": "CONSTANT",
+										"val": 0.0
+									}
+								},
+								"children": [
+									{
+										"name": "labelBG",
+										"type": "glslCOMP",
+										"position": [
+											175,
+											150
+										],
+										"size": [
+											160,
+											130
+										],
+										"color": [
+											0.67,
+											0.67,
+											0.67
+										],
+										"flags": {
+											"activeViewer": false,
+											"allowCooking": true,
+											"bypass": false,
+											"cloneImmune": false,
+											"display": false,
+											"expose": true,
+											"lock": false,
+											"pickable": false,
+											"render": false,
+											"showCustomOnly": false,
+											"showDocked": true,
+											"viewer": true
+										},
+										"sequences": {
+											"sampler": 1,
+											"color": 1,
+											"vec": 4,
+											"const": 1,
+											"ext": 1,
+											"iop": 1
+										},
+										"pars": {
+											"pageindex": {
+												"mode": "CONSTANT",
+												"val": 3
+											},
+											"pixeldat": {
+												"mode": "EXPRESSION",
+												"expr": "parent.tui.op('UI_shaders/labelBG_pixel')"
+											},
+											"premultrgbbyalpha": {
+												"mode": "CONSTANT",
+												"val": false
+											},
+											"color0name": {
+												"mode": "CONSTANT",
+												"val": "u_color"
+											},
+											"color0rgbr": {
+												"mode": "EXPRESSION",
+												"expr": "parent.elem.op('label/labelBG').par.color0rgbr"
+											},
+											"color0rgbg": {
+												"mode": "EXPRESSION",
+												"expr": "parent.elem.op('label/labelBG').par.color0rgbg"
+											},
+											"color0rgbb": {
+												"mode": "EXPRESSION",
+												"expr": "parent.elem.op('label/labelBG').par.color0rgbb"
+											},
+											"color0alpha": {
+												"mode": "EXPRESSION",
+												"expr": "parent.elem.op('label/labelBG').par.color0alpha"
+											},
+											"vec0name": {
+												"mode": "CONSTANT",
+												"val": "u_corner"
+											},
+											"vec0valuex": {
+												"mode": "CONSTANT",
+												"val": 1.0
+											},
+											"vec0valuey": {
+												"mode": "CONSTANT",
+												"val": 1.0
+											},
+											"vec0valuez": {
+												"mode": "CONSTANT",
+												"val": 1.0
+											},
+											"vec0valuew": {
+												"mode": "CONSTANT",
+												"val": 1.0
+											},
+											"w": {
+												"mode": "EXPRESSION",
+												"expr": "parent().par.w.eval()"
+											},
+											"h": {
+												"mode": "EXPRESSION",
+												"expr": "parent().par.h.eval()"
+											},
+											"enable": {
+												"mode": "CONSTANT",
+												"val": false
+											},
+											"clickthrough": {
+												"mode": "CONSTANT",
+												"val": true
+											},
+											"resizecomp": {
+												"mode": "EXPRESSION",
+												"expr": "me"
+											},
+											"repocomp": {
+												"mode": "EXPRESSION",
+												"expr": "me"
+											},
+											"clone": {
+												"mode": "EXPRESSION",
+												"expr": "parent.tui.op('TEMPLATE_COMPONENTS/BG_cloneMasterContainer/labelBG_master')"
+											},
+											"vec1name": {
+												"mode": "CONSTANT",
+												"val": "u_edge"
+											},
+											"vec1valuex": {
+												"mode": "CONSTANT",
+												"val": 1.0
+											},
+											"vec1valuey": {
+												"mode": "CONSTANT",
+												"val": 0.0
+											},
+											"vec1valuez": {
+												"mode": "CONSTANT",
+												"val": 1.0
+											},
+											"vec1valuew": {
+												"mode": "CONSTANT",
+												"val": 1.0
+											},
+											"vec2name": {
+												"mode": "CONSTANT",
+												"val": "u_quadrant"
+											},
+											"vec2valuex": {
+												"mode": "CONSTANT",
+												"val": 1.0
+											},
+											"vec2valuey": {
+												"mode": "CONSTANT",
+												"val": 1.0
+											},
+											"vec2valuez": {
+												"mode": "CONSTANT",
+												"val": 1.0
+											},
+											"vec2valuew": {
+												"mode": "CONSTANT",
+												"val": 1.0
+											}
+										}
+									}
+								]
+							},
+							{
+								"name": "meter_glsl",
+								"type": "glslCOMP",
+								"position": [
+									-125,
+									-75
+								],
+								"size": [
+									160,
+									130
+								],
+								"color": [
+									0.67,
+									0.67,
+									0.67
+								],
+								"flags": {
+									"activeViewer": true,
+									"allowCooking": true,
+									"bypass": false,
+									"cloneImmune": false,
+									"display": false,
+									"expose": true,
+									"lock": false,
+									"pickable": false,
+									"render": false,
+									"showCustomOnly": false,
+									"showDocked": true,
+									"viewer": true
+								},
+								"customPars": {
+									"VALS": {}
+								},
+								"sequences": {
+									"sampler": 1,
+									"color": 3,
+									"vec": 2,
+									"const": 1,
+									"ext": 1,
+									"iop": 1
+								},
+								"pars": {
+									"pageindex": {
+										"mode": "CONSTANT",
+										"val": 2
+									},
+									"pixeldat": {
+										"mode": "EXPRESSION",
+										"expr": "parent.tui.op('UI_shaders/interactiveMeterShader')"
+									},
+									"premultrgbbyalpha": {
+										"mode": "CONSTANT",
+										"val": false
+									},
+									"color0name": {
+										"mode": "CONSTANT",
+										"val": "u_linework"
+									},
+									"color0rgbr": {
+										"mode": "EXPRESSION",
+										"expr": "parent.tui.ColorTable['linework', 'r']"
+									},
+									"color0rgbg": {
+										"mode": "EXPRESSION",
+										"expr": "parent.tui.ColorTable['linework', 'g']"
+									},
+									"color0rgbb": {
+										"mode": "EXPRESSION",
+										"expr": "parent.tui.ColorTable['linework', 'b']"
+									},
+									"color0alpha": {
+										"mode": "EXPRESSION",
+										"expr": "parent.tui.ColorTable['linework', 'a']"
+									},
+									"vec0name": {
+										"mode": "CONSTANT",
+										"val": "u_val"
+									},
+									"vec0valuex": {
+										"mode": "EXPRESSION",
+										"expr": "parent.elem.par.Displayval"
+									},
+									"vec0valuey": {
+										"mode": "CONSTANT",
+										"val": 0.0
+									},
+									"vec0valuez": {
+										"mode": "CONSTANT",
+										"val": 0.0
+									},
+									"vec0valuew": {
+										"mode": "CONSTANT",
+										"val": 0.0
+									},
+									"y": {
+										"mode": "CONSTANT",
+										"val": 0,
+										"bindExpr": "parent.tui.par.Numdisplaywidth"
+									},
+									"w": {
+										"mode": "EXPRESSION",
+										"expr": "parent.elem.par.Unitx.eval() * 5"
+									},
+									"h": {
+										"mode": "EXPRESSION",
+										"expr": "parent.elem.par.Unity"
+									},
+									"leftanchor": {
+										"mode": "CONSTANT",
+										"val": 1.0
+									},
+									"resizecomp": {
+										"mode": "EXPRESSION",
+										"expr": "me"
+									},
+									"repocomp": {
+										"mode": "EXPRESSION",
+										"expr": "me"
+									},
+									"color1name": {
+										"mode": "CONSTANT",
+										"val": "u_sliderColor"
+									},
+									"color1rgbr": {
+										"mode": "EXPRESSION",
+										"expr": "parent.tui.ColorTable['slider_track', 'r']"
+									},
+									"color1rgbg": {
+										"mode": "EXPRESSION",
+										"expr": "parent.tui.ColorTable['slider_track', 'g']"
+									},
+									"color1rgbb": {
+										"mode": "EXPRESSION",
+										"expr": "parent.tui.ColorTable['slider_track', 'b']"
+									},
+									"color1alpha": {
+										"mode": "EXPRESSION",
+										"expr": "parent.tui.ColorTable['slider_track', 'a']"
+									},
+									"vec1name": {
+										"mode": "CONSTANT",
+										"val": "u_interactVal"
+									},
+									"vec1valuex": {
+										"mode": "EXPRESSION",
+										"expr": "parent.elem.par.Val"
+									},
+									"vec1valuey": {
+										"mode": "CONSTANT",
+										"val": 0.0
+									},
+									"vec1valuez": {
+										"mode": "CONSTANT",
+										"val": 0.0
+									},
+									"vec1valuew": {
+										"mode": "CONSTANT",
+										"val": 0.0
+									},
+									"color2name": {
+										"mode": "CONSTANT",
+										"val": "u_interactColor"
+									},
+									"color2rgbr": {
+										"mode": "EXPRESSION",
+										"expr": "parent.tui.ColorTable['accent', 'r']"
+									},
+									"color2rgbg": {
+										"mode": "EXPRESSION",
+										"expr": "parent.tui.ColorTable['accent', 'g']"
+									},
+									"color2rgbb": {
+										"mode": "EXPRESSION",
+										"expr": "parent.tui.ColorTable['accent', 'b']"
+									},
+									"color2alpha": {
+										"mode": "EXPRESSION",
+										"expr": "parent.tui.ColorTable['accent', 'a']"
+									}
+								},
+								"inputCOMPs": [
+									{
+										"input": 0,
+										"from": "label",
+										"output": 0
+									}
+								],
+								"children": [
+									{
+										"name": "panelexec1",
+										"type": "panelexecuteDAT",
+										"position": [
+											5975,
+											875
+										],
+										"size": [
+											130,
+											90
+										],
+										"color": [
+											0.67,
+											0.67,
+											0.67
+										],
+										"flags": {
+											"activeViewer": false,
+											"allowCooking": true,
+											"bypass": true,
+											"cloneImmune": false,
+											"display": false,
+											"expose": true,
+											"lock": false,
+											"render": false,
+											"showCustomOnly": false,
+											"showDocked": true,
+											"viewer": true
+										},
+										"pars": {
+											"fromop": {
+												"mode": "EXPRESSION",
+												"expr": "parent()"
+											},
+											"panels": {
+												"mode": "CONSTANT",
+												"val": "..",
+												"expr": ".."
+											},
+											"panelvalue": {
+												"mode": "CONSTANT",
+												"val": "u rselect"
+											},
+											"valuechange": {
+												"mode": "CONSTANT",
+												"val": true
+											},
+											"language": {
+												"mode": "CONSTANT",
+												"val": "python"
+											}
+										},
+										"inputs": [
+											{
+												"input": 0,
+												"from": "select1",
+												"output": 0
+											}
+										],
+										"content": {
+											"text": "from typing import Any\n\ndef onOffToOn(panelValue: PanelValue):\n\tif panelValue.name == 'rselect':\n\t\tparent.elem.par.Val = parent.elem.par.Default.eval()\n\ndef onValueChange(panelValue: PanelValue, prev: Any):\n\tif panelValue.name in ('u', 'v'):\n\t\tpar = parent.elem.par\n\t\tpar.Val = round(tdu.remap(tdu.clamp(panelValue.val, 0.0, 1), 0, 1, par.Rangex.eval(), par.Rangey.eval()), 2)\n"
+										}
+									},
+									{
+										"name": "select1",
+										"type": "selectDAT",
+										"position": [
+											5825,
+											875
+										],
+										"size": [
+											130,
+											90
+										],
+										"color": [
+											0.67,
+											0.67,
+											0.67
+										],
+										"flags": {
+											"activeViewer": false,
+											"allowCooking": true,
+											"bypass": true,
+											"cloneImmune": false,
+											"display": false,
+											"expose": true,
+											"lock": false,
+											"render": false,
+											"showCustomOnly": false,
+											"showDocked": true,
+											"viewer": true
+										},
+										"pars": {
+											"dat": {
+												"mode": "EXPRESSION",
+												"expr": "parent.tui.op('scripts/sliderExecute')"
+											},
+											"rowindexend": {
+												"mode": "EXPRESSION",
+												"expr": "me.inputTable.numRows - 1"
+											},
+											"rowexpr": {
+												"mode": "EXPRESSION",
+												"expr": "re.match('.*',me.inputCell.val) != None"
+											},
+											"colindexend": {
+												"mode": "EXPRESSION",
+												"expr": "me.inputTable.numCols - 1"
+											},
+											"colexpr": {
+												"mode": "EXPRESSION",
+												"expr": "re.match('.*',me.inputCell.val) != None"
+											}
+										},
+										"content": {
+											"text": "from typing import Any\n\ndef onOffToOn(panelValue: PanelValue):\n\tif panelValue.name == 'rselect':\n\t\tparent.elem.par.Val = parent.elem.par.Default.eval()\n\ndef onValueChange(panelValue: PanelValue, prev: Any):\n\tif panelValue.name in ('u', 'v'):\n\t\tpar = parent.elem.par\n\t\tpar.Val = round(tdu.remap(tdu.clamp(panelValue.val, 0.0, 1), 0, 1, par.Rangex.eval(), par.Rangey.eval()), 2)\n"
+										}
+									}
+								]
+							},
+							{
+								"name": "panelexec1",
+								"type": "panelexecuteDAT",
+								"position": [
+									-25,
+									175
+								],
+								"size": [
+									130,
+									90
+								],
+								"color": [
+									0.67,
+									0.67,
+									0.67
+								],
+								"flags": {
+									"activeViewer": false,
+									"allowCooking": true,
+									"bypass": false,
+									"cloneImmune": false,
+									"display": false,
+									"expose": true,
+									"lock": false,
+									"render": false,
+									"showCustomOnly": false,
+									"showDocked": true,
+									"viewer": true
+								},
+								"pars": {
+									"fromop": {
+										"mode": "EXPRESSION",
+										"expr": "parent()"
+									},
+									"panels": {
+										"mode": "CONSTANT",
+										"val": "meter_glsl",
+										"expr": "parent()"
+									},
+									"panelvalue": {
+										"mode": "CONSTANT",
+										"val": "select rselect u"
+									},
+									"valuechange": {
+										"mode": "CONSTANT",
+										"val": true
+									},
+									"language": {
+										"mode": "CONSTANT",
+										"val": "python"
+									}
+								},
+								"inputs": [
+									{
+										"input": 0,
+										"from": "select2",
+										"output": 0
+									}
+								],
+								"content": {
+									"text": "from typing import Any\n\ndef onOffToOn(panelValue: PanelValue):\n\tif panelValue.name == 'rselect':\n\t\tparent.elem.par.Val = parent.elem.par.Default.eval()\n\ndef onValueChange(panelValue: PanelValue, prev: Any):\n\tif panelValue.name in ('u', 'v'):\n\t\tpar = parent.elem.par\n\t\tpar.Val = round(tdu.remap(tdu.clamp(panelValue.val, 0.0, 1), 0, 1, par.Rangex.eval(), par.Rangey.eval()), 2)\n"
+								}
+							},
+							{
+								"name": "parexec1",
+								"type": "parameterexecuteDAT",
+								"position": [
+									100,
+									-375
+								],
+								"size": [
+									130,
+									90
+								],
+								"color": [
+									0.67,
+									0.67,
+									0.67
+								],
+								"flags": {
+									"activeViewer": false,
+									"allowCooking": true,
+									"bypass": false,
+									"cloneImmune": false,
+									"display": false,
+									"expose": true,
+									"lock": false,
+									"render": false,
+									"showCustomOnly": false,
+									"showDocked": true,
+									"viewer": true
+								},
+								"pars": {
+									"fromop": {
+										"mode": "EXPRESSION",
+										"expr": "parent()"
+									},
+									"op": {
+										"mode": "EXPRESSION",
+										"expr": "[parent.tui, parent.elem]"
+									},
+									"pars": {
+										"mode": "EXPRESSION",
+										"expr": "\"Val \"  + parent.elem.par.Parname.eval()"
+									},
+									"onpulse": {
+										"mode": "CONSTANT",
+										"val": false
+									},
+									"builtin": {
+										"mode": "CONSTANT",
+										"val": false
+									},
+									"language": {
+										"mode": "CONSTANT",
+										"val": "python"
+									}
+								},
+								"inputs": [
+									{
+										"input": 0,
+										"from": "select1",
+										"output": 0
+									}
+								],
+								"content": {
+									"text": "from typing import Any\n'''\nevery child fucking cooks if a parameter is moved, and it is referenced/bound/connected somewhere, \nI have no idea if this is salvageable, but this means that more elements = less performance.\nthis mitigates it, but only is the element isn't used anywhere in the network - making it a very silly optimization :/\n'''\n\ndef onValueChange(par: Par, prev: Any):\n\tparent.tui.SyncElement(parent.elem, par)\n"
+								}
+							},
+							{
+								"name": "select1",
+								"type": "selectDAT",
+								"position": [
+									-75,
+									-375
+								],
+								"size": [
+									130,
+									90
+								],
+								"color": [
+									0.67,
+									0.67,
+									0.67
+								],
+								"flags": {
+									"activeViewer": false,
+									"allowCooking": true,
+									"bypass": false,
+									"cloneImmune": false,
+									"display": false,
+									"expose": true,
+									"lock": false,
+									"render": false,
+									"showCustomOnly": false,
+									"showDocked": true,
+									"viewer": true
+								},
+								"pars": {
+									"dat": {
+										"mode": "EXPRESSION",
+										"expr": "parent.tui.op('scripts/elemToTuiParBinding')"
+									},
+									"rowindexend": {
+										"mode": "EXPRESSION",
+										"expr": "me.inputTable.numRows - 1"
+									},
+									"rowexpr": {
+										"mode": "EXPRESSION",
+										"expr": "re.match('.*',me.inputCell.val) != None"
+									},
+									"colindexend": {
+										"mode": "EXPRESSION",
+										"expr": "me.inputTable.numCols - 1"
+									},
+									"colexpr": {
+										"mode": "EXPRESSION",
+										"expr": "re.match('.*',me.inputCell.val) != None"
+									}
+								},
+								"content": {
+									"text": "from typing import Any\n'''\nevery child fucking cooks if a parameter is moved, and it is referenced/bound/connected somewhere, \nI have no idea if this is salvageable, but this means that more elements = less performance.\nthis mitigates it, but only is the element isn't used anywhere in the network - making it a very silly optimization :/\n'''\n\ndef onValueChange(par: Par, prev: Any):\n\tparent.tui.SyncElement(parent.elem, par)\n"
+								}
+							},
+							{
+								"name": "select2",
+								"type": "selectDAT",
+								"position": [
+									-175,
+									175
+								],
+								"size": [
+									130,
+									90
+								],
+								"color": [
+									0.67,
+									0.67,
+									0.67
+								],
+								"flags": {
+									"activeViewer": false,
+									"allowCooking": true,
+									"bypass": false,
+									"cloneImmune": false,
+									"display": false,
+									"expose": true,
+									"lock": false,
+									"render": false,
+									"showCustomOnly": false,
+									"showDocked": true,
+									"viewer": true
+								},
+								"pars": {
+									"dat": {
+										"mode": "EXPRESSION",
+										"expr": "parent.tui.op('scripts/sliderExecute')"
+									},
+									"rowindexend": {
+										"mode": "EXPRESSION",
+										"expr": "me.inputTable.numRows - 1"
+									},
+									"rowexpr": {
+										"mode": "EXPRESSION",
+										"expr": "re.match('.*',me.inputCell.val) != None"
+									},
+									"colindexend": {
+										"mode": "EXPRESSION",
+										"expr": "me.inputTable.numCols - 1"
+									},
+									"colexpr": {
+										"mode": "EXPRESSION",
+										"expr": "re.match('.*',me.inputCell.val) != None"
+									}
+								},
+								"content": {
+									"text": "from typing import Any\n\ndef onOffToOn(panelValue: PanelValue):\n\tif panelValue.name == 'rselect':\n\t\tparent.elem.par.Val = parent.elem.par.Default.eval()\n\ndef onValueChange(panelValue: PanelValue, prev: Any):\n\tif panelValue.name in ('u', 'v'):\n\t\tpar = parent.elem.par\n\t\tpar.Val = round(tdu.remap(tdu.clamp(panelValue.val, 0.0, 1), 0, 1, par.Rangex.eval(), par.Rangey.eval()), 2)\n"
+								}
+							}
+						]
+					},
+					{
 						"name": "divider",
 						"type": "containerCOMP",
 						"position": [
@@ -19149,7 +21157,7 @@
 						"pars": {
 							"pageindex": {
 								"mode": "CONSTANT",
-								"val": 4
+								"val": 5
 							},
 							"y": {
 								"mode": "CONSTANT",
@@ -21006,7 +23014,7 @@
 						"pars": {
 							"pageindex": {
 								"mode": "CONSTANT",
-								"val": 4
+								"val": 5
 							},
 							"y": {
 								"mode": "CONSTANT",
@@ -21137,6 +23145,14 @@
 								"mode": "EXPRESSION",
 								"expr": "parent.tui.op('scripts/SIMPLE_UI_element_dragdrop')"
 							},
+							"ext0object": {
+								"mode": "EXPRESSION",
+								"expr": "f\"op('{parent.tui.op('scripts/menuExt')}').module.menuExt(me)\""
+							},
+							"ext0promote": {
+								"mode": "CONSTANT",
+								"val": true
+							},
 							"parentshortcut": {
 								"mode": "CONSTANT",
 								"val": "elem"
@@ -21187,52 +23203,6 @@
 							}
 						},
 						"children": [
-							{
-								"name": "convert1",
-								"type": "convertDAT",
-								"position": [
-									-600,
-									-350
-								],
-								"size": [
-									130,
-									90
-								],
-								"color": [
-									0.67,
-									0.67,
-									0.67
-								],
-								"flags": {
-									"activeViewer": false,
-									"allowCooking": true,
-									"bypass": false,
-									"cloneImmune": false,
-									"display": false,
-									"expose": true,
-									"lock": false,
-									"render": false,
-									"showCustomOnly": false,
-									"showDocked": true,
-									"viewer": true
-								},
-								"pars": {
-									"delimiters": {
-										"mode": "CONSTANT",
-										"val": " "
-									}
-								},
-								"inputs": [
-									{
-										"input": 0,
-										"from": "eval1",
-										"output": 0
-									}
-								],
-								"content": {
-									"text": ""
-								}
-							},
 							{
 								"name": "display",
 								"type": "textCOMP",
@@ -21594,10 +23564,10 @@
 								]
 							},
 							{
-								"name": "eval1",
-								"type": "evaluateDAT",
+								"name": "expandedTable",
+								"type": "tableDAT",
 								"position": [
-									-950,
+									-500,
 									-350
 								],
 								"size": [
@@ -21622,37 +23592,15 @@
 									"showDocked": true,
 									"viewer": true
 								},
-								"pars": {
-									"expr": {
-										"mode": "EXPRESSION",
-										"expr": "list(dict.fromkeys(tdu.expand(me.inputCell.val)))"
-									},
-									"rowindexend": {
-										"mode": "EXPRESSION",
-										"expr": "me.inputTable.numRows - 1"
-									},
-									"rowexpr": {
-										"mode": "EXPRESSION",
-										"expr": "re.match('.*',me.inputCell.val) != None"
-									},
-									"colindexend": {
-										"mode": "EXPRESSION",
-										"expr": "me.inputTable.numCols - 1"
-									},
-									"colexpr": {
-										"mode": "EXPRESSION",
-										"expr": "re.match('.*',me.inputCell.val) != None"
-									}
+								"sequences": {
+									"fills": 1
 								},
-								"inputs": [
-									{
-										"input": 0,
-										"from": "parameter1",
-										"output": 0
-									}
-								],
 								"content": {
-									"text": ""
+									"table": [
+										[
+											"a"
+										]
+									]
 								}
 							},
 							{
@@ -22694,6 +24642,747 @@
 										}
 									},
 									{
+										"name": "option1",
+										"type": "textCOMP",
+										"position": [
+											150,
+											-255
+										],
+										"size": [
+											160,
+											130
+										],
+										"color": [
+											0.67,
+											0.67,
+											0.67
+										],
+										"flags": {
+											"activeViewer": false,
+											"allowCooking": true,
+											"bypass": false,
+											"cloneImmune": false,
+											"display": false,
+											"expose": true,
+											"lock": false,
+											"pickable": false,
+											"render": false,
+											"showCustomOnly": false,
+											"showDocked": true,
+											"viewer": true
+										},
+										"customPars": {
+											"Custom": {
+												"Enable": {
+													"name": "Enable",
+													"tupletName": "Enable",
+													"label": "enable",
+													"page": "Custom",
+													"sequence": null,
+													"style": "Toggle",
+													"size": 1,
+													"defaultMode": [
+														"CONSTANT"
+													],
+													"default": [
+														false
+													],
+													"defaultExpr": [
+														""
+													],
+													"defaultBindExpr": [
+														""
+													],
+													"enable": true,
+													"startSection": false,
+													"readOnly": false,
+													"enableExpr": null,
+													"help": "",
+													"min": [
+														0.0
+													],
+													"max": [
+														1.0
+													],
+													"normMin": [
+														0.0
+													],
+													"normMax": [
+														1.0
+													],
+													"clampMin": [
+														false
+													],
+													"clampMax": [
+														false
+													]
+												}
+											}
+										},
+										"sequences": {
+											"ext": 1,
+											"iop": 1
+										},
+										"pars": {
+											"pageindex": {
+												"mode": "CONSTANT",
+												"val": 4
+											},
+											"text": {
+												"mode": "EXPRESSION",
+												"expr": "f\"{'->  ' if parent.elem.par.Select.menuIndex == me.digits else ''}{parent.elem.op('options')[me.digits, 0]}\""
+											},
+											"placeholdercolorr": {
+												"mode": "EXPRESSION",
+												"expr": "parent.tui.ColorTable['font_faded', 'r']"
+											},
+											"placeholdercolorg": {
+												"mode": "EXPRESSION",
+												"expr": "parent.tui.ColorTable['font_faded', 'g']"
+											},
+											"placeholdercolorb": {
+												"mode": "EXPRESSION",
+												"expr": "parent.tui.ColorTable['font_faded', 'b']"
+											},
+											"dragdropmode": {
+												"mode": "CONSTANT",
+												"val": "panel"
+											},
+											"font": {
+												"mode": "CONSTANT",
+												"val": "Atkinson Hyperlegible Mono"
+											},
+											"fontfile": {
+												"mode": "EXPRESSION",
+												"expr": "parent.tui.par.Fontfile.eval()"
+											},
+											"fontsize": {
+												"mode": "EXPRESSION",
+												"expr": "parent.tui.par.Fontsize.eval()"
+											},
+											"fontcolorr": {
+												"mode": "EXPRESSION",
+												"expr": "parent.tui.ColorTable['font', 'r']"
+											},
+											"fontcolorg": {
+												"mode": "EXPRESSION",
+												"expr": "parent.tui.ColorTable['font', 'g']"
+											},
+											"fontcolorb": {
+												"mode": "EXPRESSION",
+												"expr": "parent.tui.ColorTable['font', 'b']"
+											},
+											"fontalpha": {
+												"mode": "EXPRESSION",
+												"expr": "parent.tui.ColorTable['font', 'a']"
+											},
+											"selectcolorr": {
+												"mode": "EXPRESSION",
+												"expr": "parent.tui.ColorTable['highlight', 'r']"
+											},
+											"selectcolorg": {
+												"mode": "EXPRESSION",
+												"expr": "parent.tui.ColorTable['highlight', 'g']"
+											},
+											"selectcolorb": {
+												"mode": "EXPRESSION",
+												"expr": "parent.tui.ColorTable['highlight', 'b']"
+											},
+											"textpaddingl": {
+												"mode": "CONSTANT",
+												"val": 10.0
+											},
+											"textpaddingr": {
+												"mode": "CONSTANT",
+												"val": 0.0
+											},
+											"textpaddingb": {
+												"mode": "CONSTANT",
+												"val": 0.0
+											},
+											"textpaddingt": {
+												"mode": "CONSTANT",
+												"val": 0.0
+											},
+											"alignx": {
+												"mode": "CONSTANT",
+												"val": "left"
+											},
+											"y": {
+												"mode": "EXPRESSION",
+												"expr": "-me.par.h.eval() * (me.digits)"
+											},
+											"w": {
+												"mode": "EXPRESSION",
+												"expr": "parent().par.w.eval()"
+											},
+											"h": {
+												"mode": "EXPRESSION",
+												"expr": "parent.elem.par.Unity.eval()"
+											},
+											"bottomanchor": {
+												"mode": "CONSTANT",
+												"val": 1.0
+											},
+											"vorigin": {
+												"mode": "CONSTANT",
+												"val": 1.0
+											},
+											"display": {
+												"mode": "CONSTANT",
+												"val": true,
+												"expr": "parent().par.Expanded"
+											},
+											"enable": {
+												"mode": "CONSTANT",
+												"val": true,
+												"expr": "parent().par.Expanded"
+											},
+											"resizecomp": {
+												"mode": "EXPRESSION",
+												"expr": "me"
+											},
+											"repocomp": {
+												"mode": "EXPRESSION",
+												"expr": "me"
+											},
+											"borderar": {
+												"mode": "CONSTANT",
+												"val": 0.0,
+												"expr": "parent.tui.par.Primaryr"
+											},
+											"borderag": {
+												"mode": "CONSTANT",
+												"val": 1.0,
+												"expr": "parent.tui.par.Primaryg"
+											},
+											"borderab": {
+												"mode": "CONSTANT",
+												"val": 0.0,
+												"expr": "parent.tui.par.Primaryb"
+											},
+											"borderaalpha": {
+												"mode": "CONSTANT",
+												"val": 0.0,
+												"expr": "parent.tui.par.Outlinealpha * 0.5"
+											},
+											"leftborder": {
+												"mode": "CONSTANT",
+												"val": "bordera"
+											},
+											"rightborder": {
+												"mode": "CONSTANT",
+												"val": "bordera"
+											},
+											"bottomborder": {
+												"mode": "CONSTANT",
+												"val": "bordera"
+											},
+											"topborder": {
+												"mode": "CONSTANT",
+												"val": "bordera"
+											},
+											"Enable": {
+												"mode": "EXPRESSION",
+												"expr": "me.digits == parent.elem.op('options').numRows - 1"
+											}
+										}
+									},
+									{
+										"name": "option2",
+										"type": "textCOMP",
+										"position": [
+											150,
+											-480
+										],
+										"size": [
+											160,
+											130
+										],
+										"color": [
+											0.67,
+											0.67,
+											0.67
+										],
+										"flags": {
+											"activeViewer": false,
+											"allowCooking": true,
+											"bypass": false,
+											"cloneImmune": false,
+											"display": false,
+											"expose": true,
+											"lock": false,
+											"pickable": false,
+											"render": false,
+											"showCustomOnly": false,
+											"showDocked": true,
+											"viewer": true
+										},
+										"customPars": {
+											"Custom": {
+												"Enable": {
+													"name": "Enable",
+													"tupletName": "Enable",
+													"label": "enable",
+													"page": "Custom",
+													"sequence": null,
+													"style": "Toggle",
+													"size": 1,
+													"defaultMode": [
+														"CONSTANT"
+													],
+													"default": [
+														false
+													],
+													"defaultExpr": [
+														""
+													],
+													"defaultBindExpr": [
+														""
+													],
+													"enable": true,
+													"startSection": false,
+													"readOnly": false,
+													"enableExpr": null,
+													"help": "",
+													"min": [
+														0.0
+													],
+													"max": [
+														1.0
+													],
+													"normMin": [
+														0.0
+													],
+													"normMax": [
+														1.0
+													],
+													"clampMin": [
+														false
+													],
+													"clampMax": [
+														false
+													]
+												}
+											}
+										},
+										"sequences": {
+											"ext": 1,
+											"iop": 1
+										},
+										"pars": {
+											"pageindex": {
+												"mode": "CONSTANT",
+												"val": 4
+											},
+											"text": {
+												"mode": "EXPRESSION",
+												"expr": "f\"{'->  ' if parent.elem.par.Select.menuIndex == me.digits else ''}{parent.elem.op('options')[me.digits, 0]}\""
+											},
+											"placeholdercolorr": {
+												"mode": "EXPRESSION",
+												"expr": "parent.tui.ColorTable['font_faded', 'r']"
+											},
+											"placeholdercolorg": {
+												"mode": "EXPRESSION",
+												"expr": "parent.tui.ColorTable['font_faded', 'g']"
+											},
+											"placeholdercolorb": {
+												"mode": "EXPRESSION",
+												"expr": "parent.tui.ColorTable['font_faded', 'b']"
+											},
+											"dragdropmode": {
+												"mode": "CONSTANT",
+												"val": "panel"
+											},
+											"font": {
+												"mode": "CONSTANT",
+												"val": "Atkinson Hyperlegible Mono"
+											},
+											"fontfile": {
+												"mode": "EXPRESSION",
+												"expr": "parent.tui.par.Fontfile.eval()"
+											},
+											"fontsize": {
+												"mode": "EXPRESSION",
+												"expr": "parent.tui.par.Fontsize.eval()"
+											},
+											"fontcolorr": {
+												"mode": "EXPRESSION",
+												"expr": "parent.tui.ColorTable['font', 'r']"
+											},
+											"fontcolorg": {
+												"mode": "EXPRESSION",
+												"expr": "parent.tui.ColorTable['font', 'g']"
+											},
+											"fontcolorb": {
+												"mode": "EXPRESSION",
+												"expr": "parent.tui.ColorTable['font', 'b']"
+											},
+											"fontalpha": {
+												"mode": "EXPRESSION",
+												"expr": "parent.tui.ColorTable['font', 'a']"
+											},
+											"selectcolorr": {
+												"mode": "EXPRESSION",
+												"expr": "parent.tui.ColorTable['highlight', 'r']"
+											},
+											"selectcolorg": {
+												"mode": "EXPRESSION",
+												"expr": "parent.tui.ColorTable['highlight', 'g']"
+											},
+											"selectcolorb": {
+												"mode": "EXPRESSION",
+												"expr": "parent.tui.ColorTable['highlight', 'b']"
+											},
+											"textpaddingl": {
+												"mode": "CONSTANT",
+												"val": 10.0
+											},
+											"textpaddingr": {
+												"mode": "CONSTANT",
+												"val": 0.0
+											},
+											"textpaddingb": {
+												"mode": "CONSTANT",
+												"val": 0.0
+											},
+											"textpaddingt": {
+												"mode": "CONSTANT",
+												"val": 0.0
+											},
+											"alignx": {
+												"mode": "CONSTANT",
+												"val": "left"
+											},
+											"y": {
+												"mode": "EXPRESSION",
+												"expr": "-me.par.h.eval() * (me.digits)"
+											},
+											"w": {
+												"mode": "EXPRESSION",
+												"expr": "parent().par.w.eval()"
+											},
+											"h": {
+												"mode": "EXPRESSION",
+												"expr": "parent.elem.par.Unity.eval()"
+											},
+											"bottomanchor": {
+												"mode": "CONSTANT",
+												"val": 1.0
+											},
+											"vorigin": {
+												"mode": "CONSTANT",
+												"val": 1.0
+											},
+											"display": {
+												"mode": "CONSTANT",
+												"val": true,
+												"expr": "parent().par.Expanded"
+											},
+											"enable": {
+												"mode": "CONSTANT",
+												"val": true,
+												"expr": "parent().par.Expanded"
+											},
+											"resizecomp": {
+												"mode": "EXPRESSION",
+												"expr": "me"
+											},
+											"repocomp": {
+												"mode": "EXPRESSION",
+												"expr": "me"
+											},
+											"borderar": {
+												"mode": "CONSTANT",
+												"val": 0.0,
+												"expr": "parent.tui.par.Primaryr"
+											},
+											"borderag": {
+												"mode": "CONSTANT",
+												"val": 1.0,
+												"expr": "parent.tui.par.Primaryg"
+											},
+											"borderab": {
+												"mode": "CONSTANT",
+												"val": 0.0,
+												"expr": "parent.tui.par.Primaryb"
+											},
+											"borderaalpha": {
+												"mode": "CONSTANT",
+												"val": 0.0,
+												"expr": "parent.tui.par.Outlinealpha * 0.5"
+											},
+											"leftborder": {
+												"mode": "CONSTANT",
+												"val": "bordera"
+											},
+											"rightborder": {
+												"mode": "CONSTANT",
+												"val": "bordera"
+											},
+											"bottomborder": {
+												"mode": "CONSTANT",
+												"val": "bordera"
+											},
+											"topborder": {
+												"mode": "CONSTANT",
+												"val": "bordera"
+											},
+											"Enable": {
+												"mode": "EXPRESSION",
+												"expr": "me.digits == parent.elem.op('options').numRows - 1"
+											}
+										}
+									},
+									{
+										"name": "option3",
+										"type": "textCOMP",
+										"position": [
+											150,
+											-705
+										],
+										"size": [
+											160,
+											130
+										],
+										"color": [
+											0.67,
+											0.67,
+											0.67
+										],
+										"flags": {
+											"activeViewer": false,
+											"allowCooking": true,
+											"bypass": false,
+											"cloneImmune": false,
+											"display": false,
+											"expose": true,
+											"lock": false,
+											"pickable": false,
+											"render": false,
+											"showCustomOnly": false,
+											"showDocked": true,
+											"viewer": true
+										},
+										"customPars": {
+											"Custom": {
+												"Enable": {
+													"name": "Enable",
+													"tupletName": "Enable",
+													"label": "enable",
+													"page": "Custom",
+													"sequence": null,
+													"style": "Toggle",
+													"size": 1,
+													"defaultMode": [
+														"CONSTANT"
+													],
+													"default": [
+														false
+													],
+													"defaultExpr": [
+														""
+													],
+													"defaultBindExpr": [
+														""
+													],
+													"enable": true,
+													"startSection": false,
+													"readOnly": false,
+													"enableExpr": null,
+													"help": "",
+													"min": [
+														0.0
+													],
+													"max": [
+														1.0
+													],
+													"normMin": [
+														0.0
+													],
+													"normMax": [
+														1.0
+													],
+													"clampMin": [
+														false
+													],
+													"clampMax": [
+														false
+													]
+												}
+											}
+										},
+										"sequences": {
+											"ext": 1,
+											"iop": 1
+										},
+										"pars": {
+											"pageindex": {
+												"mode": "CONSTANT",
+												"val": 4
+											},
+											"text": {
+												"mode": "EXPRESSION",
+												"expr": "f\"{'->  ' if parent.elem.par.Select.menuIndex == me.digits else ''}{parent.elem.op('options')[me.digits, 0]}\""
+											},
+											"placeholdercolorr": {
+												"mode": "EXPRESSION",
+												"expr": "parent.tui.ColorTable['font_faded', 'r']"
+											},
+											"placeholdercolorg": {
+												"mode": "EXPRESSION",
+												"expr": "parent.tui.ColorTable['font_faded', 'g']"
+											},
+											"placeholdercolorb": {
+												"mode": "EXPRESSION",
+												"expr": "parent.tui.ColorTable['font_faded', 'b']"
+											},
+											"dragdropmode": {
+												"mode": "CONSTANT",
+												"val": "panel"
+											},
+											"font": {
+												"mode": "CONSTANT",
+												"val": "Atkinson Hyperlegible Mono"
+											},
+											"fontfile": {
+												"mode": "EXPRESSION",
+												"expr": "parent.tui.par.Fontfile.eval()"
+											},
+											"fontsize": {
+												"mode": "EXPRESSION",
+												"expr": "parent.tui.par.Fontsize.eval()"
+											},
+											"fontcolorr": {
+												"mode": "EXPRESSION",
+												"expr": "parent.tui.ColorTable['font', 'r']"
+											},
+											"fontcolorg": {
+												"mode": "EXPRESSION",
+												"expr": "parent.tui.ColorTable['font', 'g']"
+											},
+											"fontcolorb": {
+												"mode": "EXPRESSION",
+												"expr": "parent.tui.ColorTable['font', 'b']"
+											},
+											"fontalpha": {
+												"mode": "EXPRESSION",
+												"expr": "parent.tui.ColorTable['font', 'a']"
+											},
+											"selectcolorr": {
+												"mode": "EXPRESSION",
+												"expr": "parent.tui.ColorTable['highlight', 'r']"
+											},
+											"selectcolorg": {
+												"mode": "EXPRESSION",
+												"expr": "parent.tui.ColorTable['highlight', 'g']"
+											},
+											"selectcolorb": {
+												"mode": "EXPRESSION",
+												"expr": "parent.tui.ColorTable['highlight', 'b']"
+											},
+											"textpaddingl": {
+												"mode": "CONSTANT",
+												"val": 10.0
+											},
+											"textpaddingr": {
+												"mode": "CONSTANT",
+												"val": 0.0
+											},
+											"textpaddingb": {
+												"mode": "CONSTANT",
+												"val": 0.0
+											},
+											"textpaddingt": {
+												"mode": "CONSTANT",
+												"val": 0.0
+											},
+											"alignx": {
+												"mode": "CONSTANT",
+												"val": "left"
+											},
+											"y": {
+												"mode": "EXPRESSION",
+												"expr": "-me.par.h.eval() * (me.digits)"
+											},
+											"w": {
+												"mode": "EXPRESSION",
+												"expr": "parent().par.w.eval()"
+											},
+											"h": {
+												"mode": "EXPRESSION",
+												"expr": "parent.elem.par.Unity.eval()"
+											},
+											"bottomanchor": {
+												"mode": "CONSTANT",
+												"val": 1.0
+											},
+											"vorigin": {
+												"mode": "CONSTANT",
+												"val": 1.0
+											},
+											"display": {
+												"mode": "CONSTANT",
+												"val": true,
+												"expr": "parent().par.Expanded"
+											},
+											"enable": {
+												"mode": "CONSTANT",
+												"val": true,
+												"expr": "parent().par.Expanded"
+											},
+											"resizecomp": {
+												"mode": "EXPRESSION",
+												"expr": "me"
+											},
+											"repocomp": {
+												"mode": "EXPRESSION",
+												"expr": "me"
+											},
+											"borderar": {
+												"mode": "CONSTANT",
+												"val": 0.0,
+												"expr": "parent.tui.par.Primaryr"
+											},
+											"borderag": {
+												"mode": "CONSTANT",
+												"val": 1.0,
+												"expr": "parent.tui.par.Primaryg"
+											},
+											"borderab": {
+												"mode": "CONSTANT",
+												"val": 0.0,
+												"expr": "parent.tui.par.Primaryb"
+											},
+											"borderaalpha": {
+												"mode": "CONSTANT",
+												"val": 0.0,
+												"expr": "parent.tui.par.Outlinealpha * 0.5"
+											},
+											"leftborder": {
+												"mode": "CONSTANT",
+												"val": "bordera"
+											},
+											"rightborder": {
+												"mode": "CONSTANT",
+												"val": "bordera"
+											},
+											"bottomborder": {
+												"mode": "CONSTANT",
+												"val": "bordera"
+											},
+											"topborder": {
+												"mode": "CONSTANT",
+												"val": "bordera"
+											},
+											"Enable": {
+												"mode": "EXPRESSION",
+												"expr": "me.digits == parent.elem.op('options').numRows - 1"
+											}
+										}
+									},
+									{
 										"name": "replicator1",
 										"type": "replicatorCOMP",
 										"position": [
@@ -22800,12 +25489,16 @@
 								"inputs": [
 									{
 										"input": 0,
-										"from": "transpose1",
+										"from": "expandedTable",
 										"output": 0
 									}
 								],
 								"content": {
-									"text": ""
+									"table": [
+										[
+											"a"
+										]
+									]
 								}
 							},
 							{
@@ -22861,57 +25554,6 @@
 								],
 								"content": {
 									"text": "def onOffToOn(panelValue: PanelValue):\n\towner, par = panelValue.owner, parent().par\n\tif owner.name.startswith('option'):\n\t\tpar.Select.menuIndex = owner.digits\n\telif owner.name in ('xpand', 'display'):\n\t\tpar.Expanded = not par.Expanded.eval()\n"
-								}
-							},
-							{
-								"name": "parameter1",
-								"type": "parameterDAT",
-								"position": [
-									-1100,
-									-350
-								],
-								"size": [
-									130,
-									90
-								],
-								"color": [
-									0.67,
-									0.67,
-									0.67
-								],
-								"flags": {
-									"activeViewer": false,
-									"allowCooking": true,
-									"bypass": false,
-									"cloneImmune": false,
-									"display": false,
-									"expose": true,
-									"lock": false,
-									"render": false,
-									"showCustomOnly": false,
-									"showDocked": true,
-									"viewer": true
-								},
-								"pars": {
-									"pageindex": {
-										"mode": "CONSTANT",
-										"val": 1
-									},
-									"parameters": {
-										"mode": "CONSTANT",
-										"val": "Menuoptions"
-									},
-									"header": {
-										"mode": "CONSTANT",
-										"val": false
-									},
-									"name": {
-										"mode": "CONSTANT",
-										"val": false
-									}
-								},
-								"content": {
-									"text": ""
 								}
 							},
 							{
@@ -22981,11 +25623,73 @@
 								}
 							},
 							{
+								"name": "parexec2",
+								"type": "parameterexecuteDAT",
+								"position": [
+									-650,
+									-350
+								],
+								"size": [
+									130,
+									90
+								],
+								"color": [
+									0.67,
+									0.67,
+									0.67
+								],
+								"flags": {
+									"activeViewer": false,
+									"allowCooking": true,
+									"bypass": false,
+									"cloneImmune": false,
+									"display": false,
+									"expose": true,
+									"lock": false,
+									"render": false,
+									"showCustomOnly": false,
+									"showDocked": true,
+									"viewer": true
+								},
+								"pars": {
+									"fromop": {
+										"mode": "EXPRESSION",
+										"expr": "parent()"
+									},
+									"op": {
+										"mode": "CONSTANT",
+										"val": ".."
+									},
+									"pars": {
+										"mode": "CONSTANT",
+										"val": "Menuoptions"
+									},
+									"onpulse": {
+										"mode": "CONSTANT",
+										"val": false
+									},
+									"language": {
+										"mode": "CONSTANT",
+										"val": "python"
+									}
+								},
+								"inputs": [
+									{
+										"input": 0,
+										"from": "select3",
+										"output": 0
+									}
+								],
+								"content": {
+									"text": "from typing import Any, List\n\ndef onValueChange(par: Par, prev: Any):\n\tparent.elem.UpdateOptions()\n\treturn\n"
+								}
+							},
+							{
 								"name": "select1",
 								"type": "selectDAT",
 								"position": [
-									-225,
-									100
+									-250,
+									500
 								],
 								"size": [
 									130,
@@ -23091,10 +25795,10 @@
 								}
 							},
 							{
-								"name": "transpose1",
-								"type": "transposeDAT",
+								"name": "select3",
+								"type": "selectDAT",
 								"position": [
-									-450,
+									-800,
 									-350
 								],
 								"size": [
@@ -23119,15 +25823,30 @@
 									"showDocked": true,
 									"viewer": true
 								},
-								"inputs": [
-									{
-										"input": 0,
-										"from": "convert1",
-										"output": 0
+								"pars": {
+									"dat": {
+										"mode": "EXPRESSION",
+										"expr": "parent.tui.op('scripts/menu_parExec')"
+									},
+									"rowindexend": {
+										"mode": "EXPRESSION",
+										"expr": "me.inputTable.numRows - 1"
+									},
+									"rowexpr": {
+										"mode": "EXPRESSION",
+										"expr": "re.match('.*',me.inputCell.val) != None"
+									},
+									"colindexend": {
+										"mode": "EXPRESSION",
+										"expr": "me.inputTable.numCols - 1"
+									},
+									"colexpr": {
+										"mode": "EXPRESSION",
+										"expr": "re.match('.*',me.inputCell.val) != None"
 									}
-								],
+								},
 								"content": {
-									"text": ""
+									"text": "from typing import Any, List\n\ndef onValueChange(par: Par, prev: Any):\n\tparent.elem.UpdateOptions()\n\treturn\n"
 								}
 							},
 							{
@@ -26164,7 +28883,7 @@
 							0.35
 						],
 						"flags": {
-							"activeViewer": true,
+							"activeViewer": false,
 							"allowCooking": false,
 							"bypass": false,
 							"cloneImmune": false,
@@ -26611,7 +29330,7 @@
 						"pars": {
 							"pageindex": {
 								"mode": "CONSTANT",
-								"val": 4
+								"val": 5
 							},
 							"y": {
 								"mode": "CONSTANT",
@@ -26742,6 +29461,14 @@
 								"mode": "EXPRESSION",
 								"expr": "parent.tui.op('scripts/SIMPLE_UI_element_dragdrop')"
 							},
+							"ext0object": {
+								"mode": "EXPRESSION",
+								"expr": "f\"op('{parent.tui.op('scripts/menuExt')}').module.menuExt(me)\""
+							},
+							"ext0promote": {
+								"mode": "CONSTANT",
+								"val": true
+							},
 							"parentshortcut": {
 								"mode": "CONSTANT",
 								"val": "elem"
@@ -26793,11 +29520,11 @@
 						},
 						"children": [
 							{
-								"name": "convert1",
-								"type": "convertDAT",
+								"name": "expandedTable",
+								"type": "tableDAT",
 								"position": [
-									-600,
-									-350
+									-575,
+									-325
 								],
 								"size": [
 									130,
@@ -26821,83 +29548,15 @@
 									"showDocked": true,
 									"viewer": true
 								},
-								"pars": {
-									"delimiters": {
-										"mode": "CONSTANT",
-										"val": " "
-									}
+								"sequences": {
+									"fills": 1
 								},
-								"inputs": [
-									{
-										"input": 0,
-										"from": "eval1",
-										"output": 0
-									}
-								],
 								"content": {
-									"text": ""
-								}
-							},
-							{
-								"name": "eval1",
-								"type": "evaluateDAT",
-								"position": [
-									-950,
-									-350
-								],
-								"size": [
-									130,
-									90
-								],
-								"color": [
-									0.67,
-									0.67,
-									0.67
-								],
-								"flags": {
-									"activeViewer": false,
-									"allowCooking": true,
-									"bypass": false,
-									"cloneImmune": false,
-									"display": false,
-									"expose": true,
-									"lock": false,
-									"render": false,
-									"showCustomOnly": false,
-									"showDocked": true,
-									"viewer": true
-								},
-								"pars": {
-									"expr": {
-										"mode": "EXPRESSION",
-										"expr": "list(dict.fromkeys(tdu.expand(me.inputCell.val)))"
-									},
-									"rowindexend": {
-										"mode": "EXPRESSION",
-										"expr": "me.inputTable.numRows - 1"
-									},
-									"rowexpr": {
-										"mode": "EXPRESSION",
-										"expr": "re.match('.*',me.inputCell.val) != None"
-									},
-									"colindexend": {
-										"mode": "EXPRESSION",
-										"expr": "me.inputTable.numCols - 1"
-									},
-									"colexpr": {
-										"mode": "EXPRESSION",
-										"expr": "re.match('.*',me.inputCell.val) != None"
-									}
-								},
-								"inputs": [
-									{
-										"input": 0,
-										"from": "parameter1",
-										"output": 0
-									}
-								],
-								"content": {
-									"text": ""
+									"table": [
+										[
+											"a"
+										]
+									]
 								}
 							},
 							{
@@ -28157,12 +30816,16 @@
 								"inputs": [
 									{
 										"input": 0,
-										"from": "transpose1",
+										"from": "expandedTable",
 										"output": 0
 									}
 								],
 								"content": {
-									"text": ""
+									"table": [
+										[
+											"a"
+										]
+									]
 								}
 							},
 							{
@@ -28218,57 +30881,6 @@
 								],
 								"content": {
 									"text": "def onOffToOn(panelValue: PanelValue):\n\towner, par = panelValue.owner, parent().par\n\tif owner.name.startswith('option'):\n\t\tpar.Select.menuIndex = owner.digits\n\telif owner.name in ('xpand', 'display'):\n\t\tpar.Expanded = not par.Expanded.eval()\n"
-								}
-							},
-							{
-								"name": "parameter1",
-								"type": "parameterDAT",
-								"position": [
-									-1100,
-									-350
-								],
-								"size": [
-									130,
-									90
-								],
-								"color": [
-									0.67,
-									0.67,
-									0.67
-								],
-								"flags": {
-									"activeViewer": false,
-									"allowCooking": true,
-									"bypass": false,
-									"cloneImmune": false,
-									"display": false,
-									"expose": true,
-									"lock": false,
-									"render": false,
-									"showCustomOnly": false,
-									"showDocked": true,
-									"viewer": true
-								},
-								"pars": {
-									"pageindex": {
-										"mode": "CONSTANT",
-										"val": 1
-									},
-									"parameters": {
-										"mode": "CONSTANT",
-										"val": "Menuoptions"
-									},
-									"header": {
-										"mode": "CONSTANT",
-										"val": false
-									},
-									"name": {
-										"mode": "CONSTANT",
-										"val": false
-									}
-								},
-								"content": {
-									"text": ""
 								}
 							},
 							{
@@ -28335,6 +30947,68 @@
 								],
 								"content": {
 									"text": "from typing import Any\n'''\nevery child fucking cooks if a parameter is moved, and it is referenced/bound/connected somewhere, \nI have no idea if this is salvageable, but this means that more elements = less performance.\nthis mitigates it, but only is the element isn't used anywhere in the network - making it a very silly optimization :/\n'''\n\ndef onValueChange(par: Par, prev: Any):\n\tparent.tui.SyncElement(parent.elem, par)\n"
+								}
+							},
+							{
+								"name": "parexec3",
+								"type": "parameterexecuteDAT",
+								"position": [
+									-775,
+									-350
+								],
+								"size": [
+									130,
+									90
+								],
+								"color": [
+									0.67,
+									0.67,
+									0.67
+								],
+								"flags": {
+									"activeViewer": false,
+									"allowCooking": true,
+									"bypass": false,
+									"cloneImmune": false,
+									"display": false,
+									"expose": true,
+									"lock": false,
+									"render": false,
+									"showCustomOnly": false,
+									"showDocked": true,
+									"viewer": true
+								},
+								"pars": {
+									"fromop": {
+										"mode": "EXPRESSION",
+										"expr": "parent()"
+									},
+									"op": {
+										"mode": "CONSTANT",
+										"val": ".."
+									},
+									"pars": {
+										"mode": "CONSTANT",
+										"val": "Menuoptions"
+									},
+									"onpulse": {
+										"mode": "CONSTANT",
+										"val": false
+									},
+									"language": {
+										"mode": "CONSTANT",
+										"val": "python"
+									}
+								},
+								"inputs": [
+									{
+										"input": 0,
+										"from": "select3",
+										"output": 0
+									}
+								],
+								"content": {
+									"text": "from typing import Any, List\n\ndef onValueChange(par: Par, prev: Any):\n\tparent.elem.UpdateOptions()\n\treturn\n"
 								}
 							},
 							{
@@ -28448,10 +31122,10 @@
 								}
 							},
 							{
-								"name": "transpose1",
-								"type": "transposeDAT",
+								"name": "select3",
+								"type": "selectDAT",
 								"position": [
-									-450,
+									-925,
 									-350
 								],
 								"size": [
@@ -28476,15 +31150,30 @@
 									"showDocked": true,
 									"viewer": true
 								},
-								"inputs": [
-									{
-										"input": 0,
-										"from": "convert1",
-										"output": 0
+								"pars": {
+									"dat": {
+										"mode": "EXPRESSION",
+										"expr": "parent.tui.op('scripts/menu_parExec')"
+									},
+									"rowindexend": {
+										"mode": "EXPRESSION",
+										"expr": "me.inputTable.numRows - 1"
+									},
+									"rowexpr": {
+										"mode": "EXPRESSION",
+										"expr": "re.match('.*',me.inputCell.val) != None"
+									},
+									"colindexend": {
+										"mode": "EXPRESSION",
+										"expr": "me.inputTable.numCols - 1"
+									},
+									"colexpr": {
+										"mode": "EXPRESSION",
+										"expr": "re.match('.*',me.inputCell.val) != None"
 									}
-								],
+								},
 								"content": {
-									"text": ""
+									"text": "from typing import Any, List\n\ndef onValueChange(par: Par, prev: Any):\n\tparent.elem.UpdateOptions()\n\treturn\n"
 								}
 							}
 						]
@@ -37344,6 +40033,57 @@
 						}
 					},
 					{
+						"name": "interactiveMeterShader",
+						"type": "textDAT",
+						"position": [
+							6325,
+							-2425
+						],
+						"size": [
+							160,
+							130
+						],
+						"color": [
+							0.67,
+							0.67,
+							0.67
+						],
+						"flags": {
+							"activeViewer": true,
+							"allowCooking": true,
+							"bypass": false,
+							"cloneImmune": false,
+							"display": false,
+							"expose": true,
+							"lock": false,
+							"render": false,
+							"showCustomOnly": false,
+							"showDocked": true,
+							"viewer": true
+						},
+						"pars": {
+							"file": {
+								"mode": "EXPRESSION",
+								"expr": "f\"{parent.tui.par.Devfolder.eval()}/UI_shaders/{me.name}.glsl\""
+							},
+							"syncfile": {
+								"mode": "CONSTANT",
+								"val": true
+							},
+							"language": {
+								"mode": "CONSTANT",
+								"val": "glsl"
+							},
+							"extension": {
+								"mode": "CONSTANT",
+								"val": "frag"
+							}
+						},
+						"content": {
+							"text": "uniform float\n\tu_val,\n\tu_interactVal;\n\t\nuniform vec4\n\tu_linework,\n\tu_sliderColor,\n\tu_interactColor;\n\n\nout vec4 oFragColor;\nvoid main()\n{\n\tconst float squircle  = 2.0; \n\tconst float linewidth = 1.0;\n\n\n\tfloat ppx  = TDPanelPixelSize();\n\tvec2  pos  = TDPanelPos()  / ppx;\n\tvec2  size = TDPanelSize() / ppx;\n\n\tfloat filled = clamp(u_val * size.x - pos.x + 0.5, 0.0, 1.0);\n\t\n\n\tfloat trackShape = smoothstep(1.0, 0.0, abs(pos.y - size.y / 2.0));\n\n\n\n\tvec4  lineColor = vec4(1,1,1, filled) * u_sliderColor;\n\t\n\tvec4 track = vec4(1,1,1 ,trackShape) * u_linework;\n\n\n\tvec2 uv = TDPanelUV();\n\t\n\n\tfloat trackFill =  filled * smoothstep(1.0, 0.0, abs(pos.y - size.y / 2.0) - 2.0 / ppx);\n\t\n\n\tvec4 fillColor = u_sliderColor * vec4(1,1,1, trackFill);\n\n\n\n\tfloat interactFill = uv.x - u_interactVal; \n\tfloat interactTab = step(abs(interactFill) - 0.01, 0);\n\tinteractTab *= smoothstep(0.45, 0.4, abs(uv.y - 0.5));\n\t\n\tinteractFill = step(0.0, interactFill);\n\t\n\t\n\tfloat sizeMask = 4;\n\tinteractFill *= smoothstep(1.0, 0.0, abs(pos.y - size.y / 2.0) - (sizeMask) / ppx);\n\tfloat interactalpha = max(interactFill, interactTab);\n\t\n\tvec4 color = mix(track, fillColor, fillColor.w);\n\tcolor = mix(color, u_interactColor, interactalpha);\n\t\n\toFragColor = TDOutputSwizzle(color);\n}\n\n"
+						}
+					},
+					{
 						"name": "knobShader",
 						"type": "textDAT",
 						"position": [
@@ -37536,7 +40276,7 @@
 							}
 						},
 						"content": {
-							"text": "uniform float\n\tu_val;\n\t\nuniform vec4\n\tu_linework,\n\tu_sliderColor;\n\n\nout vec4 oFragColor;\nvoid main()\n{\n\tconst float squircle  = 2.0; \n\tconst float linewidth = 1.0;\n\n\n\tfloat ppx  = TDPanelPixelSize();\n\tvec2  pos  = TDPanelPos()  / ppx;\n\tvec2  size = TDPanelSize() / ppx;\n\n\tfloat filled = clamp(u_val * size.x - pos.x + 0.5, 0.0, 1.0);\n\t\n\n\tfloat trackShape = smoothstep(1.0, 0.0, abs(pos.y - size.y / 2.0));\n\n\n\n\tvec4  lineColor = vec4(1,1,1, filled) * u_sliderColor;\n\t\n\tvec4 track = vec4(1,1,1 ,trackShape) * u_linework;\n\n\n\tvec2 uv = TDPanelUV();\n\t\n\n\tfloat trackFill =  filled * smoothstep(1.0, 0.0, abs(pos.y - size.y / 2.0) - 4.0);\n\t\n\t\n\n\n\tvec4 fillColor = u_sliderColor * vec4(1,1,1, trackFill);\n\n\n\t\n\tvec4 color = mix(track, fillColor, fillColor.w);\n\t\n\toFragColor = TDOutputSwizzle(color);\n}\n\n"
+							"text": "uniform float\n\tu_val;\n\t\nuniform vec4\n\tu_linework,\n\tu_sliderColor;\n\n\nout vec4 oFragColor;\nvoid main()\n{\n\tconst float squircle  = 2.0; \n\tconst float linewidth = 1.0;\n\n\n\tfloat ppx  = TDPanelPixelSize();\n\tvec2  pos  = TDPanelPos()  / ppx;\n\tvec2  size = TDPanelSize() / ppx;\n\n\tfloat filled = clamp(u_val * size.x - pos.x + 0.5, 0.0, 1.0);\n\t\n\n\tfloat trackShape = smoothstep(1.0, 0.0, abs(pos.y - size.y / 2.0));\n\n\n\n\tvec4  lineColor = vec4(1,1,1, filled) * u_sliderColor;\n\t\n\tvec4 track = vec4(1,1,1 ,trackShape) * u_linework;\n\n\n\tvec2 uv = TDPanelUV();\n\t\n\n\tfloat trackFill =  filled * smoothstep(1.0, 0.0, abs(pos.y - size.y / 2.0) - 3.0 / ppx);\n\t\n\t\n\n\n\tvec4 fillColor = u_sliderColor * vec4(1,1,1, trackFill);\n\n\n\t\n\tvec4 color = mix(track, fillColor, fillColor.w);\n\t\n\toFragColor = TDOutputSwizzle(color);\n}\n\n"
 						}
 					},
 					{
@@ -38127,7 +40867,7 @@
 					"render": false,
 					"showCustomOnly": false,
 					"showDocked": true,
-					"viewer": false
+					"viewer": true
 				},
 				"customPars": {
 					"Custom": {
@@ -38915,7 +41655,7 @@
 							},
 							"Enabled": {
 								"mode": "CONSTANT",
-								"val": true
+								"val": false
 							}
 						},
 						"inputCOMPs": [
@@ -39127,7 +41867,7 @@
 							},
 							"Enabled": {
 								"mode": "CONSTANT",
-								"val": true
+								"val": false
 							}
 						},
 						"inputCOMPs": [
@@ -39182,13 +41922,7 @@
 									"parNameField"
 								],
 								[
-									"rangeMinField"
-								],
-								[
-									"rangeMaxField"
-								],
-								[
-									"defaultField"
+									"menuOptionsField"
 								]
 							]
 						}
@@ -39464,7 +42198,7 @@
 									"0",
 									"0",
 									"0",
-									"191538717",
+									"199655037",
 									"0"
 								],
 								[
@@ -39474,7 +42208,7 @@
 									"0",
 									"0",
 									"1",
-									"191539988",
+									"260693695",
 									"0"
 								],
 								[
@@ -39484,27 +42218,7 @@
 									"0",
 									"0",
 									"0",
-									"191540070",
-									"0"
-								],
-								[
-									"enter",
-									"\n",
-									"0",
-									"0",
-									"0",
-									"1",
-									"191540609",
-									"0"
-								],
-								[
-									"enter",
-									"\n",
-									"0",
-									"0",
-									"0",
-									"0",
-									"191540688",
+									"260693849",
 									"0"
 								],
 								[
@@ -39514,7 +42228,7 @@
 									"0",
 									"0",
 									"1",
-									"191541056",
+									"260764779",
 									"0"
 								],
 								[
@@ -39524,7 +42238,7 @@
 									"0",
 									"0",
 									"0",
-									"191541132",
+									"260764867",
 									"0"
 								],
 								[
@@ -39534,7 +42248,7 @@
 									"0",
 									"0",
 									"1",
-									"191541824",
+									"260862278",
 									"0"
 								],
 								[
@@ -39544,7 +42258,27 @@
 									"0",
 									"0",
 									"0",
-									"191541900",
+									"260862362",
+									"0"
+								],
+								[
+									"enter",
+									"\n",
+									"0",
+									"0",
+									"0",
+									"1",
+									"261536271",
+									"0"
+								],
+								[
+									"enter",
+									"\n",
+									"0",
+									"0",
+									"0",
+									"0",
+									"261536370",
 									"0"
 								]
 							]
@@ -39635,7 +42369,7 @@
 						"pars": {
 							"text": {
 								"mode": "CONSTANT",
-								"val": "slider"
+								"val": "menu"
 							},
 							"editmode": {
 								"mode": "CONSTANT",
@@ -40127,7 +42861,7 @@
 						"pars": {
 							"pageindex": {
 								"mode": "CONSTANT",
-								"val": 7
+								"val": 3
 							},
 							"w": {
 								"mode": "CONSTANT",
@@ -40442,7 +43176,7 @@
 									0.67
 								],
 								"flags": {
-									"activeViewer": false,
+									"activeViewer": true,
 									"allowCooking": true,
 									"bypass": false,
 									"cloneImmune": false,
@@ -40465,7 +43199,7 @@
 									}
 								},
 								"content": {
-									"text": "table = op('optionstable')\ntable.clear()\n\nhidden = [\"clock\", \"clock-digital\"]\n\nfor elem in parent.tui.ElementTypes():\n\tif elem is hidden: continue\n\ttable.appendRow(elem)"
+									"text": "table = op('optionstable')\ntable.clear()\n\nhidden = [\"clock\", \"clock-digital\"]\n\nfor elem in parent.tui.ElementTypes():\n\tif elem is hidden: continue\n\tif elem.endswith('-hidden')\n\ttable.appendRow(elem)"
 								}
 							},
 							{
@@ -43480,13 +46214,9 @@
 							"iop": 1
 						},
 						"pars": {
-							"pageindex": {
-								"mode": "CONSTANT",
-								"val": 6
-							},
 							"text": {
 								"mode": "CONSTANT",
-								"val": "option1 option[2-3]"
+								"val": "option1 option[2-3] 'test ing'"
 							},
 							"formatting": {
 								"mode": "CONSTANT",
@@ -43630,7 +46360,7 @@
 							},
 							"Enabled": {
 								"mode": "CONSTANT",
-								"val": false
+								"val": true
 							}
 						},
 						"inputCOMPs": [
@@ -43842,7 +46572,7 @@
 							},
 							"Enabled": {
 								"mode": "CONSTANT",
-								"val": false,
+								"val": true,
 								"expr": "op('typeField').par.text.eval() == \"menu\""
 							}
 						},
@@ -44042,7 +46772,7 @@
 						"pars": {
 							"text": {
 								"mode": "CONSTANT",
-								"val": "Slider"
+								"val": "Menu"
 							},
 							"editmode": {
 								"mode": "CONSTANT",
@@ -44618,7 +47348,7 @@
 							},
 							"Enabled": {
 								"mode": "CONSTANT",
-								"val": true
+								"val": false
 							}
 						},
 						"inputCOMPs": [
@@ -44846,7 +47576,7 @@
 							},
 							"Enabled": {
 								"mode": "CONSTANT",
-								"val": true
+								"val": false
 							}
 						},
 						"inputCOMPs": [
@@ -45058,7 +47788,7 @@
 							},
 							"Enabled": {
 								"mode": "CONSTANT",
-								"val": true,
+								"val": false,
 								"expr": "op('rangeminHeader').par.Enabled"
 							}
 						},
@@ -45270,7 +48000,7 @@
 							},
 							"Enabled": {
 								"mode": "CONSTANT",
-								"val": true,
+								"val": false,
 								"expr": "op('typeField').par.text.eval().lower() in [\"slider\", \"stepper\", \"meter\"]"
 							}
 						},
@@ -45417,7 +48147,7 @@
 						"pars": {
 							"text": {
 								"mode": "CONSTANT",
-								"val": "slider"
+								"val": "menu"
 							},
 							"editmode": {
 								"mode": "CONSTANT",
@@ -47435,9 +50165,9 @@
 								],
 								[
 									"accent",
-									"0.5",
+									"0.3",
 									"0.1",
-									"0.1",
+									"0.05",
 									"1.0"
 								],
 								[
@@ -49045,7 +51775,7 @@
 							},
 							"text": {
 								"mode": "CONSTANT",
-								"val": "0.5"
+								"val": "False"
 							},
 							"editmode": {
 								"mode": "CONSTANT",
@@ -49404,7 +52134,7 @@
 							},
 							"Enable": {
 								"mode": "CONSTANT",
-								"val": true
+								"val": false
 							}
 						},
 						"inputCOMPs": [
@@ -49893,13 +52623,7 @@
 						"content": {
 							"table": [
 								[
-									"defaultField"
-								],
-								[
-									"rangeMinField"
-								],
-								[
-									"rangeMaxField"
+									"menuOptionsField"
 								],
 								[
 									"pageField"
@@ -50191,7 +52915,7 @@
 							},
 							"text": {
 								"mode": "CONSTANT",
-								"val": "'Auto-Detect' 'UTF8' 'UTF16-LE' 'UTF16-BE' 'CP1252'"
+								"val": "'exa mple' 'test t' 'whatever'"
 							},
 							"editmode": {
 								"mode": "CONSTANT",
@@ -50550,7 +53274,7 @@
 							},
 							"Enable": {
 								"mode": "CONSTANT",
-								"val": false
+								"val": true
 							}
 						},
 						"inputCOMPs": [
@@ -50646,7 +53370,7 @@
 						"pars": {
 							"text": {
 								"mode": "CONSTANT",
-								"val": "12"
+								"val": "0"
 							},
 							"editmode": {
 								"mode": "CONSTANT",
@@ -52014,7 +54738,7 @@
 							},
 							"Enable": {
 								"mode": "CONSTANT",
-								"val": true
+								"val": false
 							}
 						},
 						"inputCOMPs": [
@@ -52465,7 +55189,7 @@
 							},
 							"Enable": {
 								"mode": "CONSTANT",
-								"val": true
+								"val": false
 							}
 						},
 						"inputCOMPs": [
@@ -53817,7 +56541,7 @@
 									"0",
 									"0",
 									"0",
-									"191538717",
+									"260862362",
 									"0"
 								],
 								[
@@ -53827,7 +56551,7 @@
 									"0",
 									"0",
 									"1",
-									"191539988",
+									"261434798",
 									"0"
 								],
 								[
@@ -53837,27 +56561,7 @@
 									"0",
 									"0",
 									"0",
-									"191540070",
-									"0"
-								],
-								[
-									"enter",
-									"\n",
-									"0",
-									"0",
-									"0",
-									"1",
-									"191540609",
-									"0"
-								],
-								[
-									"enter",
-									"\n",
-									"0",
-									"0",
-									"0",
-									"0",
-									"191540688",
+									"261434812",
 									"0"
 								],
 								[
@@ -53867,7 +56571,7 @@
 									"0",
 									"0",
 									"1",
-									"191541056",
+									"261434857",
 									"0"
 								],
 								[
@@ -53877,7 +56581,7 @@
 									"0",
 									"0",
 									"0",
-									"191541132",
+									"261434938",
 									"0"
 								],
 								[
@@ -53887,7 +56591,7 @@
 									"0",
 									"0",
 									"1",
-									"191541824",
+									"261450745",
 									"0"
 								],
 								[
@@ -53897,7 +56601,27 @@
 									"0",
 									"0",
 									"0",
-									"191541900",
+									"261450798",
+									"0"
+								],
+								[
+									"enter",
+									"\n",
+									"0",
+									"0",
+									"0",
+									"1",
+									"261536271",
+									"0"
+								],
+								[
+									"enter",
+									"\n",
+									"0",
+									"0",
+									"0",
+									"0",
+									"261536370",
 									"0"
 								]
 							]
@@ -54718,6 +57442,48 @@
 						}
 					},
 					{
+						"name": "menuExt",
+						"type": "textDAT",
+						"position": [
+							6150,
+							-1175
+						],
+						"size": [
+							130,
+							90
+						],
+						"color": [
+							0.67,
+							0.67,
+							0.67
+						],
+						"flags": {
+							"activeViewer": true,
+							"allowCooking": true,
+							"bypass": false,
+							"cloneImmune": false,
+							"display": false,
+							"expose": true,
+							"lock": false,
+							"render": false,
+							"showCustomOnly": false,
+							"showDocked": true,
+							"viewer": true
+						},
+						"tags": [
+							"TDExtension"
+						],
+						"pars": {
+							"language": {
+								"mode": "CONSTANT",
+								"val": "python"
+							}
+						},
+						"content": {
+							"text": "\n\nfrom TDStoreTools import StorageManager\nimport TDFunctions as TDF\n\nclass menuExt:\n\t\"\"\"\n\tmenuExt description\n\t\"\"\"\n\tdef __init__(self, ownerComp):\n\t\tself.ownerComp = ownerComp\n\t\tself.optionsTable = ownerComp.op('expandedTable')\n\n\tdef UpdateOptions(self):\n\t\tself.optionsTable.clear()\n\t\tpar = self.ownerComp.par.Menuoptions\n\t\toptions = tdu.expand(par.eval())\n\t\tfor option in options:\n\t\t\tself.optionsTable.appendRow(option)\n\t\treturn\n\t\t\n\tdef updateReplicator(self):\n\t\tself.ownerComp.op('m_options/replicator1').par.recreateall.pulse()\n\t\t\n\tdef onInitTD(self):\n\t\trun(\"args[0].UpdateOptions()\", self, delayFrames=1)\n\t\treturn\n"
+						}
+					},
+					{
 						"name": "menuOptionsField_dragdrop",
 						"type": "textDAT",
 						"position": [
@@ -54767,6 +57533,49 @@
 						},
 						"content": {
 							"text": "def onHoverStartGetAccept(comp, info):\n\treturn bool(parent.tui.MenuOptionsText(info['dragItems'][0]))\n\ndef onDropGetResults(comp, info):\n\tcomp.par.text.val = parent.tui.MenuOptionsText(info['dragItems'][0])\n\treturn {'droppedOn': comp}\n"
+						}
+					},
+					{
+						"name": "menu_parExec",
+						"type": "textDAT",
+						"position": [
+							6150,
+							-1275
+						],
+						"size": [
+							130,
+							90
+						],
+						"color": [
+							0.67,
+							0.67,
+							0.67
+						],
+						"flags": {
+							"activeViewer": true,
+							"allowCooking": true,
+							"bypass": false,
+							"cloneImmune": false,
+							"display": false,
+							"expose": true,
+							"lock": false,
+							"render": false,
+							"showCustomOnly": false,
+							"showDocked": true,
+							"viewer": true
+						},
+						"pars": {
+							"pageindex": {
+								"mode": "CONSTANT",
+								"val": 1
+							},
+							"language": {
+								"mode": "CONSTANT",
+								"val": "python"
+							}
+						},
+						"content": {
+							"text": "from typing import Any, List\n\ndef onValueChange(par: Par, prev: Any):\n\tparent.elem.UpdateOptions()\n\treturn\n"
 						}
 					},
 					{
@@ -54967,7 +57776,7 @@
 					}
 				},
 				"content": {
-					"text": "import TDFunctions as TDF\nimport json\nfrom contextlib import contextmanager\n\nclass simpleUIExt:\n\tPAGE_PREFIX = 'PARAMS '\n\tDEV_PAGE = '(dev)'\n\tCONFIG_TAG = 'simpleUI_CONFIG'\n\n\tKEY_TO_PAR = {\n\t\t'page': 'Page',\n\t\t'label': 'Label',\n\t\t'rangeMin': 'Rangex',\n\t\t'rangeMax': 'Rangey',\n\t\t'default': 'Default',\n\t\t'val': 'Val',\n\t\t'menuOptions': 'Menuoptions',\n\t\t'select': 'Select',\n\t\t'expanded': 'Expanded',\n\t}\n\n\tBUILTIN_TYPES = {\n\n\t\n\t\t'slider': ('Float', 'Val', ('rangeMin', 'rangeMax', 'default')),\n\t\t'slider-vertical': ('Float', 'Val', ('rangeMin', 'rangeMax', 'default')),\n\t\t'stepper': ('Int', 'Val', ('rangeMin', 'rangeMax', 'default')),\n\t\t'toggle': ('Toggle', 'Val', ('default',)),\n\t\t'button': ('Momentary', 'Val', ()),\n\t\t'menu': ('Menu', 'Select', ('menuOptions', 'select')),\n\t\t'radio-buttons': ('Menu', 'Select', ('menuOptions', 'select')),\n\t\t'string': ('Str', 'Val', ('default',)),\n\t\t'divider': ('Header', None, ()),\n\t\t'chop-viewer': ('CHOP', 'Val', ('rangeMin', 'rangeMax')),\n\t\t'meter': ('Float', 'Val', ('rangeMin', 'rangeMax', 'default')),\n\t\t'knob': ('Float', 'Val', ('rangeMin', 'rangeMax', 'default')),\n\t\t'colorpicker': ('RGB', 'Val', ()),\n\t\t'top-viewer': ('TOP', 'Val', ()),\n\t\t'perform-monitor': ('Header', None, ()),\n\t\t'clock': ('Header', None, ()),\n\t\t'clock-digital': ('Header', None, ()),\n\t}\n\n\tdef __init__(self, ownerComp):\n\t\tself.ownerComp = ownerComp\n\t\tself.templates = ownerComp.op('TEMPLATE_COMPONENTS')\n\t\tself.LayoutStore = ownerComp.op('storedLayout')\n\t#\tself.ColorTable = ownerComp.op('colors/color_table')\n\t\t\n\t\tTDF.createProperty(self, 'ColorTable', value = ownerComp.op('colors/color_table') , dependable=True, readOnly=False)\n\t\tTDF.createProperty(self, 'ParentTui', value = None , dependable=True, readOnly=False)\n\t\n\t#------parenting\n\tdef _connectedTui(self):\n\t\tconnected = self.ownerComp.inputCOMPs\n\t\tif len(connected) < 1 or \"simpleUI_tui\" not in connected[0].tags:\n\t\t\tself.ParentTui = None\n\t\t\treturn None\n\t\t\t\n\t\tself.ParentTui = connected[0]\n\t\treturn connected[0]\n\t\n\tdef onInitTD(self):\n\t\tconnected = self._connectedTui()\n\t\tself.ChangeColorTable()\n\n\n\tdef ChangeColorTable(self):\t\t\n\t\tconnected = self._connectedTui()\n\t\tif connected is None or not self.ownerComp.par.Inheritcolor:\n\t\t\tself.ColorTable = self.ownerComp.op('colors/color_table')\n\t\t\treturn\n\t\tself.ColorTable = connected.ColorTable\n\t\treturn\n\t\t\t\n\n\n\t#---------element types\n\tdef ElementTypes(self):\n\t\treturn list(self._templatesByType())\n\n\tdef TypeSpec(self, typeName):\n\t\ttemplate = self._templatesByType().get(typeName)\n\t\tif template is None: return None\n\t\tstyle, valuePar, keys = self.BUILTIN_TYPES[typeName]\n\t\treturn {'style': style, 'valuePar': valuePar, 'keys': keys, 'readOnly': 'readOnlyPar' in template.tags}\n\n\t#---------lookup\n\tdef GetElements(self, page: int = None):\n\t\telements = [c for c in self.ownerComp.children\n\t\t\tif c.isCOMP and hasattr(c.par, 'Order') and self._elementType(c) is not None\n\t\t\tand (page is None or self._getPage(c) == page)]\n\t\treturn sorted(elements, key=lambda c: (self._getPage(c), int(c.par.Order.eval())))\n\n\tdef FindElementFromChild(self, panel):\n\t\twhile panel is not None and panel != self.ownerComp:\n\t\t\tif 'tuiElement' in panel.tags: return panel\n\t\t\tpanel = panel.parent()\n\t\treturn None\n\n\tdef GetParFromPanel(self, panel):\n\t\tcomp = self.FindElementFromChild(panel)\n\t\tif comp is None: return None\n\t\tpars = self._elementTuplet(comp)\n\t\tif len(pars) < 2: return pars[0] if pars else None\n\n\t\tif pars[0].style == 'RGB' and self.ownerComp.par.Colmode.eval() not in ('rgb', 'rgb255'): return None\n\n\t\twhile panel != comp and panel.parent() != comp:\n\t\t\tpanel = panel.parent()\n\t\tif panel == comp: return None\n\t\treturn next((p for p in pars if panel.name.endswith('_' + p.name[len(p.tupletName):])), None)\n\n\tdef GetParsFromPanel(self, panel):\n\t\tcomp = self.FindElementFromChild(panel)\n\t\treturn [] if comp is None else self._elementTuplet(comp)\n\n\t#---------building\n\tdef CreateLayout(self, layout: list, append: bool = False):\n\t\twith self._undoBlock('Create layout' if layout else 'Clear layout'):\n\t\t\toldElements = [] if append else self.GetElements()\n\t\t\tif not append:\n\t\t\t\t# a menuSource dies with its element, but the pars are reused to keep their values\n\t\t\t\tfor par in [p for page in self._paramsPages() for p in page.pars if p.style == 'Menu' and p.menuSource]:\n\t\t\t\t\tnames, labels, val = list(par.menuNames), list(par.menuLabels), par.val\n\t\t\t\t\tpar.menuSource = ''\n\t\t\t\t\tpar.menuNames, par.menuLabels = names, labels\n\t\t\t\t\tif par.mode == ParMode.CONSTANT and par.val != val:\n\t\t\t\t\t\tpar.val = val\n\t\t\t\tfor comp in oldElements:\n\t\t\t\t\tcomp.destroy()\n\n\t\t\ttakenNames = {p.tupletName for p in self.ownerComp.customPars\n\t\t\t\tif append or not p.page.name.startswith(self.PAGE_PREFIX)}\n\t\t\tcreated, parNames = [], []\n\n\t\t\tfor config in layout:\n\t\t\t\ttypeName = config.get('type')\n\t\t\t\tspec = self.TypeSpec(typeName)\n\t\t\t\tif spec is None: continue\n\t\t\t\tstyle, keys = spec['style'], spec['keys']\n\n\t\t\t\tnewOp = self.ownerComp.copy(self._templatesByType()[typeName])\n\t\t\t\tTDF.arrangeNode(newOp, 'bottom')\n\t\t\t\tnewOp.allowCooking = True\n\n\t\t\t\telementVals = {'val': config['default'], **config} if 'default' in config else config\n\t\t\t\tfor key, elemParName in self.KEY_TO_PAR.items():\n\t\t\t\t\telemPar = newOp.par[elemParName]\n\t\t\t\t\tif key in elementVals and elemPar is not None:\n\t\t\t\t\t\telemPar.val = elementVals[key]\n\t\t\t\tself.ownerComp.ApplySize(newOp)\n\n\t\t\t\tpageNum = self._getPage(newOp)\n\t\t\t\tnewOp.par.Order = max((int(c.par.Order.eval()) for c in self.GetElements(pageNum) if c != newOp), default=-1) + 1\n\n\t\t\t\trawName = str(config.get('name') or config.get('label') or typeName)\n\t\t\t\tbaseName = ''.join(ch for ch in rawName if ch.isascii() and ch.isalnum())\n\t\t\t\tif not baseName[:1].isalpha():\n\t\t\t\t\tbaseName = 'P' + baseName\n\t\t\t\tbaseName = baseName.capitalize()\n\t\t\t\tname, i = baseName, 1\n\t\t\t\twhile name in takenNames:\n\t\t\t\t\tname = f'{baseName}{i}'\n\t\t\t\t\ti += 1\n\t\t\t\ttakenNames.add(name)\n\n\t\t\t\tpage = self._getParPage(pageNum)\n\t\t\t\tpars = self._ownerTuplet(name)\n\t\t\t\treuse = bool(pars) and pars[0].style == style and pars[0].page.name == page.name\n\t\t\t\tif not reuse:\n\t\t\t\t\tfor p in pars:\n\t\t\t\t\t\tif p.valid: p.destroy() # destroying one member can take the whole tuplet with it\n\t\t\t\t\tgetattr(page, 'append' + style)(name)\n\t\t\t\t\tpars = self._ownerTuplet(name)\n\n\t\t\t\tpar = pars[0]\n\t\t\t\tpar.label = config.get('label', name)\n\t\t\t\tfor p in pars:\n\t\t\t\t\tp.readOnly = spec['readOnly']\n\t\t\t\tif 'rangeMin' in keys and 'rangeMin' in config:\n\t\t\t\t\tpar.normMin = config['rangeMin']\n\t\t\t\tif 'rangeMax' in keys and 'rangeMax' in config:\n\t\t\t\t\tpar.normMax = config['rangeMax']\n\t\t\t\tif style == 'Menu':\n\t\t\t\t\tpar.menuSource = f\"me.op('{newOp.name}').par.Select\"\n\t\t\t\t\tif 'select' in config:\n\t\t\t\t\t\tpar.default = config['select']\n\t\t\t\telif 'default' in config:\n\t\t\t\t\tpar.default = config['default']\n\n\t\t\t\telemPars = sorted((p for p in newOp.customPars if p.tupletName == spec['valuePar']), key=lambda p: p.vecIndex)\n\t\t\t\tif not reuse and style != 'Header':\n\t\t\t\t\tstartVal = config.get('val', config.get('select', config.get('default')))\n\t\t\t\t\tif startVal is not None:\n\t\t\t\t\t\tpar.val = startVal\n\t\t\t\t\telse:\n\t\t\t\t\t\tfor elemPar, ownerPar in zip(elemPars, pars):\n\t\t\t\t\t\t\townerPar.default = elemPar.default\n\t\t\t\t\t\t\townerPar.val = elemPar.eval()\n\n\t\t\t\tnewOp.par.Parname = name\n\t\t\t\tfor elemPar, ownerPar in zip(elemPars, pars):\n\t\t\t\t\telemPar.mode = ParMode.CONSTANT # a template's par can hold an expression\n\t\t\t\t\tval = ownerPar.eval()\n\t\t\t\t\tif elemPar.eval() != val:\n\t\t\t\t\t\telemPar.val = '' if val is None else val\n\n\t\t\t\tcreated.append(newOp)\n\t\t\t\tparNames.append(name)\n\n\t\t\tif not append:\n\t\t\t\tfor page in self._paramsPages():\n\t\t\t\t\tfor par in list(page.pars):\n\t\t\t\t\t\tif par.valid and par.tupletName not in parNames:\n\t\t\t\t\t\t\tpar.destroy()\n\t\t\t\t\tif not page.pars:\n\t\t\t\t\t\tpage.destroy()\n\t\t\t\t\t\tcontinue\n\t\t\t\t\tpageParNames = [p.tupletName for p in page.pars]\n\t\t\t\t\tpage.sort(*[n for n in parNames if n in pageParNames])\n\t\t\t\tself.ownerComp.op('midiMap').PruneMappings()\n\n\t\t\tif created or oldElements:\n\t\t\t\tself._elementsChanged()\n\t\t\telse:\n\t\t\t\tself.ownerComp.Relayout()\n\t\t\treturn created\n\n\tdef CreateLayoutFromJSON(self, source, append: bool = False):\n\t\ttext = source.text if hasattr(source, 'text') else source\n\t\treturn self.CreateLayout(json.loads(text), append)\n\n\t#---------editing\n\tdef ElementEdited(self, comp):\n\t\tspec = self.TypeSpec(self._elementType(comp))\n\t\tpars = self._elementTuplet(comp)\n\t\tif spec is not None and pars:\n\t\t\tpar, keys = pars[0], spec['keys']\n\t\t\tif 'rangeMin' in keys:\n\t\t\t\tpar.normMin = comp.par.Rangex.eval()\n\t\t\tif 'rangeMax' in keys:\n\t\t\t\tpar.normMax = comp.par.Rangey.eval()\n\t\t\tif 'default' in keys:\n\t\t\t\tpar.default = comp.par.Default.eval()\n\t\t\tif spec['style'] == 'Menu':\n\t\t\t\toptions = tdu.expand(comp.par.Menuoptions.eval())\n\t\t\t\tif options and par.default not in options:\n\t\t\t\t\tpar.default = options[0]\n\n\t\tself._syncParPages()\n\t\tself._elementsChanged()\n\n\tdef MenuOptionsText(self, item):\n\t\tif isinstance(item, DAT):\n\t\t\tif not item.isTable: return ''\n\t\t\toptions = [item[row, 0].val for row in range(1, item.numRows)]\n\t\t\treturn ' '.join(f\"'{option}'\" if ' ' in option else option for option in options if option)\n\t\tpar = item[0] if isinstance(item, tuple) else item # a dragged par arrives as a ParGroup, which is a tuple\n\t\treturn ' '.join(f\"'{name}'\" for name in getattr(par, 'menuNames', None) or [])\n\n\tdef ReplaceMenuOptions(self, comp, item):\n\t\toptionsText = self.MenuOptionsText(item)\n\t\tsourcePar = None if isinstance(item, DAT) else item[0] if isinstance(item, tuple) else item\n\t\tcanBind = sourcePar is not None and sourcePar.owner != self.ownerComp\n\t\tchoice = ui.messageBox(\n\t\t\t'Replace menu options',\n\t\t\tf'Replace the options of \"{comp.par.Label.eval()}\" with:\\n{optionsText}',\n\t\t\tbuttons=['Cancel', 'Replace', 'Replace and bind'] if canBind else ['Cancel', 'Replace'])\n\t\tif choice not in (1, 2): return\n\n\t\twith self._undoBlock('Replace menu options'):\n\t\t\tselected = tdu.expand(optionsText)[0] if sourcePar is None else sourcePar.eval()\n\t\t\townerPar = self._elementTuplet(comp)[0]\n\t\t\tcomp.par.Menuoptions = optionsText\n\t\t\tcomp.par.Select = selected\n\t\t\townerPar.val = selected # before binding, so the dropped par keeps its value\n\t\t\tself.ElementEdited(comp)\n\t\t\tif choice == 2:\n\t\t\t\tsourcePar.bindExpr = f\"op('{self.ownerComp.path}').par.{ownerPar.name}\"\n\t\t\t\tsourcePar.mode = ParMode.BIND\n\n\tdef SyncElement(self, comp, changed):\n\t\tif comp.parent() != self.ownerComp: return\n\t\tfromElement = changed.owner == comp\n\t\tparName = comp.par.Parname.eval()\n\t\tvalueName = 'Val' if comp.par['Select'] is None else 'Select'\n\n\t\tfor suffix in ('',) if comp.par['Valr'] is None else ('r', 'g', 'b'):\n\t\t\telemPar, ownerPar = comp.par[valueName + suffix], self.ownerComp.par[parName + suffix]\n\t\t\tif ownerPar is None: return\n\t\t\tsrc, dst = (elemPar, ownerPar) if fromElement else (ownerPar, elemPar)\n\t\t\tval = src.eval()\n\t\t\tif dst.eval() != val:\n\t\t\t\tdst.val = '' if val is None else val\n\n\t#---------removing\n\tdef RemoveComponent(self, comp, confirm: bool = True):\n\t\tif comp is None or comp == self.ownerComp.op('HEADER'): return False\n\n\t\tif confirm:\n\t\t\tlabelPar = comp.par['Label']\n\t\t\tlabel = comp.name if labelPar is None else labelPar.eval()\n\t\t\tchoice = ui.messageBox(\n\t\t\t\t'Remove element',\n\t\t\t\tf'Are you sure you want to delete {self._elementType(comp) or comp.name}: {label}?',\n\t\t\t\tbuttons=['Cancel', 'Delete'])\n\t\t\tif choice != 1: return False\n\n\t\trun('args[0]._destroyComponent(args[1])', self, comp, delayFrames=1)\n\t\treturn True\n\n\tdef DestroyPage(self, page: int, confirm: bool = True):\n\t\tpage = int(page)\n\t\tcomps = self.GetElements(page)\n\t\tif confirm:\n\t\t\tchoice = ui.messageBox(\n\t\t\t\t'Destroy page',\n\t\t\t\tf'This will delete all {len(comps)} elements on page {page}.\\nAre you sure?',\n\t\t\t\tbuttons=['Cancel', 'Destroy Page'])\n\t\t\tif choice != 1: return False\n\n\t\twith self._undoBlock(f'Destroy page {page}'):\n\t\t\tfor comp in comps:\n\t\t\t\tself._destroyElement(comp)\n\t\t\tfor comp in self.GetElements():\n\t\t\t\tif self._getPage(comp) > page:\n\t\t\t\t\tcomp.par.Page = self._getPage(comp) - 1\n\t\t\tself._syncParPages()\n\t\t\tself._elementsChanged()\n\t\t\tself.ownerComp.par.Numpages -= 1\n\t\treturn True\n\n\t#---------saving and loading\n\tdef StoreLayout(self):\n\t\tlayout = []\n\t\tfor comp in self.GetElements():\n\t\t\ttypeName = self._elementType(comp)\n\t\t\tconfig = {\n\t\t\t\t'page': self._getPage(comp),\n\t\t\t\t'type': typeName,\n\t\t\t\t'name': comp.par.Parname.eval(),\n\t\t\t\t'label': comp.par.Label.eval(),\n\t\t\t}\n\t\t\tfor key in self.BUILTIN_TYPES[typeName][2]:\n\t\t\t\tif key == 'select':\n\t\t\t\t\tconfig[key] = self._elementTuplet(comp)[0].default\n\t\t\t\telif comp.par[self.KEY_TO_PAR[key]] is not None:\n\t\t\t\t\tconfig[key] = comp.par[self.KEY_TO_PAR[key]].eval()\n\t\t\tlayout.append(config)\n\t\tself.LayoutStore.text = json.dumps(layout, indent=1)\n\t\treturn layout\n\n\tdef LoadLayout(self, layoutDAT=None):\n\t\tw = ui.messageBox(\n\t\t\t\"Load Layout\",\n\t\t\t\"This will overwrite your current layout\\nsave first?\",\n\t\t\tbuttons = [\"Cancel\", \"Save and Load\", \"Load\"]\n\t\t)\n\t\tif w == 0: return\n\t\tif w == 1: self.SaveCurrentLayout()\n\t\t\n\t\tlayoutDAT = layoutDAT or self.LayoutStore\n\t\tif not layoutDAT.text.strip(): return []\n\t\treturn self.CreateLayoutFromJSON(layoutDAT)\n\n\tdef SaveCurrentLayout(self):\n\t\tlayoutText = json.dumps(self.StoreLayout(), indent=1)\n\t\tui.clipboard = layoutText\n\n\t\tsaveLocation = self.ownerComp.parent()\n\t\tnewNode = saveLocation.create('textDAT')\n\t\tnewNode.nodeX = self.ownerComp.nodeX\n\t\tnewNode.nodeY = self.ownerComp.nodeY - self.ownerComp.nodeHeight / 2 - 30\n\n\t\tnodeName = 'simpleUILayout'\n\t\twhile saveLocation.op(nodeName) is not None:\n\t\t\tnodeName = TDF.incrementStringDigits(nodeName)\n\t\tnewNode.name = nodeName\n\t\tnewNode.text = layoutText\n\t\tnewNode.par.language = 'json'\n\t\tnewNode.tags.add(f'{self.CONFIG_TAG}_{self.ownerComp.par.Majorversion.eval()}.{self.ownerComp.par.Minorversion.eval()}')\n\t\treturn newNode\n\n\tdef ClearCurrentLayout(self):\n\t\tchoice = ui.messageBox(\n\t\t\t'Clear config',\n\t\t\t'this will remove everything in the ui.\\nYou might want to save your current layout first.',\n\t\t\tbuttons=['Cancel', 'Save Before Clearing', 'Clear'])\n\t\tif choice == 0: return\n\t\tif choice == 1:\n\t\t\tself.SaveCurrentLayout()\n\t\tself.CreateLayout([])\n\n\t#---------element internals\n\tdef _templatesByType(self):\n\t\treturn {tag: t for t in self.templates.children if t.isCOMP for tag in t.tags if tag in self.BUILTIN_TYPES}\n\n\tdef _elementType(self, comp):\n\t\ttypes = self.ElementTypes()\n\t\treturn next((tag for tag in comp.tags if tag in types), None)\n\n\tdef _getPage(self, comp):\n\t\treturn int(comp.par.Page.eval())\n\n\tdef _elementsChanged(self):\n\t\tself.ownerComp.Relayout()\n\t\tself.StoreLayout()\n\n\tdef _destroyElement(self, comp):\n\t\tpars = self._elementTuplet(comp)\n\t\tfor p in pars:\n\t\t\tself.ownerComp.op('midiMap').RemoveMappings(p.name)\n\t\tfor p in pars: # before the element: a menu par's menuSource points at it\n\t\t\tif p.valid: p.destroy() # destroying one member can take the whole tuplet with it\n\t\tcomp.destroy()\n\n\tdef _destroyComponent(self, comp):\n\t\tif not comp.valid: return\n\t\twith self._undoBlock('Remove element'):\n\t\t\tself._destroyElement(comp)\n\t\t\tfor page in self._paramsPages():\n\t\t\t\tif not page.pars: page.destroy()\n\t\t\tself._elementsChanged()\n\n\t@contextmanager\n\tdef _undoBlock(self, name):\n\t\tui.undo.startBlock(name)\n\t\ttry:\n\t\t\tyield\n\t\tfinally:\n\t\t\tui.undo.endBlock()\n\n\t#---------par syncing\n\tdef _ownerTuplet(self, name):\n\t\treturn sorted((p for p in self.ownerComp.customPars if p.tupletName == name), key=lambda p: p.vecIndex)\n\n\tdef _elementTuplet(self, comp):\n\t\tparNamePar = comp.par['Parname']\n\t\treturn [] if parNamePar is None else self._ownerTuplet(parNamePar.eval())\n\n\tdef _paramsPages(self):\n\t\treturn [p for p in self.ownerComp.customPages if p.name.startswith(self.PAGE_PREFIX)]\n\n\tdef _getParPage(self, pageNum):\n\t\tpageName = f'{self.PAGE_PREFIX}{pageNum}'\n\t\tif pageName not in [p.name for p in self.ownerComp.customPages]:\n\t\t\tself.ownerComp.appendCustomPage(pageName)\n\t\t\tnames = [p.name for p in self.ownerComp.customPages]\n\t\t\tif self.DEV_PAGE in names:\n\t\t\t\tnames.remove(self.DEV_PAGE)\n\t\t\t\tself.ownerComp.sortCustomPages(*names, self.DEV_PAGE)\n\t\treturn next(p for p in self.ownerComp.customPages if p.name == pageName)\n\n\tdef _syncParPages(self):\n\t\tparNames = []\n\t\tfor comp in self.GetElements():\n\t\t\tpars = self._elementTuplet(comp)\n\t\t\tif not pars: continue\n\t\t\tparNames.append(pars[0].tupletName)\n\t\t\ttarget = self._getParPage(self._getPage(comp))\n\t\t\tfor p in pars:\n\t\t\t\tif p.page.name != target.name: p.page = target # moving one member can move the whole tuplet\n\n\t\tfor page in self._paramsPages():\n\t\t\tif not page.pars:\n\t\t\t\tpage.destroy()\n\t\t\t\tcontinue\n\t\t\tpageParNames = [p.tupletName for p in page.pars]\n\t\t\tpage.sort(*[n for n in parNames if n in pageParNames])\n\t\t\t\n\t\n"
+					"text": "import TDFunctions as TDF\nimport json\nfrom contextlib import contextmanager\n\nclass simpleUIExt:\n\tPAGE_PREFIX = 'PARAMS '\n\tDEV_PAGE = '(dev)'\n\tCONFIG_TAG = 'simpleUI_CONFIG'\n\n\tKEY_TO_PAR = {\n\t\t'page': 'Page',\n\t\t'label': 'Label',\n\t\t'rangeMin': 'Rangex',\n\t\t'rangeMax': 'Rangey',\n\t\t'default': 'Default',\n\t\t'val': 'Val',\n\t\t'menuOptions': 'Menuoptions',\n\t\t'select': 'Select',\n\t\t'expanded': 'Expanded',\n\t}\n\n\tBUILTIN_TYPES = {\n\n\t\n\t\t'slider': ('Float', 'Val', ('rangeMin', 'rangeMax', 'default')),\n\t\t'slider-vertical': ('Float', 'Val', ('rangeMin', 'rangeMax', 'default')),\n\t\t'stepper': ('Int', 'Val', ('rangeMin', 'rangeMax', 'default')),\n\t\t'toggle': ('Toggle', 'Val', ('default',)),\n\t\t'button': ('Momentary', 'Val', ()),\n\t\t'menu': ('Menu', 'Select', ('menuOptions', 'select')),\n\t\t'radio-buttons': ('Menu', 'Select', ('menuOptions', 'select')),\n\t\t'string': ('Str', 'Val', ('default',)),\n\t\t'divider': ('Header', None, ()),\n\t\t'chop-viewer': ('CHOP', 'Val', ('rangeMin', 'rangeMax')),\n\t\t'meter': ('Float', 'Val', ('rangeMin', 'rangeMax', 'default')),\n\t\t'knob': ('Float', 'Val', ('rangeMin', 'rangeMax', 'default')),\n\t\t'colorpicker': ('RGB', 'Val', ()),\n\t\t'top-viewer': ('TOP', 'Val', ()),\n\t\t'perform-monitor': ('Header', None, ()),\n\t\t'clock': ('Header', None, ()),\n\t\t'clock-digital': ('Header', None, ()),\n\t\t'meter-hidden': ('Float', 'Val', ('rangeMin', 'rangeMax', 'default')),\n\t}\n\n\tdef __init__(self, ownerComp):\n\t\tself.ownerComp = ownerComp\n\t\tself.templates = ownerComp.op('TEMPLATE_COMPONENTS')\n\t\tself.LayoutStore = ownerComp.op('storedLayout')\n\t#\tself.ColorTable = ownerComp.op('colors/color_table')\n\t\t\n\t\tTDF.createProperty(self, 'ColorTable', value = ownerComp.op('colors/color_table') , dependable=True, readOnly=False)\n\t\tTDF.createProperty(self, 'ParentTui', value = None , dependable=True, readOnly=False)\n\t\n\t#------parenting\n\tdef _connectedTui(self):\n\t\tconnected = self.ownerComp.inputCOMPs\n\t\tif len(connected) < 1 or \"simpleUI_tui\" not in connected[0].tags:\n\t\t\tself.ParentTui = None\n\t\t\treturn None\n\t\t\t\n\t\tself.ParentTui = connected[0]\n\t\treturn connected[0]\n\t\n\tdef onInitTD(self):\n\t\tconnected = self._connectedTui()\n\t\tself.ChangeColorTable()\n\n\n\tdef ChangeColorTable(self):\t\t\n\t\tconnected = self._connectedTui()\n\t\tif connected is None or not self.ownerComp.par.Inheritcolor:\n\t\t\tself.ColorTable = self.ownerComp.op('colors/color_table')\n\t\t\treturn\n\t\tself.ColorTable = connected.ColorTable\n\t\treturn\n\t\t\t\n\n\n\t#---------element types\n\tdef ElementTypes(self):\n\t\treturn list(self._templatesByType())\n\n\tdef TypeSpec(self, typeName):\n\t\ttemplate = self._templatesByType().get(typeName)\n\t\tif template is None: return None\n\t\tstyle, valuePar, keys = self.BUILTIN_TYPES[typeName]\n\t\treturn {'style': style, 'valuePar': valuePar, 'keys': keys, 'readOnly': 'readOnlyPar' in template.tags}\n\n\t#---------lookup\n\tdef GetElements(self, page: int = None):\n\t\telements = [c for c in self.ownerComp.children\n\t\t\tif c.isCOMP and hasattr(c.par, 'Order') and self._elementType(c) is not None\n\t\t\tand (page is None or self._getPage(c) == page)]\n\t\treturn sorted(elements, key=lambda c: (self._getPage(c), int(c.par.Order.eval())))\n\n\tdef FindElementFromChild(self, panel):\n\t\twhile panel is not None and panel != self.ownerComp:\n\t\t\tif 'tuiElement' in panel.tags: return panel\n\t\t\tpanel = panel.parent()\n\t\treturn None\n\n\tdef GetParFromPanel(self, panel):\n\t\tcomp = self.FindElementFromChild(panel)\n\t\tif comp is None: return None\n\t\tpars = self._elementTuplet(comp)\n\t\tif len(pars) < 2: return pars[0] if pars else None\n\n\t\tif pars[0].style == 'RGB' and self.ownerComp.par.Colmode.eval() not in ('rgb', 'rgb255'): return None\n\n\t\twhile panel != comp and panel.parent() != comp:\n\t\t\tpanel = panel.parent()\n\t\tif panel == comp: return None\n\t\treturn next((p for p in pars if panel.name.endswith('_' + p.name[len(p.tupletName):])), None)\n\n\tdef GetParsFromPanel(self, panel):\n\t\tcomp = self.FindElementFromChild(panel)\n\t\treturn [] if comp is None else self._elementTuplet(comp)\n\n\t#---------building\n\tdef CreateLayout(self, layout: list, append: bool = False):\n\t\twith self._undoBlock('Create layout' if layout else 'Clear layout'):\n\t\t\toldElements = [] if append else self.GetElements()\n\t\t\tif not append:\n\t\t\t\t# a menuSource dies with its element, but the pars are reused to keep their values\n\t\t\t\tfor par in [p for page in self._paramsPages() for p in page.pars if p.style == 'Menu' and p.menuSource]:\n\t\t\t\t\tnames, labels, val = list(par.menuNames), list(par.menuLabels), par.val\n\t\t\t\t\tpar.menuSource = ''\n\t\t\t\t\tpar.menuNames, par.menuLabels = names, labels\n\t\t\t\t\tif par.mode == ParMode.CONSTANT and par.val != val:\n\t\t\t\t\t\tpar.val = val\n\t\t\t\tfor comp in oldElements:\n\t\t\t\t\tcomp.destroy()\n\n\t\t\ttakenNames = {p.tupletName for p in self.ownerComp.customPars\n\t\t\t\tif append or not p.page.name.startswith(self.PAGE_PREFIX)}\n\t\t\tcreated, parNames = [], []\n\n\t\t\tfor config in layout:\n\t\t\t\ttypeName = config.get('type')\n\t\t\t\tspec = self.TypeSpec(typeName)\n\t\t\t\tif spec is None: continue\n\t\t\t\tstyle, keys = spec['style'], spec['keys']\n\n\t\t\t\tnewOp = self.ownerComp.copy(self._templatesByType()[typeName])\n\t\t\t\tTDF.arrangeNode(newOp, 'bottom')\n\t\t\t\tnewOp.allowCooking = True\n\n\t\t\t\telementVals = {'val': config['default'], **config} if 'default' in config else config\n\t\t\t\tfor key, elemParName in self.KEY_TO_PAR.items():\n\t\t\t\t\telemPar = newOp.par[elemParName]\n\t\t\t\t\tif key in elementVals and elemPar is not None:\n\t\t\t\t\t\telemPar.val = elementVals[key]\n\t\t\t\tself.ownerComp.ApplySize(newOp)\n\n\t\t\t\tpageNum = self._getPage(newOp)\n\t\t\t\tnewOp.par.Order = max((int(c.par.Order.eval()) for c in self.GetElements(pageNum) if c != newOp), default=-1) + 1\n\n\t\t\t\trawName = str(config.get('name') or config.get('label') or typeName)\n\t\t\t\tbaseName = ''.join(ch for ch in rawName if ch.isascii() and ch.isalnum())\n\t\t\t\tif not baseName[:1].isalpha():\n\t\t\t\t\tbaseName = 'P' + baseName\n\t\t\t\tbaseName = baseName.capitalize()\n\t\t\t\tname, i = baseName, 1\n\t\t\t\twhile name in takenNames:\n\t\t\t\t\tname = f'{baseName}{i}'\n\t\t\t\t\ti += 1\n\t\t\t\ttakenNames.add(name)\n\n\t\t\t\tpage = self._getParPage(pageNum)\n\t\t\t\tpars = self._ownerTuplet(name)\n\t\t\t\treuse = bool(pars) and pars[0].style == style and pars[0].page.name == page.name\n\t\t\t\tif not reuse:\n\t\t\t\t\tfor p in pars:\n\t\t\t\t\t\tif p.valid: p.destroy() # destroying one member can take the whole tuplet with it\n\t\t\t\t\tgetattr(page, 'append' + style)(name)\n\t\t\t\t\tpars = self._ownerTuplet(name)\n\n\t\t\t\tpar = pars[0]\n\t\t\t\tpar.label = config.get('label', name)\n\t\t\t\tfor p in pars:\n\t\t\t\t\tp.readOnly = spec['readOnly']\n\t\t\t\tif 'rangeMin' in keys and 'rangeMin' in config:\n\t\t\t\t\tpar.normMin = config['rangeMin']\n\t\t\t\tif 'rangeMax' in keys and 'rangeMax' in config:\n\t\t\t\t\tpar.normMax = config['rangeMax']\n\t\t\t\tif style == 'Menu':\n\t\t\t\t\tpar.menuSource = f\"me.op('{newOp.name}').par.Select\"\n\t\t\t\t\tif 'select' in config:\n\t\t\t\t\t\tpar.default = config['select']\n\t\t\t\telif 'default' in config:\n\t\t\t\t\tpar.default = config['default']\n\n\t\t\t\telemPars = sorted((p for p in newOp.customPars if p.tupletName == spec['valuePar']), key=lambda p: p.vecIndex)\n\t\t\t\tif not reuse and style != 'Header':\n\t\t\t\t\tstartVal = config.get('val', config.get('select', config.get('default')))\n\t\t\t\t\tif startVal is not None:\n\t\t\t\t\t\tpar.val = startVal\n\t\t\t\t\telse:\n\t\t\t\t\t\tfor elemPar, ownerPar in zip(elemPars, pars):\n\t\t\t\t\t\t\townerPar.default = elemPar.default\n\t\t\t\t\t\t\townerPar.val = elemPar.eval()\n\n\t\t\t\tnewOp.par.Parname = name\n\t\t\t\tfor elemPar, ownerPar in zip(elemPars, pars):\n\t\t\t\t\telemPar.mode = ParMode.CONSTANT # a template's par can hold an expression\n\t\t\t\t\tval = ownerPar.eval()\n\t\t\t\t\tif elemPar.eval() != val:\n\t\t\t\t\t\telemPar.val = '' if val is None else val\n\n\t\t\t\tcreated.append(newOp)\n\t\t\t\tparNames.append(name)\n\n\t\t\tif not append:\n\t\t\t\tfor page in self._paramsPages():\n\t\t\t\t\tfor par in list(page.pars):\n\t\t\t\t\t\tif par.valid and par.tupletName not in parNames:\n\t\t\t\t\t\t\tpar.destroy()\n\t\t\t\t\tif not page.pars:\n\t\t\t\t\t\tpage.destroy()\n\t\t\t\t\t\tcontinue\n\t\t\t\t\tpageParNames = [p.tupletName for p in page.pars]\n\t\t\t\t\tpage.sort(*[n for n in parNames if n in pageParNames])\n\t\t\t\tself.ownerComp.op('midiMap').PruneMappings()\n\n\t\t\tif created or oldElements:\n\t\t\t\tself._elementsChanged()\n\t\t\telse:\n\t\t\t\tself.ownerComp.Relayout()\n\t\t\treturn created\n\n\tdef CreateLayoutFromJSON(self, source, append: bool = False):\n\t\ttext = source.text if hasattr(source, 'text') else source\n\t\treturn self.CreateLayout(json.loads(text), append)\n\n\t#---------editing\n\tdef ElementEdited(self, comp):\n\t\tspec = self.TypeSpec(self._elementType(comp))\n\t\tpars = self._elementTuplet(comp)\n\t\tif spec is not None and pars:\n\t\t\tpar, keys = pars[0], spec['keys']\n\t\t\tif 'rangeMin' in keys:\n\t\t\t\tpar.normMin = comp.par.Rangex.eval()\n\t\t\tif 'rangeMax' in keys:\n\t\t\t\tpar.normMax = comp.par.Rangey.eval()\n\t\t\tif 'default' in keys:\n\t\t\t\tpar.default = comp.par.Default.eval()\n\t\t\tif spec['style'] == 'Menu':\n\t\t\t\toptions = tdu.expand(comp.par.Menuoptions.eval())\n\t\t\t\tif options and par.default not in options:\n\t\t\t\t\tpar.default = options[0]\n\n\t\tself._syncParPages()\n\t\tself._elementsChanged()\n\n\tdef MenuOptionsText(self, item):\n\t\tif isinstance(item, DAT):\n\t\t\tif not item.isTable: return ''\n\t\t\toptions = [item[row, 0].val for row in range(1, item.numRows)]\n\t\t\treturn ' '.join(f\"'{option}'\" if ' ' in option else option for option in options if option)\n\t\tpar = item[0] if isinstance(item, tuple) else item # a dragged par arrives as a ParGroup, which is a tuple\n\t\treturn ' '.join(f\"'{name}'\" for name in getattr(par, 'menuNames', None) or [])\n\n\tdef ReplaceMenuOptions(self, comp, item):\n\t\toptionsText = self.MenuOptionsText(item)\n\t\tsourcePar = None if isinstance(item, DAT) else item[0] if isinstance(item, tuple) else item\n\t\tcanBind = sourcePar is not None and sourcePar.owner != self.ownerComp\n\t\tchoice = ui.messageBox(\n\t\t\t'Replace menu options',\n\t\t\tf'Replace the options of \"{comp.par.Label.eval()}\" with:\\n{optionsText}',\n\t\t\tbuttons=['Cancel', 'Replace', 'Replace and bind'] if canBind else ['Cancel', 'Replace'])\n\t\tif choice not in (1, 2): return\n\n\t\twith self._undoBlock('Replace menu options'):\n\t\t\tselected = tdu.expand(optionsText)[0] if sourcePar is None else sourcePar.eval()\n\t\t\townerPar = self._elementTuplet(comp)[0]\n\t\t\tcomp.par.Menuoptions = optionsText\n\t\t\tcomp.par.Select = selected\n\t\t\townerPar.val = selected # before binding, so the dropped par keeps its value\n\t\t\tself.ElementEdited(comp)\n\t\t\tif choice == 2:\n\t\t\t\tsourcePar.bindExpr = f\"op('{self.ownerComp.path}').par.{ownerPar.name}\"\n\t\t\t\tsourcePar.mode = ParMode.BIND\n\n\tdef SyncElement(self, comp, changed):\n\t\tif comp.parent() != self.ownerComp: return\n\t\tfromElement = changed.owner == comp\n\t\tparName = comp.par.Parname.eval()\n\t\tvalueName = 'Val' if comp.par['Select'] is None else 'Select'\n\n\t\tfor suffix in ('',) if comp.par['Valr'] is None else ('r', 'g', 'b'):\n\t\t\telemPar, ownerPar = comp.par[valueName + suffix], self.ownerComp.par[parName + suffix]\n\t\t\tif ownerPar is None: return\n\t\t\tsrc, dst = (elemPar, ownerPar) if fromElement else (ownerPar, elemPar)\n\t\t\tval = src.eval()\n\t\t\tif dst.eval() != val:\n\t\t\t\tdst.val = '' if val is None else val\n\n\t#---------removing\n\tdef RemoveComponent(self, comp, confirm: bool = True):\n\t\tif comp is None or comp == self.ownerComp.op('HEADER'): return False\n\n\t\tif confirm:\n\t\t\tlabelPar = comp.par['Label']\n\t\t\tlabel = comp.name if labelPar is None else labelPar.eval()\n\t\t\tchoice = ui.messageBox(\n\t\t\t\t'Remove element',\n\t\t\t\tf'Are you sure you want to delete {self._elementType(comp) or comp.name}: {label}?',\n\t\t\t\tbuttons=['Cancel', 'Delete'])\n\t\t\tif choice != 1: return False\n\n\t\trun('args[0]._destroyComponent(args[1])', self, comp, delayFrames=1)\n\t\treturn True\n\n\tdef DestroyPage(self, page: int, confirm: bool = True):\n\t\tpage = int(page)\n\t\tcomps = self.GetElements(page)\n\t\tif confirm:\n\t\t\tchoice = ui.messageBox(\n\t\t\t\t'Destroy page',\n\t\t\t\tf'This will delete all {len(comps)} elements on page {page}.\\nAre you sure?',\n\t\t\t\tbuttons=['Cancel', 'Destroy Page'])\n\t\t\tif choice != 1: return False\n\n\t\twith self._undoBlock(f'Destroy page {page}'):\n\t\t\tfor comp in comps:\n\t\t\t\tself._destroyElement(comp)\n\t\t\tfor comp in self.GetElements():\n\t\t\t\tif self._getPage(comp) > page:\n\t\t\t\t\tcomp.par.Page = self._getPage(comp) - 1\n\t\t\tself._syncParPages()\n\t\t\tself._elementsChanged()\n\t\t\tself.ownerComp.par.Numpages -= 1\n\t\treturn True\n\n\t#---------saving and loading\n\tdef StoreLayout(self):\n\t\tlayout = []\n\t\tfor comp in self.GetElements():\n\t\t\ttypeName = self._elementType(comp)\n\t\t\tconfig = {\n\t\t\t\t'page': self._getPage(comp),\n\t\t\t\t'type': typeName,\n\t\t\t\t'name': comp.par.Parname.eval(),\n\t\t\t\t'label': comp.par.Label.eval(),\n\t\t\t}\n\t\t\tfor key in self.BUILTIN_TYPES[typeName][2]:\n\t\t\t\tif key == 'select':\n\t\t\t\t\tconfig[key] = self._elementTuplet(comp)[0].default\n\t\t\t\telif comp.par[self.KEY_TO_PAR[key]] is not None:\n\t\t\t\t\tconfig[key] = comp.par[self.KEY_TO_PAR[key]].eval()\n\t\t\tlayout.append(config)\n\t\tself.LayoutStore.text = json.dumps(layout, indent=1)\n\t\treturn layout\n\n\tdef LoadLayout(self, layoutDAT=None):\n\t\tw = ui.messageBox(\n\t\t\t\"Load Layout\",\n\t\t\t\"This will overwrite your current layout\\nsave first?\",\n\t\t\tbuttons = [\"Cancel\", \"Save and Load\", \"Load\"]\n\t\t)\n\t\tif w == 0: return\n\t\tif w == 1: self.SaveCurrentLayout()\n\t\t\n\t\tlayoutDAT = layoutDAT or self.LayoutStore\n\t\tif not layoutDAT.text.strip(): return []\n\t\treturn self.CreateLayoutFromJSON(layoutDAT)\n\n\tdef SaveCurrentLayout(self):\n\t\tlayoutText = json.dumps(self.StoreLayout(), indent=1)\n\t\tui.clipboard = layoutText\n\n\t\tsaveLocation = self.ownerComp.parent()\n\t\tnewNode = saveLocation.create('textDAT')\n\t\tnewNode.nodeX = self.ownerComp.nodeX\n\t\tnewNode.nodeY = self.ownerComp.nodeY - self.ownerComp.nodeHeight / 2 - 30\n\n\t\tnodeName = 'simpleUILayout'\n\t\twhile saveLocation.op(nodeName) is not None:\n\t\t\tnodeName = TDF.incrementStringDigits(nodeName)\n\t\tnewNode.name = nodeName\n\t\tnewNode.text = layoutText\n\t\tnewNode.par.language = 'json'\n\t\tnewNode.tags.add(f'{self.CONFIG_TAG}_{self.ownerComp.par.Majorversion.eval()}.{self.ownerComp.par.Minorversion.eval()}')\n\t\treturn newNode\n\n\tdef ClearCurrentLayout(self):\n\t\tchoice = ui.messageBox(\n\t\t\t'Clear config',\n\t\t\t'this will remove everything in the ui.\\nYou might want to save your current layout first.',\n\t\t\tbuttons=['Cancel', 'Save Before Clearing', 'Clear'])\n\t\tif choice == 0: return\n\t\tif choice == 1:\n\t\t\tself.SaveCurrentLayout()\n\t\tself.CreateLayout([])\n\n\t#---------element internals\n\tdef _templatesByType(self):\n\t\treturn {tag: t for t in self.templates.children if t.isCOMP for tag in t.tags if tag in self.BUILTIN_TYPES}\n\n\tdef _elementType(self, comp):\n\t\ttypes = self.ElementTypes()\n\t\treturn next((tag for tag in comp.tags if tag in types), None)\n\n\tdef _getPage(self, comp):\n\t\treturn int(comp.par.Page.eval())\n\n\tdef _elementsChanged(self):\n\t\tself.ownerComp.Relayout()\n\t\tself.StoreLayout()\n\n\tdef _destroyElement(self, comp):\n\t\tpars = self._elementTuplet(comp)\n\t\tfor p in pars:\n\t\t\tself.ownerComp.op('midiMap').RemoveMappings(p.name)\n\t\tfor p in pars: # before the element: a menu par's menuSource points at it\n\t\t\tif p.valid: p.destroy() # destroying one member can take the whole tuplet with it\n\t\tcomp.destroy()\n\n\tdef _destroyComponent(self, comp):\n\t\tif not comp.valid: return\n\t\twith self._undoBlock('Remove element'):\n\t\t\tself._destroyElement(comp)\n\t\t\tfor page in self._paramsPages():\n\t\t\t\tif not page.pars: page.destroy()\n\t\t\tself._elementsChanged()\n\n\t@contextmanager\n\tdef _undoBlock(self, name):\n\t\tui.undo.startBlock(name)\n\t\ttry:\n\t\t\tyield\n\t\tfinally:\n\t\t\tui.undo.endBlock()\n\n\t#---------par syncing\n\tdef _ownerTuplet(self, name):\n\t\treturn sorted((p for p in self.ownerComp.customPars if p.tupletName == name), key=lambda p: p.vecIndex)\n\n\tdef _elementTuplet(self, comp):\n\t\tparNamePar = comp.par['Parname']\n\t\treturn [] if parNamePar is None else self._ownerTuplet(parNamePar.eval())\n\n\tdef _paramsPages(self):\n\t\treturn [p for p in self.ownerComp.customPages if p.name.startswith(self.PAGE_PREFIX)]\n\n\tdef _getParPage(self, pageNum):\n\t\tpageName = f'{self.PAGE_PREFIX}{pageNum}'\n\t\tif pageName not in [p.name for p in self.ownerComp.customPages]:\n\t\t\tself.ownerComp.appendCustomPage(pageName)\n\t\t\tnames = [p.name for p in self.ownerComp.customPages]\n\t\t\tif self.DEV_PAGE in names:\n\t\t\t\tnames.remove(self.DEV_PAGE)\n\t\t\t\tself.ownerComp.sortCustomPages(*names, self.DEV_PAGE)\n\t\treturn next(p for p in self.ownerComp.customPages if p.name == pageName)\n\n\tdef _syncParPages(self):\n\t\tparNames = []\n\t\tfor comp in self.GetElements():\n\t\t\tpars = self._elementTuplet(comp)\n\t\t\tif not pars: continue\n\t\t\tparNames.append(pars[0].tupletName)\n\t\t\ttarget = self._getParPage(self._getPage(comp))\n\t\t\tfor p in pars:\n\t\t\t\tif p.page.name != target.name: p.page = target # moving one member can move the whole tuplet\n\n\t\tfor page in self._paramsPages():\n\t\t\tif not page.pars:\n\t\t\t\tpage.destroy()\n\t\t\t\tcontinue\n\t\t\tpageParNames = [p.tupletName for p in page.pars]\n\t\t\tpage.sort(*[n for n in parNames if n in pageParNames])\n\t\t\t\n\t\n"
 				}
 			},
 			{
